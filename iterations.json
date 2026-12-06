@@ -1,0 +1,1767 @@
+[
+  {
+    "id": "iter-1796585707",
+    "timestamp": "2026-12-06T19:35:07Z",
+    "character": "spearman",
+    "stage": "vfa_build",
+    "clip": "attack_2_followup",
+    "note": "spearman built 1 VFA clip(s): attack_2_followup",
+    "changed": [
+      "spearman:attack_2_followup.gif",
+      "spearman:attack_2_followup.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796585638",
+    "timestamp": "2026-12-06T19:33:58Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 9 VFA clip(s): attack_ranged, attack_2_followup, dodge_to_counter, skill…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1_cam.json",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup_cam.json",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo_cam.json",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796583385",
+    "timestamp": "2026-12-06T18:56:25Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): reposition_step, retreat_backstep, dodge_evade",
+    "changed": [
+      "20_t4_aspect_of_axe:reposition_step.gif",
+      "20_t4_aspect_of_axe:reposition_step_cam.json",
+      "20_t4_aspect_of_axe:reposition_step.vfanim",
+      "20_t4_aspect_of_axe:retreat_backstep.gif",
+      "20_t4_aspect_of_axe:retreat_backstep_cam.json",
+      "20_t4_aspect_of_axe:retreat_backstep.vfanim",
+      "20_t4_aspect_of_axe:dodge_evade.gif",
+      "20_t4_aspect_of_axe:dodge_evade_cam.json",
+      "20_t4_aspect_of_axe:dodge_evade.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796581403",
+    "timestamp": "2026-12-06T18:23:23Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "parry_counter",
+    "note": "aspect_of_axe built 1 VFA clip(s): parry_counter",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:crit_cam.json",
+      "20_t4_aspect_of_axe:attack_ranged_cam.json",
+      "20_t4_aspect_of_axe:parry_counter.gif",
+      "20_t4_aspect_of_axe:parry_counter_cam.json",
+      "20_t4_aspect_of_axe:parry_counter.vfanim",
+      "20_t4_aspect_of_axe:approach_run_start_cam.json"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796580465",
+    "timestamp": "2026-12-06T18:07:45Z",
+    "character": "",
+    "stage": "anim_polish",
+    "clip": "",
+    "note": "Add seamless approach_run_start launch bridge for Idle->Charge transitions",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run_start.vfanim",
+      "20_t4_aspect_of_axe:approach_run_start_cam.json"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796580396",
+    "timestamp": "2026-12-06T18:06:36Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_run_start",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_run_start",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796546097",
+    "timestamp": "2026-12-06T08:34:57Z",
+    "character": "",
+    "stage": "anim_polish",
+    "clip": "",
+    "note": "Rebuild approach_attack to preserve approach_run momentum & sync scenario seams",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796546044",
+    "timestamp": "2026-12-06T08:34:04Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796544877",
+    "timestamp": "2026-12-06T08:14:37Z",
+    "character": "",
+    "stage": "web_ui",
+    "clip": "",
+    "note": "Add interactive Combat Scenarios & Custom Builder to 3D Showcase",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796544081",
+    "timestamp": "2026-12-06T08:01:21Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796543502",
+    "timestamp": "2026-12-06T07:51:42Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_run",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_run",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796542816",
+    "timestamp": "2026-12-06T07:40:16Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_run",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_run",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796542686",
+    "timestamp": "2026-12-06T07:38:06Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_run",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_run",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796542475",
+    "timestamp": "2026-12-06T07:34:35Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_run",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_run",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796539766",
+    "timestamp": "2026-12-06T06:49:26Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_3_combo",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_3_combo",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo_cam.json",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796537184",
+    "timestamp": "2026-12-06T06:06:24Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 10 VFA clip(s): approach_attack, attack_1, attack_2_followup, attack_3_combo…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1_cam.json",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup_cam.json",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo_cam.json",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796536232",
+    "timestamp": "2026-12-06T05:50:32Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 10 VFA clip(s): approach_attack, attack_1, attack_2_followup, attack_3_combo…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1_cam.json",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup_cam.json",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo_cam.json",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796533965",
+    "timestamp": "2026-12-06T05:12:45Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "showcase_cinecam",
+    "clip": "",
+    "note": "aspect_of_axe: enable Fire Emblem Cine Cam in interactive 3D WebGL viewer (10 attack tracks)",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack_cam.json",
+      "20_t4_aspect_of_axe:attack_1_cam.json",
+      "20_t4_aspect_of_axe:attack_2_followup_cam.json",
+      "20_t4_aspect_of_axe:attack_3_combo_cam.json",
+      "20_t4_aspect_of_axe:attack_heavy_smash_cam.json",
+      "20_t4_aspect_of_axe:skill_cam.json",
+      "20_t4_aspect_of_axe:crit_cam.json",
+      "20_t4_aspect_of_axe:attack_ranged_cam.json",
+      "20_t4_aspect_of_axe:dodge_to_counter_cam.json",
+      "20_t4_aspect_of_axe:parry_counter_cam.json"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796533086",
+    "timestamp": "2026-12-06T04:58:06Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 2 VFA clip(s): skill, crit",
+    "changed": [
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim",
+      "20_t4_aspect_of_axe:crit.gif",
+      "20_t4_aspect_of_axe:crit.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796532452",
+    "timestamp": "2026-12-06T04:47:32Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 10 VFA clip(s): approach_attack, attack_1, attack_2_followup, attack_3_combo…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim",
+      "20_t4_aspect_of_axe:attack_heavy_smash.gif",
+      "20_t4_aspect_of_axe:attack_heavy_smash.vfanim",
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796528701",
+    "timestamp": "2026-12-06T03:45:01Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "skill",
+    "note": "aspect_of_axe built 1 VFA clip(s): skill",
+    "changed": [
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796528343",
+    "timestamp": "2026-12-06T03:39:03Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 7 VFA clip(s): approach_attack, attack_1, attack_2_followup, skill…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim",
+      "20_t4_aspect_of_axe:crit.gif",
+      "20_t4_aspect_of_axe:crit.vfanim",
+      "20_t4_aspect_of_axe:dodge_to_counter.gif",
+      "20_t4_aspect_of_axe:dodge_to_counter.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796524831",
+    "timestamp": "2026-12-06T02:40:31Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 8 VFA clip(s): retreat_backstep, attack_1, attack_2_followup, attack_3_combo…",
+    "changed": [
+      "20_t4_aspect_of_axe:retreat_backstep.gif",
+      "20_t4_aspect_of_axe:retreat_backstep.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim",
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim",
+      "20_t4_aspect_of_axe:attack_ranged.gif",
+      "20_t4_aspect_of_axe:attack_ranged.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796523503",
+    "timestamp": "2026-12-06T02:18:23Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 9 VFA clip(s): approach_attack, attack_1, attack_2_followup, attack_3_combo…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim",
+      "20_t4_aspect_of_axe:attack_heavy_smash.gif",
+      "20_t4_aspect_of_axe:attack_heavy_smash.vfanim",
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796521064",
+    "timestamp": "2026-12-06T01:37:44Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 10 VFA clip(s): approach_attack, attack_1, attack_2_followup, attack_3_combo…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim",
+      "20_t4_aspect_of_axe:attack_heavy_smash.gif",
+      "20_t4_aspect_of_axe:attack_heavy_smash.vfanim",
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796516475",
+    "timestamp": "2026-12-06T00:21:15Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 12 VFA clip(s): approach_run, approach_attack, attack_1, attack_2_followup…",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim",
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim",
+      "20_t4_aspect_of_axe:attack_heavy_smash.gif"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796508540",
+    "timestamp": "2026-12-05T22:09:00Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796507038",
+    "timestamp": "2026-12-05T21:43:58Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796505286",
+    "timestamp": "2026-12-05T21:14:46Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796503256",
+    "timestamp": "2026-12-05T20:40:56Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe Pro-Grade approach_attack (Graph-Editor curves + continuous SO(3) + kinetic lag + 3-frame Sakurai Hitstop)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796503236",
+    "timestamp": "2026-12-05T20:40:36Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796482659",
+    "timestamp": "2026-12-05T14:57:39Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796481002",
+    "timestamp": "2026-12-05T14:30:02Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796476783",
+    "timestamp": "2026-12-05T13:19:43Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_attack",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_attack",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796470319",
+    "timestamp": "2026-12-05T11:31:59Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "approach_run",
+    "note": "aspect_of_axe built 1 VFA clip(s): approach_run",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796466075",
+    "timestamp": "2026-12-05T10:21:15Z",
+    "character": "spearman",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "spearman built 12 VFA clip(s): approach_run, approach_attack, reposition_step, retreat_backstep…",
+    "changed": [
+      "spearman:approach_run.gif",
+      "spearman:approach_run.vfanim",
+      "spearman:approach_attack.gif",
+      "spearman:approach_attack.vfanim",
+      "spearman:reposition_step.gif",
+      "spearman:reposition_step.vfanim",
+      "spearman:retreat_backstep.gif",
+      "spearman:retreat_backstep.vfanim",
+      "spearman:dodge_evade.gif",
+      "spearman:dodge_evade.vfanim",
+      "spearman:dodge_to_counter.gif",
+      "spearman:dodge_to_counter.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796465853",
+    "timestamp": "2026-12-05T10:17:33Z",
+    "character": "spearman",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "spearman built 10 VFA clip(s): idle_far, idle_close, idle_broken, attack_1…",
+    "changed": [
+      "spearman:spear:_poses",
+      "spearman:idle_far.gif",
+      "spearman:idle_far.vfanim",
+      "spearman:idle_close.gif",
+      "spearman:idle_close.vfanim",
+      "spearman:idle_broken.gif",
+      "spearman:idle_broken.vfanim",
+      "spearman:attack_1.gif",
+      "spearman:attack_1.vfanim",
+      "spearman:attack_2_followup.gif",
+      "spearman:attack_2_followup.vfanim",
+      "spearman:attack_3_combo.gif"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796465533",
+    "timestamp": "2026-12-05T10:12:13Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 12 VFA clip(s): approach_run, approach_attack, reposition_step, retreat_backstep…",
+    "changed": [
+      "20_t4_aspect_of_axe:approach_run.gif",
+      "20_t4_aspect_of_axe:approach_run.vfanim",
+      "20_t4_aspect_of_axe:approach_attack.gif",
+      "20_t4_aspect_of_axe:approach_attack.vfanim",
+      "20_t4_aspect_of_axe:reposition_step.gif",
+      "20_t4_aspect_of_axe:reposition_step.vfanim",
+      "20_t4_aspect_of_axe:retreat_backstep.gif",
+      "20_t4_aspect_of_axe:retreat_backstep.vfanim",
+      "20_t4_aspect_of_axe:dodge_evade.gif",
+      "20_t4_aspect_of_axe:dodge_evade.vfanim",
+      "20_t4_aspect_of_axe:dodge_to_counter.gif",
+      "20_t4_aspect_of_axe:dodge_to_counter.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796464870",
+    "timestamp": "2026-12-05T10:01:10Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 7 VFA clip(s): attack_1, attack_2_followup, attack_3_combo, attack_heavy_smash…",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim",
+      "20_t4_aspect_of_axe:attack_2_followup.gif",
+      "20_t4_aspect_of_axe:attack_2_followup.vfanim",
+      "20_t4_aspect_of_axe:attack_3_combo.gif",
+      "20_t4_aspect_of_axe:attack_3_combo.vfanim",
+      "20_t4_aspect_of_axe:attack_heavy_smash.gif",
+      "20_t4_aspect_of_axe:attack_heavy_smash.vfanim",
+      "20_t4_aspect_of_axe:skill.gif",
+      "20_t4_aspect_of_axe:skill.vfanim",
+      "20_t4_aspect_of_axe:crit.gif",
+      "20_t4_aspect_of_axe:crit.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796463000",
+    "timestamp": "2026-12-05T09:30:00Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i1: REVISION 5.12/10 (5/3/1)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796462354",
+    "timestamp": "2026-12-05T09:19:14Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796461048",
+    "timestamp": "2026-12-05T08:57:28Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796457615",
+    "timestamp": "2026-12-05T08:00:15Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i0: REVISION 5.75/10 (2/6/0)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796457084",
+    "timestamp": "2026-12-05T07:51:24Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796456118",
+    "timestamp": "2026-12-05T07:35:18Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): idle_far, idle_close, idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796453034",
+    "timestamp": "2026-12-05T06:43:54Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): idle_far, idle_close, idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796449668",
+    "timestamp": "2026-12-05T05:47:48Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_broken",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796448615",
+    "timestamp": "2026-12-05T05:30:15Z",
+    "character": "",
+    "stage": "vfa_right_arm_fix",
+    "clip": "",
+    "note": "Fixed right-arm -96.6deg axial twist + automatic solid under-pauldron inner-humerus reconstruction (57/57 pytest, 0 overlaps)",
+    "changed": [
+      "spearman:spear:_poses"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796448602",
+    "timestamp": "2026-12-05T05:30:02Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): idle_far, idle_close, idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796446750",
+    "timestamp": "2026-12-05T04:59:10Z",
+    "character": "",
+    "stage": "vfa_arm_pauldron_fix",
+    "clip": "",
+    "note": "Fixed IDLE_BROKEN/POSE_B inverted left elbow pole, bare deltoid shear, and rigid metal pauldron tearing (57/57 pytest, 0 overlaps)",
+    "changed": [
+      "spearman:spear:_poses"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796446734",
+    "timestamp": "2026-12-05T04:58:54Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): idle_far, idle_close, idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796433589",
+    "timestamp": "2026-12-05T01:19:49Z",
+    "character": "",
+    "stage": "vfa_leg_tasset_fix",
+    "clip": "",
+    "note": "Fixed 73-90deg A-stance straight-leg foot/kneecap twist + raised-knee tas_l thigh-riding alignment (56/56 pytest, 0 overlaps)",
+    "changed": [
+      "spearman:spear:_poses"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796433576",
+    "timestamp": "2026-12-05T01:19:36Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): idle_far, idle_close, idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796431825",
+    "timestamp": "2026-12-05T00:50:25Z",
+    "character": "",
+    "stage": "vfa_zero_clipping",
+    "clip": "",
+    "note": "Zero-clipping engine overhaul verified (55/55 pytest, 0 overlaps): updated Aspect poses + idle_far/idle_close/idle_broken and Spearman poses",
+    "changed": [
+      "spearman:spear:_poses"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796431729",
+    "timestamp": "2026-12-05T00:48:49Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "",
+    "note": "aspect_of_axe built 3 VFA clip(s): idle_far, idle_close, idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796423456",
+    "timestamp": "2026-12-04T22:30:56Z",
+    "character": "",
+    "stage": "engine_upgrade",
+    "clip": "",
+    "note": "Engine v2 AAA upgrade: C1 XPBD/SDF physics, 12 PBR materials, 26-nbr VoxelAO, Blender 5.2 AgX+Raytracing+Bloom LookDev, VFA2 + Three.js WebGL parity",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796423300",
+    "timestamp": "2026-12-04T22:28:20Z",
+    "character": "",
+    "stage": "engine_upgrade",
+    "clip": "",
+    "note": "Engine v2 AAA upgrade: C1 XPBD/SDF physics, 12 PBR materials, 26-nbr VoxelAO, Blender 5.2 AgX+Raytracing+Bloom LookDev, VFA2 + Three.js WebGL parity",
+    "changed": [
+      "weapon:greataxe/eclipse_greataxe",
+      "weapon:shield/militia_wood_buckler",
+      "weapon:spear/iron_levy_spear",
+      "20_t4_aspect_of_axe:battle_body.glb",
+      "20_t4_aspect_of_axe:battle.glb",
+      "20_t4_aspect_of_axe:greataxe:_poses",
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim",
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim",
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796408282",
+    "timestamp": "2026-12-04T18:18:02Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i5: REVISION 6.25/10 (2/4/1)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796407784",
+    "timestamp": "2026-12-04T18:09:44Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796407334",
+    "timestamp": "2026-12-04T18:02:14Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796401869",
+    "timestamp": "2026-12-04T16:31:09Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i4: REVISION 6.38/10 (1/6/1)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796401250",
+    "timestamp": "2026-12-04T16:20:50Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796400572",
+    "timestamp": "2026-12-04T16:09:32Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796398920",
+    "timestamp": "2026-12-04T15:42:00Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i3: REVISION 5.88/10 (3/4/0)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796398264",
+    "timestamp": "2026-12-04T15:31:04Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796397074",
+    "timestamp": "2026-12-04T15:11:14Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796385564",
+    "timestamp": "2026-12-04T11:59:24Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i2: REVISION 6.38/10 (1/4/1)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796384874",
+    "timestamp": "2026-12-04T11:47:54Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796380420",
+    "timestamp": "2026-12-04T10:33:40Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i1: REVISION 5.62/10 (4/4/0)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796379831",
+    "timestamp": "2026-12-04T10:23:51Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796379473",
+    "timestamp": "2026-12-04T10:17:53Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796376016",
+    "timestamp": "2026-12-04T09:20:16Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "attack_1",
+    "note": "aspect_of_axe attack_1 wf_i0: REVISION 6.0/10 (1/7/1)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796375588",
+    "timestamp": "2026-12-04T09:13:08Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "attack_1",
+    "note": "aspect_of_axe built 1 VFA clip(s): attack_1",
+    "changed": [
+      "20_t4_aspect_of_axe:attack_1.gif",
+      "20_t4_aspect_of_axe:attack_1.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796375541",
+    "timestamp": "2026-12-04T09:12:21Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "idle_broken",
+    "note": "aspect_of_axe idle_broken wf_i0: APPROVED 9.0/10 (0/0/0)",
+    "changed": [],
+    "approved_clips": 3,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796375143",
+    "timestamp": "2026-12-04T09:05:43Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_broken",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_broken",
+    "changed": [
+      "20_t4_aspect_of_axe:idle_broken.gif",
+      "20_t4_aspect_of_axe:idle_broken.vfanim"
+    ],
+    "approved_clips": 2,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796375083",
+    "timestamp": "2026-12-04T09:04:43Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "idle_close",
+    "note": "aspect_of_axe idle_close wf_i1: APPROVED 9.0/10 (0/0/0)",
+    "changed": [],
+    "approved_clips": 2,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796374661",
+    "timestamp": "2026-12-04T08:57:41Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_close",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_close",
+    "changed": [
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim"
+    ],
+    "approved_clips": 1,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796373697",
+    "timestamp": "2026-12-04T08:41:37Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "idle_close",
+    "note": "aspect_of_axe idle_close wf_i0: REVISION 7.62/10 (0/2/0)",
+    "changed": [],
+    "approved_clips": 1,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796373330",
+    "timestamp": "2026-12-04T08:35:30Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_close",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_close",
+    "changed": [
+      "20_t4_aspect_of_axe:idle_close.gif",
+      "20_t4_aspect_of_axe:idle_close.vfanim"
+    ],
+    "approved_clips": 1,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796373273",
+    "timestamp": "2026-12-04T08:34:33Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "idle_far",
+    "note": "aspect_of_axe idle_far wf_i1: APPROVED 9.0/10 (0/0/0)",
+    "changed": [],
+    "approved_clips": 1,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796372899",
+    "timestamp": "2026-12-04T08:28:19Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_far",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_far",
+    "changed": [
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796372730",
+    "timestamp": "2026-12-04T08:25:30Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_far",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_far",
+    "changed": [
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796370884",
+    "timestamp": "2026-12-04T07:54:44Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_anim",
+    "clip": "idle_far",
+    "note": "aspect_of_axe idle_far wf_i0: REVISION 7.38/10 (0/2/2)",
+    "changed": [],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796370511",
+    "timestamp": "2026-12-04T07:48:31Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "vfa_build",
+    "clip": "idle_far",
+    "note": "aspect_of_axe built 1 VFA clip(s): idle_far",
+    "changed": [
+      "20_t4_aspect_of_axe:idle_far.gif",
+      "20_t4_aspect_of_axe:idle_far.vfanim"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796370348",
+    "timestamp": "2026-12-04T07:45:48Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses wf_i5: APPROVED 9.0/10 (0/0/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796367859",
+    "timestamp": "2026-12-04T07:04:19Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses wf_i4: REVISION 7.4/10 (0/3/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796365453",
+    "timestamp": "2026-12-04T06:24:13Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses wf_i3: REVISION 5.8/10 (0/6/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796363485",
+    "timestamp": "2026-12-04T05:51:25Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses wf_i2: REVISION 6.4/10 (0/3/2)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796361540",
+    "timestamp": "2026-12-04T05:19:00Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses wf_i1: REVISION 6.4/10 (1/2/1)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796358697",
+    "timestamp": "2026-12-04T04:31:37Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses v18: REVISION 6.2/10 (0/6/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796357632",
+    "timestamp": "2026-12-04T04:13:52Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses v17: REVISION 6.6/10 (1/2/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796356222",
+    "timestamp": "2026-12-04T03:50:22Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "poses_critique",
+    "clip": "",
+    "note": "aspect_of_axe poses audit: ДОРАБОТКА (5.8/10, 1/2/1)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796354402",
+    "timestamp": "2026-12-04T03:20:02Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "poses_critique",
+    "clip": "",
+    "note": "aspect_of_axe poses audit: ДОРАБОТКА (6.2/10, 1/3/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796353590",
+    "timestamp": "2026-12-04T03:06:30Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "poses_critique",
+    "clip": "",
+    "note": "aspect_of_axe poses audit: ДОРАБОТКА (6.8/10, 1/2/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796352898",
+    "timestamp": "2026-12-04T02:54:58Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "poses_critique",
+    "clip": "",
+    "note": "aspect_of_axe poses audit: ДОРАБОТКА (6.4/10, 1/2/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796352166",
+    "timestamp": "2026-12-04T02:42:46Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "poses_critique",
+    "clip": "",
+    "note": "aspect_of_axe poses audit: ДОРАБОТКА (7.6/10, 0/2/0)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796350980",
+    "timestamp": "2026-12-04T02:23:00Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "poses_critique",
+    "clip": "",
+    "note": "aspect_of_axe poses audit: None (None/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796349592",
+    "timestamp": "2026-12-04T01:59:52Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses_audit",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses audit: НА ДОРАБОТКУ (5.8/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796348219",
+    "timestamp": "2026-12-04T01:36:59Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses_audit",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses audit: НА ДОРАБОТКУ (6.0/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796347102",
+    "timestamp": "2026-12-04T01:18:22Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses_audit",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses audit: НА ДОРАБОТКУ (6.0/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796346315",
+    "timestamp": "2026-12-04T01:05:15Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses_audit",
+    "clip": "",
+    "note": "aspect_of_axe battle_poses audit: НА ДОРАБОТКУ (6.4/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796344804",
+    "timestamp": "2026-12-04T00:40:04Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "20_t4_aspect_of_axe: battle_poses -> WIP (5.0/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796344191",
+    "timestamp": "2026-12-04T00:29:51Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "20_t4_aspect_of_axe: battle_poses -> WIP (6.2/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796343087",
+    "timestamp": "2026-12-04T00:11:27Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "20_t4_aspect_of_axe: battle_poses -> WIP (5.8/10)",
+    "changed": [],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796343044",
+    "timestamp": "2026-12-04T00:10:44Z",
+    "character": "spearman",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "spearman: battle_poses -> APPROVED (9.0/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses",
+      "spearman:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796342680",
+    "timestamp": "2026-12-04T00:04:40Z",
+    "character": "spearman",
+    "stage": "battle_model",
+    "clip": "",
+    "note": "spearman: battle_model -> APPROVED (9.2/10)",
+    "changed": [
+      "spearman:battle_body.glb",
+      "spearman:battle.glb"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796342258",
+    "timestamp": "2026-12-03T23:57:38Z",
+    "character": "spearman",
+    "stage": "battle_model",
+    "clip": "",
+    "note": "spearman: battle_model -> WIP (7.6/10)",
+    "changed": [],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796342140",
+    "timestamp": "2026-12-03T23:55:40Z",
+    "character": "",
+    "stage": "weapon:spear/iron_levy_spear:battle",
+    "clip": "",
+    "note": "weapon:spear/iron_levy_spear:battle: weapon:spear/iron_levy_spear:battle -> APPROVED (9.0/10)",
+    "changed": [],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796342135",
+    "timestamp": "2026-12-03T23:55:35Z",
+    "character": "",
+    "stage": "weapon:greataxe/eclipse_greataxe:battle",
+    "clip": "",
+    "note": "weapon:greataxe/eclipse_greataxe:battle: weapon:greataxe/eclipse_greataxe:battle -> APPROVED (9.2/10)",
+    "changed": [],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796342133",
+    "timestamp": "2026-12-03T23:55:33Z",
+    "character": "",
+    "stage": "weapon:shield/militia_wood_buckler:battle",
+    "clip": "",
+    "note": "weapon:shield/militia_wood_buckler:battle: weapon:shield/militia_wood_buckler:battle -> APPROVED (9.0/10)",
+    "changed": [],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796341931",
+    "timestamp": "2026-12-03T23:52:11Z",
+    "character": "",
+    "stage": "cleanup",
+    "clip": "",
+    "note": "Clean slate: cleared all animations prior to weapons -> models -> poses -> anims re-audit",
+    "changed": [
+      "20_t4_aspect_of_axe:_poses"
+    ],
+    "approved_clips": 0,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796341837",
+    "timestamp": "2026-12-03T23:50:37Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_model",
+    "clip": "",
+    "note": "20_t4_aspect_of_axe: battle_model -> APPROVED (9.2/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796341703",
+    "timestamp": "2026-12-03T23:48:23Z",
+    "character": "spearman",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "spearman: battle_poses -> APPROVED (9.0/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:battle_body.glb",
+      "20_t4_aspect_of_axe:battle.glb"
+    ],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796341276",
+    "timestamp": "2026-12-03T23:41:16Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_model",
+    "clip": "",
+    "note": "20_t4_aspect_of_axe: battle_model -> WIP (7.6/10)",
+    "changed": [
+      "20_t4_aspect_of_axe:battle_body.glb",
+      "20_t4_aspect_of_axe:battle.glb",
+      "20_t4_aspect_of_axe:_poses",
+      "spearman:_poses"
+    ],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796340555",
+    "timestamp": "2026-12-03T23:29:15Z",
+    "character": "20_t4_aspect_of_axe",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "20_t4_aspect_of_axe: battle_poses -> WIP (6.8/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796340516",
+    "timestamp": "2026-12-03T23:28:36Z",
+    "character": "spearman",
+    "stage": "battle_poses",
+    "clip": "_poses",
+    "note": "spearman: battle_poses -> WIP (5.4/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796339864",
+    "timestamp": "2026-12-03T23:17:44Z",
+    "character": "spearman",
+    "stage": "battle_anim:approach_run",
+    "clip": "approach_run",
+    "note": "spearman: battle_anim:approach_run -> WIP (6.8/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796339800",
+    "timestamp": "2026-12-03T23:16:40Z",
+    "character": "spearman",
+    "stage": "battle_anim:attack_2_followup",
+    "clip": "attack_2_followup",
+    "note": "spearman: battle_anim:attack_2_followup -> WIP (5.8/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796339772",
+    "timestamp": "2026-12-03T23:16:12Z",
+    "character": "spearman",
+    "stage": "battle_anim:retreat_backstep",
+    "clip": "retreat_backstep",
+    "note": "spearman: battle_anim:retreat_backstep -> WIP (5.9/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  },
+  {
+    "id": "iter-1796339740",
+    "timestamp": "2026-12-03T23:15:40Z",
+    "character": "spearman",
+    "stage": "battle_anim:attack_1",
+    "clip": "attack_1",
+    "note": "spearman: battle_anim:attack_1 -> WIP (4.6/10)",
+    "changed": [],
+    "approved_clips": 13,
+    "total_clips": 44
+  }
+]
