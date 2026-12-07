@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T22:41:02Z",
-  "latest_note": "02_valaris_swordsman: переделан retreat_backstep (27f) — естественный разворот меча в полёте, втыкание острия при приземлении и перенос веса/опора на меч в IDLE_FAR",
+  "updated_at": "2026-12-07T22:58:02Z",
+  "latest_note": "02_valaris_swordsman: retreat_backstep принят (7/22 ✓); опубликован кастомный HEMA attack_1 (27f, косой Mittelhau справа-налево с выпадом, 3D-дугой клинка и фронтальной Cine Cam)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -449,7 +449,26 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация retreat_backstep принята пользователем (27f, dy=+92 vox, естественный разворот меча по внешней дуге в полёте, одновременная посадка стопы и втыкание острия в камень на f15, перенос веса и опора на меч на f15..f18 с 0.0000 vox дрейфа острия и плавный подъём в IDLE_FAR).",
+                "strengths": [
+                  "Вся хореография отпрыга построена вокруг позы IDLE_FAR: клинок плавно разворачивается в полёте по открытой дуге с естественным углом кисти (17°–60°), без искусственного переворота после приземления",
+                  "Одновременное касание передней стопы и втыкание острия меча в точку IDLE_FAR (f15) с микро-искрой камня, ощутимый перенос веса на навершие (f15..f18) и 0.0000 vox дрейфа острия до конца клипа",
+                  "Ноль скольжения стоп (0.000), ноль пересечений, 0 перевёрнутых кадров лезвия и точные 0.0000 vox швы IDLE_CLOSE -> shift(IDLE_FAR)"
+                ],
+                "issues": []
+              },
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "attack_1",
@@ -461,7 +480,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 25,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 11,
@@ -473,8 +492,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4867356,
-                "avg_quads": 61759
+                "bytes": 5342292,
+                "avg_quads": 62763
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -1264,7 +1283,26 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация retreat_backstep принята пользователем (27f, dy=+92 vox, естественный разворот меча по внешней дуге в полёте, одновременная посадка стопы и втыкание острия в камень на f15, перенос веса и опора на меч на f15..f18 с 0.0000 vox дрейфа острия и плавный подъём в IDLE_FAR).",
+                    "strengths": [
+                      "Вся хореография отпрыга построена вокруг позы IDLE_FAR: клинок плавно разворачивается в полёте по открытой дуге с естественным углом кисти (17°–60°), без искусственного переворота после приземления",
+                      "Одновременное касание передней стопы и втыкание острия меча в точку IDLE_FAR (f15) с микро-искрой камня, ощутимый перенос веса на навершие (f15..f18) и 0.0000 vox дрейфа острия до конца клипа",
+                      "Ноль скольжения стоп (0.000), ноль пересечений, 0 перевёрнутых кадров лезвия и точные 0.0000 vox швы IDLE_CLOSE -> shift(IDLE_FAR)"
+                    ],
+                    "issues": []
+                  },
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "attack_1",
@@ -1276,7 +1314,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 25,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 11,
@@ -1288,8 +1326,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4867356,
-                    "avg_quads": 61759
+                    "bytes": 5342292,
+                    "avg_quads": 62763
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -1749,14 +1787,14 @@
                 }
               },
               "progress": {
-                "approved_clips": 3,
+                "approved_clips": 7,
                 "total_clips": 22,
                 "poses_approved": false
               }
             }
           ],
           "progress": {
-            "approved_clips": 6,
+            "approved_clips": 7,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
@@ -35404,5 +35442,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T22:41:02Z"
+  "generated_at": "2026-12-07T22:58:02Z"
 }
