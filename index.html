@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voxel RPG Forge — Live 3D Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-emblem">◆</div>
+      <div>
+        <div class="brand-title">VOXEL RPG FORGE</div>
+        <div class="brand-sub" id="sync-status">Loading live pipeline state…</div>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist">
+      <button class="nav-tab active" data-tab="characters">Characters <span class="count-pill" id="count-chars">0</span></button>
+      <button class="nav-tab" data-tab="weapons">Weapons Armory <span class="count-pill" id="count-weapons">0</span></button>
+      <button class="nav-tab" data-tab="feed">Live Iterations <span class="count-pill" id="count-iters">0</span></button>
+    </nav>
+
+    <div class="topbar-actions">
+      <label class="auto-poll" title="Auto-check GitHub Pages every 30s for new pipeline iterations">
+        <input type="checkbox" id="auto-poll-chk" />
+        <span>Live Poll</span>
+      </label>
+      <button class="btn btn-ghost" id="btn-refresh" title="Reload manifest.json & iterations.json">↻ Refresh</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- TAB 1: CHARACTERS DIRECTORY -->
+    <section class="view-section active" id="view-characters">
+      <div class="section-header">
+        <div>
+          <h1>Characters Roster</h1>
+          <p class="muted">Click any character to orbit in 3D WebGL, swap modular weapons on live sockets, play &amp; scrub volumetric 3D VFA animations, and inspect Blind Critic scores.</p>
+        </div>
+      </div>
+      <div class="card-grid" id="characters-grid"></div>
+    </section>
+
+    <!-- TAB 2: WEAPONS ARMORY -->
+    <section class="view-section" id="view-weapons">
+      <div class="section-header">
+        <div>
+          <h1>Modular Weapons Armory</h1>
+          <p class="muted">Standalone socket-calibrated voxel weapons &amp; shields. Click any weapon to orbit in 3D or inspect its turnaround and Blind Critic verdict.</p>
+        </div>
+        <div class="filter-pills" id="weapon-type-filters"></div>
+      </div>
+      <div class="card-grid" id="weapons-grid"></div>
+    </section>
+
+    <!-- TAB 3: LIVE ITERATIONS FEED -->
+    <section class="view-section" id="view-feed">
+      <div class="section-header">
+        <div>
+          <h1>Live Pipeline Iterations</h1>
+          <p class="muted">Every single authoring &amp; Blind Critic iteration is pushed automatically so you can watch convergence live.</p>
+        </div>
+      </div>
+      <div class="feed-list" id="iterations-list"></div>
+    </section>
+
+    <!-- DETAIL WORKSPACE (CHARACTER OR WEAPON 3D STUDIO) -->
+    <section class="studio-section" id="view-studio">
+      <div class="studio-topbar">
+        <button class="btn btn-ghost" id="btn-back">← Back to Roster</button>
+        <div class="studio-title-wrap">
+          <h2 id="studio-title">—</h2>
+          <span class="muted" id="studio-subtitle">—</span>
+        </div>
+        <div class="media-switcher" id="media-switcher">
+          <button class="pill active" data-media="3d">3D Interactive</button>
+          <button class="pill" data-media="gif">Blender GIF</button>
+          <button class="pill" data-media="sheet">Contact Sheet</button>
+          <button class="pill" data-media="turnaround">Turnaround</button>
+          <button class="pill" data-media="portraits">2D Portraits</button>
+        </div>
+      </div>
+
+      <div class="studio-layout">
+        <!-- LEFT SIDEBAR: EQUIPMENT + ANIMATIONS -->
+        <aside class="studio-left" id="studio-left">
+          <div class="panel-card" id="variant-card" style="display:none">
+            <div class="panel-title">Class &amp; Weapon Style</div>
+            <div class="field-group" id="class-select-group" style="display:none">
+              <label for="sel-char-class">Character Class</label>
+              <select id="sel-char-class" class="select-input"></select>
+            </div>
+            <div class="field-group" id="wstyle-select-group" style="display:none">
+              <label for="sel-weapon-style">Animation Style</label>
+              <select id="sel-weapon-style" class="select-input"></select>
+            </div>
+          </div>
+
+          <div class="panel-card" id="equipment-card">
+            <div class="panel-title">Modular Equipment (3D Sockets)</div>
+            <div class="field-group">
+              <label for="sel-weapon-r">Right Hand (<code>weapon_r</code>)</label>
+              <select id="sel-weapon-r" class="select-input"></select>
+            </div>
+            <div class="field-group">
+              <label for="sel-shield-l">Left Hand / Offhand (<code>shield_l</code>)</label>
+              <select id="sel-shield-l" class="select-input"></select>
+            </div>
+            <div class="hint-note" id="equip-hint">Swapping weapons mounts live 3D `.glb` meshes directly onto character socket nodes.</div>
+          </div>
+
+          <div class="panel-card anim-card" id="animations-card">
+            <div class="panel-title-row">
+              <span class="panel-title">Animations &amp; Scenarios</span>
+              <span class="progress-badge" id="studio-progress-badge">—</span>
+            </div>
+            <div class="sub-tabs" id="anim-mode-tabs" role="tablist">
+              <button class="sub-tab active" id="tab-anim-clips" data-anim-tab="clips">Clips</button>
+              <button class="sub-tab" id="tab-anim-scenarios" data-anim-tab="scenarios">🎬 Scenarios <span class="count-pill" id="count-scenarios">0</span></button>
+            </div>
+            <div class="anim-list" id="anim-list"></div>
+            <div class="scenario-panel" id="scenario-panel" style="display:none">
+              <div class="scenario-list" id="scenario-list"></div>
+              <div class="custom-builder" id="custom-builder">
+                <div class="builder-hdr">
+                  <span>Custom Sequence</span>
+                  <button class="btn-mini" id="btn-builder-clear" title="Clear custom sequence">Clear</button>
+                </div>
+                <div class="builder-controls">
+                  <select id="sel-builder-clip" class="select-input"></select>
+                  <button class="btn-mini btn-gold" id="btn-builder-add" title="Append clip to sequence">+ Add</button>
+                </div>
+                <div class="builder-chips" id="builder-chips">
+                  <span class="muted builder-empty">Pick clips above or click ✎ on a preset</span>
+                </div>
+                <button class="btn btn-play-custom" id="btn-builder-play" disabled>▶ Play Custom Sequence</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card" id="weapon-meta-card" style="display:none">
+            <div class="panel-title">Weapon Spec</div>
+            <div id="weapon-meta-body" class="meta-body"></div>
+          </div>
+        </aside>
+
+        <!-- CENTER STAGE: 3D WEBGL VIEWPORT + MEDIA PANELS -->
+        <div class="studio-center">
+          <div class="viewport-wrap" id="media-3d">
+            <canvas id="webgl-canvas"></canvas>
+
+            <div class="viewport-loading" id="vp-loading" style="display:none">
+              <div class="spinner"></div>
+              <span id="vp-loading-text">Loading 3D asset…</span>
+            </div>
+
+            <div class="viewport-hud-top">
+              <span class="hud-chip" id="hud-mode-label">3D Rig</span>
+              <span class="hud-chip muted" id="hud-stats">Drag to orbit · Scroll to zoom</span>
+            </div>
+
+            <div class="scenario-bar" id="scenario-bar" style="display:none">
+              <div class="scenario-bar-steps" id="scenario-bar-steps"></div>
+              <div class="scenario-bar-actions">
+                <button class="cam-btn toggle active" id="btn-scen-loop" title="Loop entire scenario">🔁 Loop</button>
+                <button class="cam-btn" id="btn-scen-exit" title="Exit scenario back to single clip">✕</button>
+              </div>
+            </div>
+
+            <div class="cam-toolbar">
+              <button class="cam-btn" data-cam="front">Front</button>
+              <button class="cam-btn" data-cam="threequarter">3/4</button>
+              <button class="cam-btn" data-cam="side_r">Right</button>
+              <button class="cam-btn" data-cam="side_l">Left</button>
+              <button class="cam-btn" data-cam="back">Back</button>
+              <button class="cam-btn" data-cam="head">Face</button>
+              <span class="cam-sep"></span>
+              <button class="cam-btn toggle active" id="btn-cinecam" style="display:none" title="Fire Emblem dynamic cinematic camera (C) — drag viewport to take manual control">🎬 Cine Cam</button>
+              <button class="cam-btn toggle" id="btn-spin">⟳ Spin</button>
+              <button class="cam-btn toggle" id="btn-silhouette">◐ Silhouette</button>
+              <button class="cam-btn toggle active" id="btn-vfx">✦ VFX</button>
+              <button class="cam-btn toggle active" id="btn-floor">⊞ Floor</button>
+            </div>
+
+            <div class="anim-transport" id="anim-transport" style="display:none">
+              <button class="btn-play" id="btn-play">⏸</button>
+              <input type="range" id="frame-scrubber" min="0" max="28" value="0" />
+              <span class="frame-readout" id="frame-readout">f00 / 28</span>
+              <select id="sel-speed" class="speed-select" title="Playback speed">
+                <option value="0.25">0.25×</option>
+                <option value="0.5">0.5×</option>
+                <option value="1" selected>1.0×</option>
+                <option value="1.5">1.5×</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- ALTERNATE MEDIA PANELS -->
+          <div class="media-panel" id="media-gif" style="display:none">
+            <img id="img-gif" alt="Blender HD GIF preview" />
+            <div class="media-caption" id="cap-gif"></div>
+          </div>
+          <div class="media-panel" id="media-sheet" style="display:none">
+            <img id="img-sheet" alt="Contact sheet" />
+          </div>
+          <div class="media-panel" id="media-turnaround" style="display:none">
+            <img id="img-turnaround" alt="Turnaround sheet" />
+          </div>
+          <div class="media-panel portraits-panel" id="media-portraits" style="display:none">
+            <div class="portraits-grid" id="portraits-grid"></div>
+            <img id="img-dialogue-preview" class="dialogue-img" alt="Dialogue preview" style="display:none" />
+          </div>
+        </div>
+
+        <!-- RIGHT SIDEBAR: BLIND CRITIC INSPECTOR -->
+        <aside class="studio-right">
+          <div class="panel-card critic-card">
+            <div class="panel-title-row">
+              <span class="panel-title">Blind Critic Verdict</span>
+              <span class="verdict-pill" id="critic-badge">—</span>
+            </div>
+            <div class="critic-stage-sub" id="critic-stage-label">Select a character, weapon, or clip</div>
+            <div class="critic-score-hero" id="critic-score-hero"></div>
+            <div class="critic-bars" id="critic-bars"></div>
+            <div class="critic-summary" id="critic-summary"></div>
+            <div class="critic-meta" id="critic-meta"></div>
+            <div class="critic-issues" id="critic-issues"></div>
+            <div class="critic-strengths" id="critic-strengths"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
