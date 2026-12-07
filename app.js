@@ -364,7 +364,7 @@ const state = {
   weaponStyle: null, // active weapon_type when class has multiple weapon_styles
   weaponObj: null,
   mediaTab: '3d',
-  selectedClip: null, // null = Static 3D Rig (Live Weapon Swap), '_poses' = 5 Anchor Poses, or clip object
+  selectedClip: null, // null = Static 3D Rig (Live Weapon Swap), or clip object
   animTab: 'clips',   // 'clips' | 'scenarios'
   scenario: null,     // Active multi-clip combat scenario runtime (or null in single-clip mode)
   scenarioLoop: true,
@@ -1829,11 +1829,7 @@ function showVfaFrame(idx) {
   }
   const scrubber = document.getElementById('frame-scrubber');
   scrubber.value = String(f);
-  const activeStyle = getActiveWeaponStyleObj();
-  const poseNames = state.selectedClip === '_poses' ? (activeStyle?.poses?.pose_names || state.classObj?.poses?.pose_names || []) : null;
-  const label = poseNames && poseNames[f]
-    ? `${poseNames[f]} (${f + 1}/${clip.nFrames})`
-    : `f${String(f).padStart(2, '0')} / ${clip.nFrames - 1}`;
+  const label = `f${String(f).padStart(2, '0')} / ${clip.nFrames - 1}`;
   document.getElementById('frame-readout').textContent = label;
   if (isCineCamActive()) {
     applyCineCamFrame(f);
@@ -3069,12 +3065,8 @@ function renderActiveCriticDrawer() {
   }
 
   if (titleEl) titleEl.textContent = 'Blind Critic Verdict';
-  const activeStyle = getActiveWeaponStyleObj();
   if (state.selectedClip === null) {
     renderCriticDrawer(`Battle 3D Model (${cl.class_id})`, cl.model_critique);
-  } else if (state.selectedClip === '_poses') {
-    const posesObj = activeStyle?.poses || cl.poses;
-    renderCriticDrawer('5 Canonical Anchor Poses', posesObj?.critique || null);
   } else if (typeof state.selectedClip === 'object') {
     const c = state.selectedClip;
     renderCriticDrawer(`Clip: ${c.name} (${c.start_pose} → ${c.end_pose})`, c.critique);
@@ -3183,20 +3175,6 @@ function renderAnimationList() {
   rigBtn.onclick = () => selectCharacterClip(null);
   list.appendChild(rigBtn);
 
-  // Entry 2: 5 Canonical Anchor Poses
-  const posesObj = activeStyle?.poses || cl.poses;
-  if (posesObj && (posesObj.vfanim || posesObj.sheet)) {
-    const pBtn = document.createElement('button');
-    const pCrit = posesObj.critique;
-    pBtn.className = `anim-item ${state.selectedClip === '_poses' ? 'active' : ''}`;
-    pBtn.innerHTML = `
-      <span class="anim-name"><span class="dot ${pCrit?.approved ? 'dot-green' : (pCrit ? 'dot-amber' : 'dot-gray')}"></span>5 Anchor Poses</span>
-      <span class="anim-score">${pCrit ? Number(pCrit.average_score || 0).toFixed(1) : '—'}</span>
-    `;
-    pBtn.onclick = () => selectCharacterClip('_poses');
-    list.appendChild(pBtn);
-  }
-
   // Group battle clips for the active weapon style
   const groups = new Map();
   for (const clip of (activeStyle?.clips || cl.clips || [])) {
@@ -3263,8 +3241,6 @@ function updateMediaViews() {
   if (!cl || !ch) return;
   document.getElementById('img-turnaround').src = cl.turnaround || '';
 
-  const activeStyle = getActiveWeaponStyleObj();
-  const posesObj = activeStyle?.poses || cl.poses;
   const clipObj = (state.selectedClip && typeof state.selectedClip === 'object') ? state.selectedClip : null;
   if (clipObj) {
     document.getElementById('img-gif').src = clipObj.gif || '';
@@ -3272,10 +3248,6 @@ function updateMediaViews() {
       ? `${ch.name} — ${clipObj.name} (${clipObj.start_pose} → ${clipObj.end_pose})`
       : 'No Blender GIF rendered for this clip yet.';
     document.getElementById('img-sheet').src = clipObj.sheet || '';
-  } else if (state.selectedClip === '_poses') {
-    document.getElementById('img-gif').src = posesObj?.sheet || '';
-    document.getElementById('cap-gif').textContent = '5 Canonical Anchor Poses';
-    document.getElementById('img-sheet').src = posesObj?.sheet || '';
   } else {
     document.getElementById('img-gif').src = cl.turnaround || '';
     document.getElementById('cap-gif').textContent = 'Select an animation clip on the left to view its Blender HD GIF.';
@@ -3310,19 +3282,8 @@ async function selectCharacterClip(clipChoice, resetCam = false) {
   updateMediaViews();
   renderActiveCriticDrawer();
 
-  const cl = state.classObj;
-  const activeStyle = getActiveWeaponStyleObj();
-  const posesObj = activeStyle?.poses || cl.poses;
-
   if (clipChoice === null) {
     await loadCharacterStaticRig(resetCam, loadCtx);
-  } else if (clipChoice === '_poses') {
-    if (posesObj?.vfanim) {
-      await loadCharacterVfaClip(posesObj.vfanim, '5 Anchor Poses', true, resetCam, loadCtx);
-    } else {
-      state.mediaTab = 'sheet';
-      updateMediaViews();
-    }
   } else {
     if (clipChoice.vfanim) {
       await loadCharacterVfaClip(clipChoice.vfanim, clipChoice.name, false, resetCam, loadCtx, clipChoice.cam_json || null);
@@ -3363,11 +3324,8 @@ async function openCharacterStudio(charId, initialClipName = null, initialClassI
   renderScenariosPanel();
   renderCustomBuilder();
 
-  // Support `_poses` deep-linking from Live Iterations Feed as well as named battle clips!
   let startChoice = null;
-  if (initialClipName === '_poses') {
-    startChoice = '_poses';
-  } else if (initialClipName) {
+  if (initialClipName && initialClipName !== '_poses') {
     const activeStyleObj = getActiveWeaponStyleObj();
     startChoice = (activeStyleObj?.clips || []).find((c) => c.name === initialClipName)
       || cl.clips.find((c) => c.name === initialClipName)
@@ -3485,8 +3443,6 @@ async function fetchPipelineData(silent = false, forceReloadScene = false) {
             await selectCharacterClip(null, false);
           }
         }
-      } else if (activeClipChoice === '_poses') {
-        await selectCharacterClip('_poses', false);
       } else if (activeClipChoice && typeof activeClipChoice === 'object') {
         const refreshed = state.classObj.clips.find(
           (c) => c.name === activeClipChoice.name && (c.weapon_type || '') === (activeClipChoice.weapon_type || '')
