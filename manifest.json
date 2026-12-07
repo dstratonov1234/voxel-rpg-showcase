@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T09:16:43Z",
-  "latest_note": "02_valaris_swordsman: forearm-locked 1H sword grip (weapon_hand_lock_w=1.0, exact 38.1 deg wrist lock) + live right-elbow extension in approach_run",
+  "updated_at": "2026-12-07T09:38:10Z",
+  "latest_note": "02_valaris_swordsman: approach_run принят (4/22 ✓); опубликован кастомный HEMA Zornhau approach_attack (высокий Vom Tag, глубокий 45-vox выпад, 0.000 vox швы и 0 клиппинга)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -298,7 +298,26 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация approach_run принята пользователем (Вариант B Low-Forward Charge, живое разгибание обоих локтей, жёсткая привязка меча к кисти 38.1° и слойный солвер VoxelLayer).",
+                "strengths": [
+                  "Жёсткая 1:1 привязка меча к решённому предплечью (угол кисти ровно 38.1° на всех 21 кадрах)",
+                  "Живое разгибание обоих локтей (~32° хода) и естественная биомеханика спринта с точным швом f00==f20",
+                  "Ноль клиппинга во всех 3 зонах (симметричный воротник, монолитный наплечник, 360° юбка)"
+                ],
+                "issues": []
+              },
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "approach_attack",
@@ -321,12 +340,12 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5729853,
-                "avg_quads": 61647
+                "bytes": 5868448,
+                "avg_quads": 63415
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_sheet.png",
               "critique": null
             },
             {
@@ -1034,7 +1053,26 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация approach_run принята пользователем (Вариант B Low-Forward Charge, живое разгибание обоих локтей, жёсткая привязка меча к кисти 38.1° и слойный солвер VoxelLayer).",
+                    "strengths": [
+                      "Жёсткая 1:1 привязка меча к решённому предплечью (угол кисти ровно 38.1° на всех 21 кадрах)",
+                      "Живое разгибание обоих локтей (~32° хода) и естественная биомеханика спринта с точным швом f00==f20",
+                      "Ноль клиппинга во всех 3 зонах (симметричный воротник, монолитный наплечник, 360° юбка)"
+                    ],
+                    "issues": []
+                  },
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "approach_attack",
@@ -1057,12 +1095,12 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5729853,
-                    "avg_quads": 61647
+                    "bytes": 5868448,
+                    "avg_quads": 63415
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_sheet.png",
                   "critique": null
                 },
                 {
@@ -1598,7 +1636,7 @@
             }
           ],
           "progress": {
-            "approved_clips": 3,
+            "approved_clips": 4,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
@@ -35246,5 +35284,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T09:16:43Z"
+  "generated_at": "2026-12-07T09:38:10Z"
 }
