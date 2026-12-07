@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T06:20:34Z",
+  "updated_at": "2026-12-07T06:30:32Z",
   "latest_note": "02_valaris_swordsman: anatomical straight-tapered trousers, sculpted calf curves, crisp steel greaves & natural A-stance boots",
   "characters": [
     {
@@ -292,8 +292,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4042605,
-                "avg_quads": 63667
+                "bytes": 3871574,
+                "avg_quads": 61076
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -1028,8 +1028,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4042605,
-                    "avg_quads": 63667
+                    "bytes": 3871574,
+                    "avg_quads": 61076
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -35246,5 +35246,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T06:20:34Z"
+  "generated_at": "2026-12-07T06:30:32Z"
 }
