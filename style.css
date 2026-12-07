@@ -405,6 +405,8 @@ code {
   padding: 7px 10px; color: var(--text); cursor: pointer; font-size: 12.5px; transition: all 0.12s;
 }
 .anim-item:hover { background: var(--bg-hover); border-color: var(--border); }
+.anim-item.approved { border-color: rgba(74,222,128,0.28); background: rgba(74,222,128,0.06); }
+.anim-item.approved:hover { border-color: rgba(74,222,128,0.48); background: rgba(74,222,128,0.10); }
 .anim-item.active { background: var(--gold-dim); border-color: rgba(232,190,107,0.5); color: var(--gold); font-weight: 650; }
 .anim-name { display: flex; align-items: center; gap: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dot { width: 8px; height: 8px; border-radius: 999px; flex-shrink: 0; }
@@ -413,6 +415,16 @@ code {
 .dot-gray { background: #5b657a; }
 .anim-score { font-size: 11px; font-weight: 700; color: var(--muted); flex-shrink: 0; }
 .anim-item.active .anim-score { color: var(--gold); }
+.approved-pill {
+  display: inline-flex; align-items: center; gap: 3px;
+  padding: 2px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 700;
+  background: var(--green-dim); color: var(--green); border: 1px solid rgba(74,222,128,0.42);
+  flex-shrink: 0; white-space: nowrap;
+}
+.user-approved-hero {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 15px; font-weight: 700; color: var(--green);
+}
 
 /* 3D VIEWPORT */
 .viewport-wrap {

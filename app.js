@@ -2886,7 +2886,7 @@ function renderCharactersGrid() {
       <div class="card-thumb">
         ${ch.thumbnail ? `<img src="${escAttr(ch.thumbnail)}" class="${isPixel ? 'pixel-art' : ''}" alt="${escAttr(ch.name)}" />` : '<span class="muted">No preview</span>'}
         <div class="card-badges">
-          ${prog.model_approved ? '<span class="badge badge-green">Model ✓</span>' : '<span class="badge badge-amber">Model WIP</span>'}
+          ${prog.model_approved ? `<span class="badge badge-green">${cl?.model_critique?.user_approved ? '✓ Модель принята' : 'Model ✓'}</span>` : '<span class="badge badge-amber">Model WIP</span>'}
           ${prog.portrait_approved ? '<span class="badge badge-green">Portraits ✓</span>' : ''}
         </div>
       </div>
@@ -2992,30 +2992,38 @@ function renderCriticDrawer(stageLabel, crit) {
     return;
   }
 
-  badge.className = `verdict-pill ${crit.approved ? 'badge-green' : 'badge-amber'}`;
-  badge.textContent = crit.approved ? '✓ APPROVED' : 'NEEDS REVISION';
-  hero.innerHTML = `<span class="score-big">${Number(crit.average_score || 0).toFixed(1)}</span><span class="score-outof">/ 10</span>`;
+  if (crit.user_approved) {
+    badge.className = 'verdict-pill badge-green';
+    badge.textContent = '✓ ПРИНЯТО';
+    hero.innerHTML = `<span class="user-approved-hero">✓ Принято пользователем</span>`;
+    meta.innerHTML = '';
+    bars.innerHTML = '';
+  } else {
+    badge.className = `verdict-pill ${crit.approved ? 'badge-green' : 'badge-amber'}`;
+    badge.textContent = crit.approved ? '✓ APPROVED' : 'NEEDS REVISION';
+    hero.innerHTML = `<span class="score-big">${Number(crit.average_score || 0).toFixed(1)}</span><span class="score-outof">/ 10</span>`;
 
-  const ic = crit.issue_counts || {};
-  meta.innerHTML = `
-    <span>Critical: <strong>${Number(ic.critical || 0)}</strong></span>
-    <span>Major: <strong>${Number(ic.major || 0)}</strong></span>
-    <span>Minor: <strong>${Number(ic.minor || 0)}</strong></span>
-    ${crit.inspected_views_count ? `<span>Free-Cam Views: <strong>${Number(crit.inspected_views_count)}</strong></span>` : ''}
-  `;
-
-  bars.innerHTML = '';
-  for (const [k, val] of Object.entries(crit.scores || {})) {
-    const numVal = Number(val || 0);
-    const pct = Math.max(0, Math.min(100, numVal * 10));
-    const col = numVal >= 8 ? '#4ade80' : (numVal >= 6 ? '#fbbf24' : '#f87171');
-    const r = document.createElement('div');
-    r.className = 'bar-row';
-    r.innerHTML = `
-      <div class="bar-lbl"><span>${escHtml(k.replace(/_/g, ' '))}</span><strong>${escHtml(numVal)}/10</strong></div>
-      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div>
+    const ic = crit.issue_counts || {};
+    meta.innerHTML = `
+      <span>Critical: <strong>${Number(ic.critical || 0)}</strong></span>
+      <span>Major: <strong>${Number(ic.major || 0)}</strong></span>
+      <span>Minor: <strong>${Number(ic.minor || 0)}</strong></span>
+      ${crit.inspected_views_count ? `<span>Free-Cam Views: <strong>${Number(crit.inspected_views_count)}</strong></span>` : ''}
     `;
-    bars.appendChild(r);
+
+    bars.innerHTML = '';
+    for (const [k, val] of Object.entries(crit.scores || {})) {
+      const numVal = Number(val || 0);
+      const pct = Math.max(0, Math.min(100, numVal * 10));
+      const col = numVal >= 8 ? '#4ade80' : (numVal >= 6 ? '#fbbf24' : '#f87171');
+      const r = document.createElement('div');
+      r.className = 'bar-row';
+      r.innerHTML = `
+        <div class="bar-lbl"><span>${escHtml(k.replace(/_/g, ' '))}</span><strong>${escHtml(numVal)}/10</strong></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div>
+      `;
+      bars.appendChild(r);
+    }
   }
 
   sum.textContent = crit.summary || '';
@@ -3167,10 +3175,14 @@ function renderAnimationList() {
 
   // Entry 1: Static 3D Rig (Live Modular Weapon Swap)
   const rigBtn = document.createElement('button');
-  rigBtn.className = `anim-item ${state.selectedClip === null ? 'active' : ''}`;
+  const rigApproved = Boolean(cl.model_critique?.approved);
+  rigBtn.className = `anim-item ${rigApproved ? 'approved' : ''} ${state.selectedClip === null ? 'active' : ''}`;
+  const rigRight = cl.model_critique?.user_approved
+    ? '<span class="approved-pill">✓ Принято</span>'
+    : `<span class="anim-score">${cl.model_critique ? Number(cl.model_critique.average_score || 0).toFixed(1) : '3D'}</span>`;
   rigBtn.innerHTML = `
-    <span class="anim-name"><span class="dot ${cl.model_critique?.approved ? 'dot-green' : 'dot-amber'}"></span>Static 3D Rig (Weapon Swap)</span>
-    <span class="anim-score">${cl.model_critique ? Number(cl.model_critique.average_score || 0).toFixed(1) : '3D'}</span>
+    <span class="anim-name"><span class="dot ${rigApproved ? 'dot-green' : 'dot-amber'}"></span>Static 3D Rig (Weapon Swap)</span>
+    ${rigRight}
   `;
   rigBtn.onclick = () => selectCharacterClip(null);
   list.appendChild(rigBtn);
@@ -3194,14 +3206,18 @@ function renderAnimationList() {
         && typeof state.selectedClip === 'object'
         && state.selectedClip.name === clip.name
         && (state.selectedClip.weapon_type || '') === (clip.weapon_type || '');
-      btn.className = `anim-item ${isAct ? 'active' : ''}`;
       const cr = clip.critique;
-      const dotCls = cr?.approved ? 'dot-green' : (cr ? 'dot-amber' : 'dot-gray');
+      const isApp = Boolean(cr?.approved);
+      btn.className = `anim-item ${isApp ? 'approved' : ''} ${isAct ? 'active' : ''}`;
+      const dotCls = isApp ? 'dot-green' : (cr ? 'dot-amber' : 'dot-gray');
       const tag3d = clip.vfanim ? '' : ' (GIF)';
       const camIcon = clip.cam_json ? ' 🎬' : '';
+      const scoreHtml = cr?.user_approved
+        ? '<span class="approved-pill">✓ Принято</span>'
+        : `<span class="anim-score">${cr ? Number(cr.average_score || 0).toFixed(1) : '—'}</span>`;
       btn.innerHTML = `
         <span class="anim-name"><span class="dot ${dotCls}"></span>${escHtml(clip.name)}${escHtml(tag3d)}${camIcon}</span>
-        <span class="anim-score">${cr ? Number(cr.average_score || 0).toFixed(1) : '—'}</span>
+        ${scoreHtml}
       `;
       btn.onclick = () => selectCharacterClip(clip);
       list.appendChild(btn);

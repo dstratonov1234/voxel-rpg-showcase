@@ -103,7 +103,24 @@
           "allowed_weapon_types": [
             "sword"
           ],
-          "model_critique": null,
+          "model_critique": {
+            "approved": true,
+            "user_approved": true,
+            "average_score": 10.0,
+            "scores": {},
+            "issue_counts": {
+              "critical": 0,
+              "major": 0,
+              "minor": 0
+            },
+            "summary": "3D-модель Мечника Валариса принята пользователем.",
+            "strengths": [
+              "Пропорции 1:7.5 выверены по референсу",
+              "Чистый силуэт красного сюрко, шлема-капеллины, лица и доспехов"
+            ],
+            "issues": [],
+            "inspected_views_count": 0
+          },
           "poses": {
             "weapon_type": "sword",
             "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/poses_sheet.png",
@@ -137,8 +154,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4828314,
-                "avg_quads": 54817
+                "bytes": 4860037,
+                "avg_quads": 55033
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -172,7 +189,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация idle_close принята пользователем.",
+                "strengths": [
+                  "Высокая собранная боевая стойка без просадки коленей",
+                  "Естественное положение рук, локтей и дуэльной гарды меча"
+                ],
+                "issues": [],
+                "inspected_views_count": 0
+              }
             },
             {
               "name": "idle_broken",
@@ -201,7 +235,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация idle_broken принята пользователем.",
+                "strengths": [
+                  "Выразительное тяжёлое дыхание и осанка истощения",
+                  "Колени по носкам и клинок безопасно над полом"
+                ],
+                "issues": [],
+                "inspected_views_count": 0
+              }
             },
             {
               "name": "approach_run",
@@ -822,8 +873,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5673124,
-                    "avg_quads": 63969
+                    "bytes": 4860037,
+                    "avg_quads": 55033
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -857,7 +908,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация idle_close принята пользователем.",
+                    "strengths": [
+                      "Высокая собранная боевая стойка без просадки коленей",
+                      "Естественное положение рук, локтей и дуэльной гарды меча"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 0
+                  }
                 },
                 {
                   "name": "idle_broken",
@@ -886,7 +954,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация idle_broken принята пользователем.",
+                    "strengths": [
+                      "Выразительное тяжёлое дыхание и осанка истощения",
+                      "Колени по носкам и клинок безопасно над полом"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 0
+                  }
                 },
                 {
                   "name": "approach_run",
@@ -1472,16 +1557,16 @@
                 }
               },
               "progress": {
-                "approved_clips": 0,
+                "approved_clips": 2,
                 "total_clips": 22,
                 "poses_approved": false
               }
             }
           ],
           "progress": {
-            "approved_clips": 0,
+            "approved_clips": 2,
             "total_clips": 22,
-            "model_approved": false,
+            "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false
           }
@@ -35127,5 +35212,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T04:46:58Z"
+  "generated_at": "2026-12-07T05:43:30Z"
 }
