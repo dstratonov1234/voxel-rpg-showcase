@@ -37,7 +37,10 @@ function escAttr(val) {
 // CANONICAL 12-MATERIAL PHYSICAL PBR CATALOG (MATCHING BLENDER 5.2 LOOKDEV)
 // ============================================================================
 const NUM_PBR_MATS = 12;
-const NUM_BUCKETS = NUM_PBR_MATS * 2; // 0..11 = Character, 12..23 = VFX (same 12 PBR materials!)
+const BUCKET_VFX_OFF = NUM_PBR_MATS;          // 12..23 = VFX
+const BUCKET_WEAPON_R_OFF = NUM_PBR_MATS * 2; // 24..35 = Baked Right-Hand Weapon (slot=1)
+const BUCKET_SHIELD_L_OFF = NUM_PBR_MATS * 3; // 36..47 = Baked Left-Hand Shield (slot=2)
+const NUM_BUCKETS = NUM_PBR_MATS * 4;         // 0..11 Body, 12..23 VFX, 24..35 WeaponR, 36..47 ShieldL
 const MAX_BUILT_FRAMES = 5;           // Bounded LRU GPU frame pool (~15-25 MB peak vs 2.4 GB!)
 const MAX_CACHED_CLIPS = 24;          // Bounded CPU decoded VFA stream cache (holds full 22-clip scenario hot!)
 
@@ -413,6 +416,8 @@ let envRT = null;
 let studioLights = null;
 let vfaGroup = null;
 let vfaMeshes = null; // Array(NUM_BUCKETS) of THREE.Mesh
+let vfaLiveSockets = null; // { weapon_r: THREE.Group, shield_l: THREE.Group }
+let vfaMountedIds = { weapon_r: null, shield_l: null };
 let sharedEmptyGeo = null;
 let lastTime = performance.now();
 let currentBounds = { center: new THREE.Vector3(0, 1.2, 0), height: 2.4, radius: 1.6 };
@@ -865,6 +870,8 @@ function clearStage() {
     }
     vfaMeshes = null;
   }
+  vfaLiveSockets = null;
+  vfaMountedIds = { weapon_r: null, shield_l: null };
   vfaGroup = null;
   if (state.vfaClip) {
     disposeClipGeometries(state.vfaClip);
@@ -1226,6 +1233,9 @@ function applySilhouetteAndToggles() {
     }
     obj.material = state.silhouette ? SIL_MAT : ORIG_MATS.get(obj);
   });
+  if (state.vfaClip && vfaMeshes) {
+    syncVfaFrameEquipment(state.frameIdx);
+  }
 }
 
 function setCameraPreset(preset) {
@@ -1337,6 +1347,7 @@ async function loadVfaAnim(url, signal) {
     const hasAo = (flags & 0x02) !== 0;
     const hasEdgeConvex = (flags & 0x04) !== 0;
     const centeredXy = (flags & 0x08) !== 0;
+    const hasEquipSlots = (flags & 0x10) !== 0;
 
     let off = 22;
     const palLin = new Float32Array(palLen * 3);
@@ -1409,6 +1420,7 @@ async function loadVfaAnim(url, signal) {
       isLoop,
       hasAo,
       centeredXy,
+      hasEquipSlots,
       hitstopFrame,
       hitstopMs,
       endHoldMs,
@@ -1560,14 +1572,17 @@ function buildVfaFrameBuckets(clip, frameIdx) {
   const { ox, oy, oz, xArr, yArr, zArr, duArr, dvArr, palIdx } = fr;
   const xyShift = centeredXy ? -0.5 : 0.0;
 
-  // Count quads across all 24 buckets (0..11 char, 12..23 VFX)
+  // Count quads across all 48 buckets (0..11 body, 12..23 VFX, 24..35 weapon_r, 36..47 shield_l)
   const counts = new Int32Array(NUM_BUCKETS);
   if (isV2) {
     const { axisFlags, matId } = fr;
     for (let i = 0; i < nq; i++) {
+      const af = axisFlags[i];
       const m = matId[i] < NUM_PBR_MATS ? matId[i] : 0;
-      const vfxOff = (axisFlags[i] & 0x08) !== 0 ? NUM_PBR_MATS : 0;
-      counts[vfxOff + m]++;
+      const offB = (af & 0x08) !== 0
+        ? BUCKET_VFX_OFF
+        : (((af >> 5) & 3) === 1 ? BUCKET_WEAPON_R_OFF : (((af >> 5) & 3) === 2 ? BUCKET_SHIELD_L_OFF : 0));
+      counts[offB + m]++;
     }
   } else {
     const { meta } = fr;
@@ -1575,7 +1590,7 @@ function buildVfaFrameBuckets(clip, frameIdx) {
       const rawM = meta[i] >> 3;
       const isVfx = rawM >= 4;
       const m = isVfx ? ((rawM - 4) & 3) : (rawM & 3);
-      counts[(isVfx ? NUM_PBR_MATS : 0) + m]++;
+      counts[(isVfx ? BUCKET_VFX_OFF : 0) + m]++;
     }
   }
 
@@ -1605,12 +1620,13 @@ function buildVfaFrameBuckets(clip, frameIdx) {
   const metaV1 = isV2 ? null : fr.meta;
 
   for (let i = 0; i < nq; i++) {
-    let ax, mat, isVfx, aoFlip;
+    let ax, mat, isVfx, aoFlip, eqSlot = 0;
     if (isV2) {
       const af = axisFlagsV2[i];
       ax = af & 7;
       isVfx = (af & 0x08) !== 0;
       aoFlip = (af & 0x10) !== 0;
+      eqSlot = (af >> 5) & 3;
       mat = matIdV2[i] < NUM_PBR_MATS ? matIdV2[i] : 0;
     } else {
       const m = metaV1[i];
@@ -1621,7 +1637,10 @@ function buildVfaFrameBuckets(clip, frameIdx) {
       aoFlip = false;
     }
 
-    const b = (isVfx ? NUM_PBR_MATS : 0) + mat;
+    const offB = isVfx
+      ? BUCKET_VFX_OFF
+      : (eqSlot === 1 ? BUCKET_WEAPON_R_OFF : (eqSlot === 2 ? BUCKET_SHIELD_L_OFF : 0));
+    const b = offB + mat;
     const bx = xArr[i] + ox + xyShift;
     const by = yArr[i] + oy + xyShift;
     const bz = zArr[i] + oz;
@@ -1813,6 +1832,101 @@ function getVfaFrameDurationSec(clip, frameIdx) {
   return baseSec;
 }
 
+function getLiveEquipSlotPolicy(slotName, clip = state.vfaClip, camTrack = state.camTrack) {
+  const cl = state.classObj;
+  const defId = (cl?.default_loadout?.[slotName]) || null;
+  const curId = state.loadout[slotName] || null;
+  const track = camTrack?.sockets?.[slotName];
+  const hasTrack = Array.isArray(track) && track.length > 0;
+  if (!hasTrack) {
+    return { supported: false, hideBaked: false, mountId: null };
+  }
+  if (curId === defId) {
+    // Exact default loadout -> render native baked VFA2 voxel equipment for maximum baked AO quality
+    return { supported: Boolean(clip?.hasEquipSlots || defId === null), hideBaked: false, mountId: null };
+  }
+  if (defId === null) {
+    // Character has no baked equipment in this slot -> any chosen GLB can mount cleanly on live socket!
+    return { supported: true, hideBaked: false, mountId: curId };
+  }
+  if (!clip?.hasEquipSlots) {
+    // Legacy VFA2 clip without baked weapon/shield slot mask cannot hide baked equipment yet
+    return { supported: false, hideBaked: false, mountId: null };
+  }
+  return { supported: true, hideBaked: true, mountId: curId };
+}
+
+function canLiveSwapInCurrentVfa(slotName) {
+  if (!state.vfaClip) return false;
+  const clip = state.vfaClip;
+  const camTrack = state.camTrack;
+  const cl = state.classObj;
+  const defId = (cl?.default_loadout?.[slotName]) || null;
+  const hasTrack = Array.isArray(camTrack?.sockets?.[slotName]) && camTrack.sockets[slotName].length > 0;
+  if (!hasTrack) return false;
+  return defId === null || Boolean(clip.hasEquipSlots);
+}
+
+async function syncVfaLiveEquipmentMeshes(token = null) {
+  if (!vfaLiveSockets || !state.vfaClip) return;
+  for (const slotName of ['weapon_r', 'shield_l']) {
+    const grp = vfaLiveSockets[slotName];
+    if (!grp) continue;
+    const pol = getLiveEquipSlotPolicy(slotName);
+    const wantId = pol.mountId;
+    if (vfaMountedIds[slotName] === wantId) continue;
+    while (grp.children.length > 0) grp.remove(grp.children[0]);
+    vfaMountedIds[slotName] = wantId;
+    if (!wantId) continue;
+    const wObj = state.manifest?.weapons?.find((w) => w.id === wantId);
+    if (!wObj?.glb) continue;
+    try {
+      const wScene = await loadGLB(wObj.glb);
+      if (token !== null && token !== loadToken) return;
+      if (!vfaLiveSockets || vfaLiveSockets[slotName] !== grp || vfaMountedIds[slotName] !== wantId) return;
+      grp.add(wScene);
+    } catch (err) {
+      console.warn(`Live VFA mount failed for ${wantId}:`, err);
+    }
+  }
+  applySilhouetteAndToggles();
+}
+
+function syncVfaFrameEquipment(frameIdx) {
+  const clip = state.vfaClip;
+  const camTrack = state.camTrack;
+  if (!clip || !vfaMeshes) return;
+  const polR = getLiveEquipSlotPolicy('weapon_r', clip, camTrack);
+  const polL = getLiveEquipSlotPolicy('shield_l', clip, camTrack);
+  for (let b = BUCKET_WEAPON_R_OFF; b < BUCKET_SHIELD_L_OFF; b++) {
+    const mesh = vfaMeshes[b];
+    mesh.visible = (mesh.geometry !== sharedEmptyGeo) && !polR.hideBaked;
+  }
+  for (let b = BUCKET_SHIELD_L_OFF; b < NUM_BUCKETS; b++) {
+    const mesh = vfaMeshes[b];
+    mesh.visible = (mesh.geometry !== sharedEmptyGeo) && !polL.hideBaked;
+  }
+  if (!vfaLiveSockets) return;
+  for (const [slotName, pol] of [['weapon_r', polR], ['shield_l', polL]]) {
+    const grp = vfaLiveSockets[slotName];
+    if (!grp) continue;
+    const track = camTrack?.sockets?.[slotName];
+    if (!pol.mountId || !Array.isArray(track) || track.length === 0) {
+      grp.visible = false;
+      continue;
+    }
+    const fi = Math.max(0, Math.min(track.length - 1, frameIdx));
+    const xf = track[fi];
+    if (!xf || xf.v === 0) {
+      grp.visible = false;
+      continue;
+    }
+    grp.position.set(xf.p[0], xf.p[1], xf.p[2]);
+    grp.quaternion.set(xf.q[0], xf.q[1], xf.q[2], xf.q[3]);
+    grp.visible = true;
+  }
+}
+
 function showVfaFrame(idx) {
   const clip = state.vfaClip;
   if (!clip || !vfaMeshes || clip.nFrames <= 0) return;
@@ -1823,10 +1937,11 @@ function showVfaFrame(idx) {
     const g = built.geos[b] || sharedEmptyGeo;
     const mesh = vfaMeshes[b];
     mesh.geometry = g;
-    const isVfx = b >= NUM_PBR_MATS;
+    const isVfx = b >= BUCKET_VFX_OFF && b < BUCKET_WEAPON_R_OFF;
     const hasGeo = g !== sharedEmptyGeo;
     mesh.visible = hasGeo && (!isVfx || (state.showVfx && !state.silhouette));
   }
+  syncVfaFrameEquipment(f);
   const scrubber = document.getElementById('frame-scrubber');
   scrubber.value = String(f);
   const label = `f${String(f).padStart(2, '0')} / ${clip.nFrames - 1}`;
@@ -1859,18 +1974,32 @@ function createVfaStageMeshes() {
   vfaMeshes = new Array(NUM_BUCKETS);
   for (let b = 0; b < NUM_BUCKETS; b++) {
     const matIdx = b % NUM_PBR_MATS;
-    const isVfx = b >= NUM_PBR_MATS;
+    const isVfx = b >= BUCKET_VFX_OFF && b < BUCKET_WEAPON_R_OFF;
     const mat = VFA_MATS[matIdx];
     const mesh = new THREE.Mesh(sharedEmptyGeo, mat);
     const isEmOrVoid = MAT_IS_EMISSIVE_OR_VOID[matIdx] === 1;
     mesh.castShadow = !isVfx && !isEmOrVoid;
     mesh.receiveShadow = !isEmOrVoid;
     mesh.userData.isVfx = isVfx;
+    mesh.userData.equipSlot = b >= BUCKET_WEAPON_R_OFF && b < BUCKET_SHIELD_L_OFF
+      ? 'weapon_r'
+      : (b >= BUCKET_SHIELD_L_OFF ? 'shield_l' : null);
     mesh.visible = false;
     ORIG_MATS.set(mesh, mat);
     vfaMeshes[b] = mesh;
     vfaGroup.add(mesh);
   }
+  vfaLiveSockets = {
+    weapon_r: new THREE.Group(),
+    shield_l: new THREE.Group(),
+  };
+  vfaLiveSockets.weapon_r.name = 'vfa_live_weapon_r';
+  vfaLiveSockets.shield_l.name = 'vfa_live_shield_l';
+  vfaLiveSockets.weapon_r.visible = false;
+  vfaLiveSockets.shield_l.visible = false;
+  vfaMountedIds = { weapon_r: null, shield_l: null };
+  vfaGroup.add(vfaLiveSockets.weapon_r);
+  vfaGroup.add(vfaLiveSockets.shield_l);
   stageRoot.add(vfaGroup);
 }
 
@@ -1983,10 +2112,14 @@ function showScenarioGlobalFrame(gIdx, opts = {}) {
     const gBuf = built.geos[b] || sharedEmptyGeo;
     const mesh = vfaMeshes[b];
     mesh.geometry = gBuf;
-    const isVfx = b >= NUM_PBR_MATS;
+    const isVfx = b >= BUCKET_VFX_OFF && b < BUCKET_WEAPON_R_OFF;
     const hasGeo = gBuf !== sharedEmptyGeo;
     mesh.visible = hasGeo && (!isVfx || (state.showVfx && !state.silhouette));
   }
+  if (stepChanged) {
+    void syncVfaLiveEquipmentMeshes();
+  }
+  syncVfaFrameEquipment(clipFrame);
 
   const scrubber = document.getElementById('frame-scrubber');
   scrubber.value = String(g);
@@ -2192,6 +2325,8 @@ async function loadCharacterVfaClip(vfanimUrl, label, isPoses = false, resetCam 
     state.playing = !isPoses;
 
     createVfaStageMeshes();
+    await syncVfaLiveEquipmentMeshes(token);
+    if (token !== loadToken) return;
 
     const scrubber = document.getElementById('frame-scrubber');
     scrubber.min = '0';
@@ -2214,7 +2349,9 @@ async function loadCharacterVfaClip(vfanimUrl, label, isPoses = false, resetCam 
     }
     const verTag = clip.version >= 2 ? 'VFA2' : 'VFA1';
     const camTag = state.camTrack ? ' · 🎬 Cine Cam' : '';
-    document.getElementById('hud-mode-label').textContent = `3D ${verTag} · ${label} (${clip.nFrames}f @ ${clip.fps}fps)${camTag}`;
+    const swapTag = (getLiveEquipSlotPolicy('weapon_r').mountId || getLiveEquipSlotPolicy('shield_l').mountId || getLiveEquipSlotPolicy('weapon_r').hideBaked)
+      ? ' · ⚔ Live Swap' : '';
+    document.getElementById('hud-mode-label').textContent = `3D ${verTag} · ${label} (${clip.nFrames}f @ ${clip.fps}fps)${camTag}${swapTag}`;
   } catch (err) {
     if (token !== loadToken || err?.name === 'AbortError') return;
     document.getElementById('hud-mode-label').textContent = `3D anim unavailable: ${err.message}`;
@@ -2804,6 +2941,8 @@ async function startScenario(presetOrCustom, resetCam = false) {
     state.playing = true;
 
     createVfaStageMeshes();
+    await syncVfaLiveEquipmentMeshes(token);
+    if (token !== loadToken) return;
 
     const scrubber = document.getElementById('frame-scrubber');
     scrubber.min = '0';
@@ -3566,11 +3705,23 @@ function wireEvents() {
   document.getElementById('sel-weapon-r').onchange = async (e) => {
     state.loadout.weapon_r = e.target.value || null;
     state.mediaTab = '3d';
+    if (state.vfaClip && canLiveSwapInCurrentVfa('weapon_r')) {
+      await syncVfaLiveEquipmentMeshes();
+      const hint = document.getElementById('equip-hint');
+      if (hint) hint.textContent = 'Live 3D weapon swap active directly inside playing VFA2 animation!';
+      return;
+    }
     await selectCharacterClip(null, false);
   };
   document.getElementById('sel-shield-l').onchange = async (e) => {
     state.loadout.shield_l = e.target.value || null;
     state.mediaTab = '3d';
+    if (state.vfaClip && canLiveSwapInCurrentVfa('shield_l')) {
+      await syncVfaLiveEquipmentMeshes();
+      const hint = document.getElementById('equip-hint');
+      if (hint) hint.textContent = 'Live 3D offhand swap active directly inside playing VFA2 animation!';
+      return;
+    }
     await selectCharacterClip(null, false);
   };
 
