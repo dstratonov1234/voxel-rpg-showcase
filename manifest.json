@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T08:55:44Z",
-  "latest_note": "02_valaris_swordsman: Variant B Low-Forward Charge sword orientation in approach_run (37-49 deg natural wrist, straight-forward blade, 0 clipping)",
+  "updated_at": "2026-12-07T09:07:59Z",
+  "latest_note": "02_valaris_swordsman: fluid dynamic right-elbow extension (115-149 deg) & coupled forward sword pitch arc (-25..+17 deg) in approach_run",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -292,8 +292,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3670590,
-                "avg_quads": 58102
+                "bytes": 3666950,
+                "avg_quads": 58140
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -1028,8 +1028,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3670590,
-                    "avg_quads": 58102
+                    "bytes": 3666950,
+                    "avg_quads": 58140
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -35246,5 +35246,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T08:55:44Z"
+  "generated_at": "2026-12-07T09:07:59Z"
 }
