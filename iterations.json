@@ -1,5 +1,101 @@
 [
   {
+    "id": "iter-1796611303",
+    "timestamp": "2026-12-07T02:41:43Z",
+    "character": "",
+    "stage": "all_23_complete",
+    "clip": "",
+    "note": "Wave 5 complete — ALL 23/23 Oleg classes built!",
+    "changed": [
+      "weapon:arrow/astral_star_arrow",
+      "weapon:bow/astral_crescent_bow",
+      "weapon:halberd/astral_astrolabe_lance",
+      "weapon:staff/astral_astrolabe_scepter",
+      "weapon:sword/astral_eclipse_sword",
+      "weapon:tome/astral_codex",
+      "19_t4_aspect_of_sword:battle_body.glb",
+      "19_t4_aspect_of_sword:battle.glb",
+      "19_t4_aspect_of_sword:sword:_poses",
+      "19_t4_aspect_of_sword:idle_far.gif",
+      "19_t4_aspect_of_sword:idle_far_cam.json",
+      "19_t4_aspect_of_sword:idle_far.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 506
+  },
+  {
+    "id": "iter-1796609121",
+    "timestamp": "2026-12-07T02:05:21Z",
+    "character": "",
+    "stage": "wave4_complete",
+    "clip": "",
+    "note": "Wave 4 complete (19/23): 17_t3_royal_knight, 18_t3_samurai, 04_valaris_cavalry, 11_t2_stalker",
+    "changed": [
+      "weapon:halberd/royal_banner_halberd",
+      "weapon:offhand_blade/samurai_wakizashi",
+      "weapon:sword/samurai_katana",
+      "04_valaris_cavalry:battle_body.glb",
+      "04_valaris_cavalry:battle.glb",
+      "04_valaris_cavalry:lance:_poses",
+      "04_valaris_cavalry:idle_far.gif",
+      "04_valaris_cavalry:idle_far_cam.json",
+      "04_valaris_cavalry:idle_far.vfanim",
+      "04_valaris_cavalry:idle_close_cam.json",
+      "04_valaris_cavalry:idle_close.vfanim",
+      "04_valaris_cavalry:idle_broken_cam.json"
+    ],
+    "approved_clips": 3,
+    "total_clips": 418
+  },
+  {
+    "id": "iter-1796606952",
+    "timestamp": "2026-12-07T01:29:12Z",
+    "character": "",
+    "stage": "wave3_complete",
+    "clip": "",
+    "note": "Wave 3 complete (15/23): 13_t2_archbishop, 14_t2_explorer, 15_t2_sorcerer, 16_t3_warmaster",
+    "changed": [
+      "weapon:arrow/explorer_arrow",
+      "weapon:axe/warmaster_axe_r",
+      "weapon:bow/explorer_hunting_bow",
+      "weapon:offhand_blade/warmaster_axe_l",
+      "weapon:tome/archbishop_solar_grimoire",
+      "weapon:tome/valaris_arcane_tome",
+      "13_t2_archbishop:battle_body.glb",
+      "13_t2_archbishop:battle.glb",
+      "13_t2_archbishop:tome:_poses",
+      "13_t2_archbishop:idle_far.gif",
+      "13_t2_archbishop:idle_far_cam.json",
+      "13_t2_archbishop:idle_far.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 330
+  },
+  {
+    "id": "iter-1796604957",
+    "timestamp": "2026-12-07T00:55:57Z",
+    "character": "",
+    "stage": "wave2_complete",
+    "clip": "",
+    "note": "Wave 2 complete (11/23): 08_bandit_knife, 09_t2_berserker, 10_t2_swordmaster, 12_t2_commander",
+    "changed": [
+      "weapon:axe/desert_crescent_axe",
+      "weapon:dagger/bandit_serrated_knife",
+      "weapon:halberd/valaris_commander_halberd",
+      "weapon:sword/desert_curved_sabre",
+      "08_bandit_knife:battle_body.glb",
+      "08_bandit_knife:battle.glb",
+      "08_bandit_knife:dagger:_poses",
+      "08_bandit_knife:idle_far.gif",
+      "08_bandit_knife:idle_far_cam.json",
+      "08_bandit_knife:idle_far.vfanim",
+      "08_bandit_knife:idle_close_cam.json",
+      "08_bandit_knife:idle_close.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 242
+  },
+  {
     "id": "iter-1796603330",
     "timestamp": "2026-12-07T00:28:50Z",
     "character": "",
@@ -1778,56 +1874,6 @@
     "stage": "battle_poses",
     "clip": "_poses",
     "note": "20_t4_aspect_of_axe: battle_poses -> WIP (5.8/10)",
-    "changed": [],
-    "approved_clips": 0,
-    "total_clips": 44
-  },
-  {
-    "id": "iter-1796343044",
-    "timestamp": "2026-12-04T00:10:44Z",
-    "character": "spearman",
-    "stage": "battle_poses",
-    "clip": "_poses",
-    "note": "spearman: battle_poses -> APPROVED (9.0/10)",
-    "changed": [
-      "20_t4_aspect_of_axe:_poses",
-      "spearman:_poses"
-    ],
-    "approved_clips": 0,
-    "total_clips": 44
-  },
-  {
-    "id": "iter-1796342680",
-    "timestamp": "2026-12-04T00:04:40Z",
-    "character": "spearman",
-    "stage": "battle_model",
-    "clip": "",
-    "note": "spearman: battle_model -> APPROVED (9.2/10)",
-    "changed": [
-      "spearman:battle_body.glb",
-      "spearman:battle.glb"
-    ],
-    "approved_clips": 0,
-    "total_clips": 44
-  },
-  {
-    "id": "iter-1796342258",
-    "timestamp": "2026-12-03T23:57:38Z",
-    "character": "spearman",
-    "stage": "battle_model",
-    "clip": "",
-    "note": "spearman: battle_model -> WIP (7.6/10)",
-    "changed": [],
-    "approved_clips": 0,
-    "total_clips": 44
-  },
-  {
-    "id": "iter-1796342140",
-    "timestamp": "2026-12-03T23:55:40Z",
-    "character": "",
-    "stage": "weapon:spear/iron_levy_spear:battle",
-    "clip": "",
-    "note": "weapon:spear/iron_levy_spear:battle: weapon:spear/iron_levy_spear:battle -> APPROVED (9.0/10)",
     "changed": [],
     "approved_clips": 0,
     "total_clips": 44
