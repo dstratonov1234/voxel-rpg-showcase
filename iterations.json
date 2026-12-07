@@ -1,5 +1,29 @@
 [
   {
+    "id": "iter-1796613680",
+    "timestamp": "2026-12-07T03:21:20Z",
+    "character": "02_valaris_swordsman",
+    "stage": "iterate_02_valaris_swordsman",
+    "clip": "",
+    "note": "Fix 02_valaris_swordsman seamless full-coat A-line skirt + XPBD cloth physics",
+    "changed": [
+      "02_valaris_swordsman:battle.glb",
+      "02_valaris_swordsman:sword:_poses",
+      "02_valaris_swordsman:idle_far.gif",
+      "02_valaris_swordsman:idle_far_cam.json",
+      "02_valaris_swordsman:idle_far.vfanim",
+      "02_valaris_swordsman:idle_close_cam.json",
+      "02_valaris_swordsman:idle_close.vfanim",
+      "02_valaris_swordsman:idle_broken_cam.json",
+      "02_valaris_swordsman:idle_broken.vfanim",
+      "02_valaris_swordsman:approach_run.gif",
+      "02_valaris_swordsman:approach_run_cam.json",
+      "02_valaris_swordsman:approach_run.vfanim"
+    ],
+    "approved_clips": 3,
+    "total_clips": 506
+  },
+  {
     "id": "iter-1796611303",
     "timestamp": "2026-12-07T02:41:43Z",
     "character": "",
@@ -1864,17 +1888,6 @@
     "changed": [
       "20_t4_aspect_of_axe:_poses"
     ],
-    "approved_clips": 0,
-    "total_clips": 44
-  },
-  {
-    "id": "iter-1796343087",
-    "timestamp": "2026-12-04T00:11:27Z",
-    "character": "20_t4_aspect_of_axe",
-    "stage": "battle_poses",
-    "clip": "_poses",
-    "note": "20_t4_aspect_of_axe: battle_poses -> WIP (5.8/10)",
-    "changed": [],
     "approved_clips": 0,
     "total_clips": 44
   }

@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T02:41:43Z",
-  "latest_note": "Wave 5 complete — ALL 23/23 Oleg classes built!",
+  "updated_at": "2026-12-07T03:21:20Z",
+  "latest_note": "Fix 02_valaris_swordsman seamless full-coat A-line skirt + XPBD cloth physics",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -137,8 +137,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5785237,
-                "avg_quads": 65004
+                "bytes": 5673124,
+                "avg_quads": 63969
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -166,8 +166,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5162246,
-                "avg_quads": 67030
+                "bytes": 4577828,
+                "avg_quads": 59414
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_cam.json",
               "gif": null,
@@ -195,8 +195,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5856119,
-                "avg_quads": 65283
+                "bytes": 5375365,
+                "avg_quads": 60148
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_cam.json",
               "gif": null,
@@ -224,12 +224,12 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4312540,
-                "avg_quads": 67335
+                "bytes": 3971246,
+                "avg_quads": 61849
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_sheet.png",
               "critique": null
             },
             {
@@ -253,8 +253,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6308748,
-                "avg_quads": 67850
+                "bytes": 5729853,
+                "avg_quads": 61647
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_cam.json",
               "gif": null,
@@ -282,8 +282,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4144550,
-                "avg_quads": 67863
+                "bytes": 3734016,
+                "avg_quads": 61278
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_cam.json",
               "gif": null,
@@ -311,8 +311,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4972572,
-                "avg_quads": 67595
+                "bytes": 4509515,
+                "avg_quads": 61398
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
               "gif": null,
@@ -340,8 +340,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5461980,
-                "avg_quads": 68234
+                "bytes": 4915443,
+                "avg_quads": 61418
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -369,8 +369,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5434059,
-                "avg_quads": 67918
+                "bytes": 4857185,
+                "avg_quads": 60715
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
               "gif": null,
@@ -398,8 +398,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7664004,
-                "avg_quads": 68571
+                "bytes": 6916000,
+                "avg_quads": 61803
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_3_combo_cam.json",
               "gif": null,
@@ -427,8 +427,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6989249,
-                "avg_quads": 71384
+                "bytes": 6281339,
+                "avg_quads": 64384
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_heavy_smash_cam.json",
               "gif": null,
@@ -456,8 +456,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7558905,
-                "avg_quads": 67513
+                "bytes": 6771594,
+                "avg_quads": 60395
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/skill_cam.json",
               "gif": null,
@@ -485,8 +485,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9095518,
-                "avg_quads": 75143
+                "bytes": 8236551,
+                "avg_quads": 68213
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit.gif",
@@ -514,8 +514,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6821423,
-                "avg_quads": 69992
+                "bytes": 6532290,
+                "avg_quads": 67268
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.gif",
@@ -543,8 +543,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4207292,
-                "avg_quads": 68503
+                "bytes": 3857171,
+                "avg_quads": 62910
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
               "gif": null,
@@ -572,8 +572,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6405102,
-                "avg_quads": 68628
+                "bytes": 5827542,
+                "avg_quads": 62461
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_cam.json",
               "gif": null,
@@ -601,8 +601,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4132852,
-                "avg_quads": 67771
+                "bytes": 3726985,
+                "avg_quads": 61295
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
               "gif": null,
@@ -630,8 +630,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4508154,
-                "avg_quads": 67276
+                "bytes": 4020540,
+                "avg_quads": 59889
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_cam.json",
               "gif": null,
@@ -659,8 +659,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6767132,
-                "avg_quads": 68317
+                "bytes": 6087616,
+                "avg_quads": 61393
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
               "gif": null,
@@ -688,8 +688,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5010736,
-                "avg_quads": 67835
+                "bytes": 4560800,
+                "avg_quads": 61830
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_cam.json",
               "gif": null,
@@ -717,8 +717,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4142669,
-                "avg_quads": 67902
+                "bytes": 3743032,
+                "avg_quads": 61496
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light_cam.json",
               "gif": null,
@@ -746,8 +746,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5743587,
-                "avg_quads": 66697
+                "bytes": 5241428,
+                "avg_quads": 60990
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break_cam.json",
               "gif": null,
@@ -777,8 +777,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 2386427,
-                "avg_quads": 67546
+                "bytes": 2291560,
+                "avg_quads": 65336
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start_cam.json",
               "gif": null,
@@ -822,8 +822,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5785237,
-                    "avg_quads": 65004
+                    "bytes": 5673124,
+                    "avg_quads": 63969
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -851,8 +851,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5162246,
-                    "avg_quads": 67030
+                    "bytes": 4577828,
+                    "avg_quads": 59414
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_cam.json",
                   "gif": null,
@@ -880,8 +880,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5856119,
-                    "avg_quads": 65283
+                    "bytes": 5375365,
+                    "avg_quads": 60148
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_cam.json",
                   "gif": null,
@@ -909,12 +909,12 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4312540,
-                    "avg_quads": 67335
+                    "bytes": 3971246,
+                    "avg_quads": 61849
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_sheet.png",
                   "critique": null
                 },
                 {
@@ -938,8 +938,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6308748,
-                    "avg_quads": 67850
+                    "bytes": 5729853,
+                    "avg_quads": 61647
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_cam.json",
                   "gif": null,
@@ -967,8 +967,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4144550,
-                    "avg_quads": 67863
+                    "bytes": 3734016,
+                    "avg_quads": 61278
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_cam.json",
                   "gif": null,
@@ -996,8 +996,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4972572,
-                    "avg_quads": 67595
+                    "bytes": 4509515,
+                    "avg_quads": 61398
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
                   "gif": null,
@@ -1025,8 +1025,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5461980,
-                    "avg_quads": 68234
+                    "bytes": 4915443,
+                    "avg_quads": 61418
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -1054,8 +1054,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5434059,
-                    "avg_quads": 67918
+                    "bytes": 4857185,
+                    "avg_quads": 60715
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
                   "gif": null,
@@ -1083,8 +1083,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7664004,
-                    "avg_quads": 68571
+                    "bytes": 6916000,
+                    "avg_quads": 61803
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_3_combo_cam.json",
                   "gif": null,
@@ -1112,8 +1112,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6989249,
-                    "avg_quads": 71384
+                    "bytes": 6281339,
+                    "avg_quads": 64384
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_heavy_smash_cam.json",
                   "gif": null,
@@ -1141,8 +1141,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7558905,
-                    "avg_quads": 67513
+                    "bytes": 6771594,
+                    "avg_quads": 60395
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/skill_cam.json",
                   "gif": null,
@@ -1170,8 +1170,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9095518,
-                    "avg_quads": 75143
+                    "bytes": 8236551,
+                    "avg_quads": 68213
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit.gif",
@@ -1199,8 +1199,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6821423,
-                    "avg_quads": 69992
+                    "bytes": 6532290,
+                    "avg_quads": 67268
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.gif",
@@ -1228,8 +1228,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4207292,
-                    "avg_quads": 68503
+                    "bytes": 3857171,
+                    "avg_quads": 62910
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
                   "gif": null,
@@ -1257,8 +1257,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6405102,
-                    "avg_quads": 68628
+                    "bytes": 5827542,
+                    "avg_quads": 62461
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_cam.json",
                   "gif": null,
@@ -1286,8 +1286,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4132852,
-                    "avg_quads": 67771
+                    "bytes": 3726985,
+                    "avg_quads": 61295
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
                   "gif": null,
@@ -1315,8 +1315,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4508154,
-                    "avg_quads": 67276
+                    "bytes": 4020540,
+                    "avg_quads": 59889
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_cam.json",
                   "gif": null,
@@ -1344,8 +1344,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6767132,
-                    "avg_quads": 68317
+                    "bytes": 6087616,
+                    "avg_quads": 61393
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
                   "gif": null,
@@ -1373,8 +1373,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5010736,
-                    "avg_quads": 67835
+                    "bytes": 4560800,
+                    "avg_quads": 61830
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_cam.json",
                   "gif": null,
@@ -1402,8 +1402,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4142669,
-                    "avg_quads": 67902
+                    "bytes": 3743032,
+                    "avg_quads": 61496
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light_cam.json",
                   "gif": null,
@@ -1431,8 +1431,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5743587,
-                    "avg_quads": 66697
+                    "bytes": 5241428,
+                    "avg_quads": 60990
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break_cam.json",
                   "gif": null,
@@ -1462,8 +1462,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 2386427,
-                    "avg_quads": 67546
+                    "bytes": 2291560,
+                    "avg_quads": 65336
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start_cam.json",
                   "gif": null,
