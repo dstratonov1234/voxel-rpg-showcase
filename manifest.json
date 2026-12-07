@@ -154,8 +154,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4860037,
-                "avg_quads": 55033
+                "bytes": 4797651,
+                "avg_quads": 54697
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -873,8 +873,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4860037,
-                    "avg_quads": 55033
+                    "bytes": 4797651,
+                    "avg_quads": 54697
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -35212,5 +35212,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T05:43:30Z"
+  "generated_at": "2026-12-07T06:03:19Z"
 }
