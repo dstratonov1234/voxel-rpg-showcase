@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T20:45:50Z",
-  "latest_note": "02_valaris_swordsman: переделан reposition_step в 2-шаговый фланговый обход по дуге (25f, +82 vox, орбитальный разворот корпуса и камеры -20°)",
+  "updated_at": "2026-12-07T21:01:24Z",
+  "latest_note": "02_valaris_swordsman: reposition_step принят (6/22 ✓); опубликован кастомный retreat_backstep (25f, атлетичный отпрыг с защитой и постановкой меча в пол IDLE_FAR)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -400,7 +400,26 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация reposition_step принята пользователем (2-шаговый фланговый обход по дуге 25f, +82 vox вбок / -16 vox вперёд, орбитальный разворот корпуса -62° и камеры -20°, 0.000 vox проскальзывания и 0 клиппинга).",
+                "strengths": [
+                  "Два чётких тактовых шага по фланговой дуге с 0.000 vox проскальзывания стоп и точными 0.0000 vox швами IDLE_CLOSE -> shift(IDLE_CLOSE)",
+                  "Выразительная смена угла атаки: срез корпуса до -62° с фиксацией взгляда (+56°) и собранной высокой дуэльной защитой меча",
+                  "Ноль пересечений и 100% правильная ориентация кромки клинка + живые 6-DOF сокеты подмены оружия"
+                ],
+                "issues": []
+              },
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "retreat_backstep",
@@ -412,7 +431,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 23,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -424,12 +443,12 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4317395,
-                "avg_quads": 59776
+                "bytes": 4824518,
+                "avg_quads": 61531
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_sheet.png",
               "critique": null
             },
             {
@@ -1196,7 +1215,26 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация reposition_step принята пользователем (2-шаговый фланговый обход по дуге 25f, +82 vox вбок / -16 vox вперёд, орбитальный разворот корпуса -62° и камеры -20°, 0.000 vox проскальзывания и 0 клиппинга).",
+                    "strengths": [
+                      "Два чётких тактовых шага по фланговой дуге с 0.000 vox проскальзывания стоп и точными 0.0000 vox швами IDLE_CLOSE -> shift(IDLE_CLOSE)",
+                      "Выразительная смена угла атаки: срез корпуса до -62° с фиксацией взгляда (+56°) и собранной высокой дуэльной защитой меча",
+                      "Ноль пересечений и 100% правильная ориентация кромки клинка + живые 6-DOF сокеты подмены оружия"
+                    ],
+                    "issues": []
+                  },
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "retreat_backstep",
@@ -1208,7 +1246,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 23,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1220,12 +1258,12 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4317395,
-                    "avg_quads": 59776
+                    "bytes": 4824518,
+                    "avg_quads": 61531
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_sheet.png",
                   "critique": null
                 },
                 {
@@ -1718,7 +1756,7 @@
             }
           ],
           "progress": {
-            "approved_clips": 5,
+            "approved_clips": 6,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
@@ -35366,5 +35404,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T20:45:50Z"
+  "generated_at": "2026-12-07T21:01:24Z"
 }
