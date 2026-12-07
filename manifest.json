@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T20:06:50Z",
-  "latest_note": "02_valaris_swordsman: исправлен переворот лезвия вверх на однолезвийном оружии (katana/sabre/axe/halberd) во всех 23 клипах и vfa.py weapon_hand_lock_w",
+  "updated_at": "2026-12-07T20:45:50Z",
+  "latest_note": "02_valaris_swordsman: переделан reposition_step в 2-шаговый фланговый обход по дуге (25f, +82 vox, орбитальный разворот корпуса и камеры -20°)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -382,7 +382,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -394,8 +394,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3661831,
-                "avg_quads": 61171
+                "bytes": 5023584,
+                "avg_quads": 63456
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step.gif",
@@ -1178,7 +1178,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1190,8 +1190,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3661831,
-                    "avg_quads": 61171
+                    "bytes": 5023584,
+                    "avg_quads": 63456
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/reposition_step.gif",
@@ -35366,5 +35366,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T20:06:50Z"
+  "generated_at": "2026-12-07T20:45:50Z"
 }
