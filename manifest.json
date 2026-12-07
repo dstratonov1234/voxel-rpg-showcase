@@ -160,7 +160,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация idle_far (опора на меч) принята пользователем.",
+                "strengths": [
+                  "Жёсткая фиксация острия на камне (0.0000 вокс скольжения)",
+                  "Точная посадка руки на навершии и живое дыхание плеч, корпуса и плаща"
+                ],
+                "issues": [],
+                "inspected_views_count": 0
+              }
             },
             {
               "name": "idle_close",
@@ -879,7 +896,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация idle_far (опора на меч) принята пользователем.",
+                    "strengths": [
+                      "Жёсткая фиксация острия на камне (0.0000 вокс скольжения)",
+                      "Точная посадка руки на навершии и живое дыхание плеч, корпуса и плаща"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 0
+                  }
                 },
                 {
                   "name": "idle_close",
@@ -1557,14 +1591,14 @@
                 }
               },
               "progress": {
-                "approved_clips": 2,
+                "approved_clips": 3,
                 "total_clips": 22,
                 "poses_approved": false
               }
             }
           ],
           "progress": {
-            "approved_clips": 2,
+            "approved_clips": 3,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
@@ -35212,5 +35246,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T06:03:19Z"
+  "generated_at": "2026-12-07T06:07:45Z"
 }
