@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T23:34:52Z",
-  "latest_note": "02_valaris_swordsman: attack_1 принят (8/22 ✓); починен системный баг скачка предплечья в vfa.py (обновлены idle_far и approach_attack); опубликован кастомный HEMA attack_2_followup (27f, восходящий бэкхэнд Unterhau снизу-слева вверх-вправо)",
+  "updated_at": "2026-12-07T23:55:14Z",
+  "latest_note": "02_valaris_swordsman: полнотелый апгрейд attack_1 и attack_2_followup — глубокий перенос веса на ногах, мощный выпад/шаг, скрутка корпуса и активная работа левой руки в замахе и противовесе",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -492,8 +492,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5342292,
-                "avg_quads": 62763
+                "bytes": 5516221,
+                "avg_quads": 64634
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -541,8 +541,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5188212,
-                "avg_quads": 60960
+                "bytes": 5337958,
+                "avg_quads": 62630
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
@@ -1345,8 +1345,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5342292,
-                    "avg_quads": 62763
+                    "bytes": 5516221,
+                    "avg_quads": 64634
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -1394,8 +1394,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5188212,
-                    "avg_quads": 60960
+                    "bytes": 5337958,
+                    "avg_quads": 62630
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
@@ -35480,5 +35480,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T23:34:52Z"
+  "generated_at": "2026-12-07T23:55:14Z"
 }
