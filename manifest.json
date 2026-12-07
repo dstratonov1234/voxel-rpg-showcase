@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T03:21:20Z",
-  "latest_note": "Fix 02_valaris_swordsman seamless full-coat A-line skirt + XPBD cloth physics",
+  "updated_at": "2026-12-07T03:31:43Z",
+  "latest_note": "02_valaris_swordsman: updated 3D model proportions (H=212 heroic 1:7.8, broad A-line coat, compact kettle hat)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
