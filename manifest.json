@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T18:58:28Z",
-  "latest_note": "02_valaris_swordsman: approach_attack принят (5/22 ✓); починена живая 3D подмена оружия и щита прямо в VFA2-анимациях; добавлен кастомный боковой шаг reposition_step",
+  "updated_at": "2026-12-07T20:06:50Z",
+  "latest_note": "02_valaris_swordsman: исправлен переворот лезвия вверх на однолезвийном оружии (katana/sabre/axe/halberd) во всех 23 клипах и vfa.py weapon_hand_lock_w",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -35366,5 +35366,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T18:58:28Z"
+  "generated_at": "2026-12-07T20:06:50Z"
 }
