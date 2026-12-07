@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T07:47:18Z",
-  "latest_note": "02_valaris_swordsman: unified zero-clipping solver (neck cowl/collar, solid steel pauldron dome, 360-degree skirt/leg envelope) on approach_run",
+  "updated_at": "2026-12-07T08:37:53Z",
+  "latest_note": "Engine upgrade: universal VoxelLayer priority compositing & layered geometric containment (symmetric standing collar, solid steel pauldron, 360 skirt)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -292,8 +292,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3679847,
-                "avg_quads": 58443
+                "bytes": 3703925,
+                "avg_quads": 58827
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -1028,8 +1028,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3679847,
-                    "avg_quads": 58443
+                    "bytes": 3703925,
+                    "avg_quads": 58827
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -35246,5 +35246,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T07:47:18Z"
+  "generated_at": "2026-12-07T08:37:53Z"
 }
