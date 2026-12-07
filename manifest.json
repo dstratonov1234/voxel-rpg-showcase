@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T03:31:43Z",
-  "latest_note": "02_valaris_swordsman: updated 3D model proportions (H=212 heroic 1:7.8, broad A-line coat, compact kettle hat)",
+  "updated_at": "2026-12-07T03:41:11Z",
+  "latest_note": "02_valaris_swordsman: reference-matched face, rounded kettle hat, carmine coat & satin steel",
   "characters": [
     {
       "id": "02_valaris_swordsman",
