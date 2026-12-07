@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T21:01:24Z",
-  "latest_note": "02_valaris_swordsman: reposition_step принят (6/22 ✓); опубликован кастомный retreat_backstep (25f, атлетичный отпрыг с защитой и постановкой меча в пол IDLE_FAR)",
+  "updated_at": "2026-12-07T22:41:02Z",
+  "latest_note": "02_valaris_swordsman: переделан retreat_backstep (27f) — естественный разворот меча в полёте, втыкание острия при приземлении и перенос веса/опора на меч в IDLE_FAR",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -431,7 +431,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 25,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -443,8 +443,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4824518,
-                "avg_quads": 61531
+                "bytes": 5198946,
+                "avg_quads": 61510
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.gif",
@@ -1246,7 +1246,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 25,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1258,8 +1258,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4824518,
-                    "avg_quads": 61531
+                    "bytes": 5198946,
+                    "avg_quads": 61510
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.gif",
@@ -35404,5 +35404,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T21:01:24Z"
+  "generated_at": "2026-12-07T22:41:02Z"
 }
