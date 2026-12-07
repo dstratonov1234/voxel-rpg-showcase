@@ -137,8 +137,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5673124,
-                "avg_quads": 63969
+                "bytes": 4839449,
+                "avg_quads": 54974
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -166,12 +166,12 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4577828,
-                "avg_quads": 59414
+                "bytes": 4661840,
+                "avg_quads": 61293
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_sheet.png",
               "critique": null
             },
             {
@@ -195,12 +195,12 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5375365,
-                "avg_quads": 60148
+                "bytes": 5376581,
+                "avg_quads": 60787
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_sheet.png",
               "critique": null
             },
             {
@@ -35126,5 +35126,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 120
+  "iteration_count": 120,
+  "generated_at": "2026-12-07T04:27:33Z"
 }
