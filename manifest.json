@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T22:58:02Z",
-  "latest_note": "02_valaris_swordsman: retreat_backstep принят (7/22 ✓); опубликован кастомный HEMA attack_1 (27f, косой Mittelhau справа-налево с выпадом, 3D-дугой клинка и фронтальной Cine Cam)",
+  "updated_at": "2026-12-07T23:34:52Z",
+  "latest_note": "02_valaris_swordsman: attack_1 принят (8/22 ✓); починен системный баг скачка предплечья в vfa.py (обновлены idle_far и approach_attack); опубликован кастомный HEMA attack_2_followup (27f, восходящий бэкхэнд Unterhau снизу-слева вверх-вправо)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -155,8 +155,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4511870,
-                "avg_quads": 51819
+                "bytes": 4507601,
+                "avg_quads": 51783
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -337,16 +337,16 @@
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 12,
-                "hitstop_ms": 85,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 254,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5881223,
-                "avg_quads": 63665
+                "bytes": 5880299,
+                "avg_quads": 63642
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack.gif",
@@ -498,7 +498,26 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация attack_1 принята пользователем (27f, hitstop=11, косой HEMA Mittelhau справа-налево с разворотом плеч -68°, выпадом передней ноги без проскальзывания, точной 3D-дугой клинка и фронтальной Cine Cam).",
+                "strengths": [
+                  "Чёткая кинетическая цепь HEMA Mittelhau: открытый замах (-68°) -> выпад передней стопы (-16 -> -36) при жёстко зафиксированной задней (0.000 vox скольжения) -> пронос на всю длину руки (elR=145°) -> быстрый отшаг в IDLE_CLOSE",
+                  "Точная 3D-дуга steel_slash_arc прямо по траектории лезвия и фронтальный заход Cine Cam (+22° на f11) без висящего белого шлейфа",
+                  "Ноль пересечений, 0 перевёрнутых кадров кромки для однолезвийного оружия, 0.0000 vox швы и живые 6-DOF сокеты"
+                ],
+                "issues": []
+              },
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "attack_2_followup",
@@ -510,11 +529,11 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 25,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 12,
-                "hitstop_ms": 85,
+                "hitstop_frame": 11,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
@@ -522,12 +541,12 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4799399,
-                "avg_quads": 60971
+                "bytes": 5188212,
+                "avg_quads": 60960
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_sheet.png",
               "critique": null
             },
             {
@@ -989,8 +1008,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4511870,
-                    "avg_quads": 51819
+                    "bytes": 4507601,
+                    "avg_quads": 51783
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_far.gif",
@@ -1171,16 +1190,16 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 12,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5881223,
-                    "avg_quads": 63665
+                    "bytes": 5880299,
+                    "avg_quads": 63642
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_attack.gif",
@@ -1332,7 +1351,26 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация attack_1 принята пользователем (27f, hitstop=11, косой HEMA Mittelhau справа-налево с разворотом плеч -68°, выпадом передней ноги без проскальзывания, точной 3D-дугой клинка и фронтальной Cine Cam).",
+                    "strengths": [
+                      "Чёткая кинетическая цепь HEMA Mittelhau: открытый замах (-68°) -> выпад передней стопы (-16 -> -36) при жёстко зафиксированной задней (0.000 vox скольжения) -> пронос на всю длину руки (elR=145°) -> быстрый отшаг в IDLE_CLOSE",
+                      "Точная 3D-дуга steel_slash_arc прямо по траектории лезвия и фронтальный заход Cine Cam (+22° на f11) без висящего белого шлейфа",
+                      "Ноль пересечений, 0 перевёрнутых кадров кромки для однолезвийного оружия, 0.0000 vox швы и живые 6-DOF сокеты"
+                    ],
+                    "issues": []
+                  },
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "attack_2_followup",
@@ -1344,11 +1382,11 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 25,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 12,
-                    "hitstop_ms": 85,
+                    "hitstop_frame": 11,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -1356,12 +1394,12 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4799399,
-                    "avg_quads": 60971
+                    "bytes": 5188212,
+                    "avg_quads": 60960
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_sheet.png",
                   "critique": null
                 },
                 {
@@ -1787,14 +1825,14 @@
                 }
               },
               "progress": {
-                "approved_clips": 7,
+                "approved_clips": 8,
                 "total_clips": 22,
                 "poses_approved": false
               }
             }
           ],
           "progress": {
-            "approved_clips": 7,
+            "approved_clips": 8,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
@@ -35442,5 +35480,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T22:58:02Z"
+  "generated_at": "2026-12-07T23:34:52Z"
 }
