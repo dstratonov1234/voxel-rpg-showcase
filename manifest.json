@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T08:37:53Z",
-  "latest_note": "Engine upgrade: universal VoxelLayer priority compositing & layered geometric containment (symmetric standing collar, solid steel pauldron, 360 skirt)",
+  "updated_at": "2026-12-07T08:55:44Z",
+  "latest_note": "02_valaris_swordsman: Variant B Low-Forward Charge sword orientation in approach_run (37-49 deg natural wrist, straight-forward blade, 0 clipping)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -292,8 +292,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3703925,
-                "avg_quads": 58827
+                "bytes": 3670590,
+                "avg_quads": 58102
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -1028,8 +1028,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3703925,
-                    "avg_quads": 58827
+                    "bytes": 3670590,
+                    "avg_quads": 58102
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run.gif",
@@ -35246,5 +35246,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T08:37:53Z"
+  "generated_at": "2026-12-07T08:55:44Z"
 }
