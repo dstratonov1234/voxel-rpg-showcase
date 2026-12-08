@@ -2400,12 +2400,12 @@
           "turnaround": "assets/characters/03_valaris_archer/valaris_archer/turnaround.png",
           "rig_summary": {
             "dimensions_vox": [
-              73,
-              37,
-              187
+              75,
+              35,
+              199
             ],
-            "total_voxels": 119190,
-            "palette_colors": 424,
+            "total_voxels": 127613,
+            "palette_colors": 310,
             "parts": [
               "pelvis",
               "torso",
@@ -2470,7 +2470,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4712335,
+              "frames": 28,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "idle_close",
@@ -2499,7 +2503,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4216638,
+              "frames": 24,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "idle_broken",
@@ -2528,7 +2536,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4964254,
+              "frames": 28,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "approach_run",
@@ -2557,7 +2569,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 3711685,
+              "frames": 20,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "approach_attack",
@@ -2586,7 +2602,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 5116434,
+              "frames": 29,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "reposition_step",
@@ -2615,7 +2635,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 3406722,
+              "frames": 19,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "retreat_backstep",
@@ -2644,7 +2668,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4031407,
+              "frames": 23,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "attack_1",
@@ -2673,7 +2701,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4357668,
+              "frames": 25,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "attack_2_followup",
@@ -2702,7 +2734,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4387886,
+              "frames": 25,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "attack_3_combo",
@@ -2731,7 +2767,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 6189470,
+              "frames": 35,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "attack_heavy_smash",
@@ -2760,7 +2800,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 5688753,
+              "frames": 31,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "skill",
@@ -2789,7 +2833,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 6105436,
+              "frames": 35,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "crit",
@@ -2818,7 +2866,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 7461899,
+              "frames": 39,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "attack_ranged",
@@ -2847,7 +2899,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 5303498,
+              "frames": 31,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "dodge_evade",
@@ -2876,7 +2932,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 3507521,
+              "frames": 19,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "dodge_to_counter",
@@ -2905,7 +2965,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 5181474,
+              "frames": 29,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "guard_clang",
@@ -2934,7 +2998,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 3394103,
+              "frames": 19,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "parry_deflect",
@@ -2963,7 +3031,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 3688539,
+              "frames": 21,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "parry_counter",
@@ -2992,7 +3064,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 5416737,
+              "frames": 31,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "clash_recoil",
@@ -3021,7 +3097,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4155915,
+              "frames": 23,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "hurt_light",
@@ -3050,7 +3130,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 3377145,
+              "frames": 19,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             },
             {
               "name": "hurt_heavy_break",
@@ -3079,7 +3163,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 4801592,
+              "frames": 27,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             }
           ],
           "transitions": {
@@ -3110,7 +3198,11 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_start_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 1996660,
+              "frames": 11,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-08T22:24:40Z"
             }
           },
           "weapon_styles": [
@@ -3155,7 +3247,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4712335,
+                  "frames": 28,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "idle_close",
@@ -3184,7 +3280,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4216638,
+                  "frames": 24,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "idle_broken",
@@ -3213,7 +3313,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4964254,
+                  "frames": 28,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "approach_run",
@@ -3242,7 +3346,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 3711685,
+                  "frames": 20,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "approach_attack",
@@ -3271,7 +3379,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 5116434,
+                  "frames": 29,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "reposition_step",
@@ -3300,7 +3412,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 3406722,
+                  "frames": 19,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "retreat_backstep",
@@ -3329,7 +3445,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4031407,
+                  "frames": 23,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "attack_1",
@@ -3358,7 +3478,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4357668,
+                  "frames": 25,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "attack_2_followup",
@@ -3387,7 +3511,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4387886,
+                  "frames": 25,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "attack_3_combo",
@@ -3416,7 +3544,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 6189470,
+                  "frames": 35,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "attack_heavy_smash",
@@ -3445,7 +3577,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 5688753,
+                  "frames": 31,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "skill",
@@ -3474,7 +3610,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 6105436,
+                  "frames": 35,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "crit",
@@ -3503,7 +3643,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 7461899,
+                  "frames": 39,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "attack_ranged",
@@ -3532,7 +3676,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 5303498,
+                  "frames": 31,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "dodge_evade",
@@ -3561,7 +3709,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 3507521,
+                  "frames": 19,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "dodge_to_counter",
@@ -3590,7 +3742,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 5181474,
+                  "frames": 29,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "guard_clang",
@@ -3619,7 +3775,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 3394103,
+                  "frames": 19,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "parry_deflect",
@@ -3648,7 +3808,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 3688539,
+                  "frames": 21,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "parry_counter",
@@ -3677,7 +3841,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 5416737,
+                  "frames": 31,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "clash_recoil",
@@ -3706,7 +3874,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4155915,
+                  "frames": 23,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "hurt_light",
@@ -3735,7 +3907,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 3377145,
+                  "frames": 19,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 },
                 {
                   "name": "hurt_heavy_break",
@@ -3764,7 +3940,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 4801592,
+                  "frames": 27,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 }
               ],
               "transitions": {
@@ -3795,7 +3975,11 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_start_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 1996660,
+                  "frames": 11,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-08T22:24:40Z"
                 }
               },
               "progress": {
@@ -35610,7 +35794,7 @@
       "weapon_type": "arrow",
       "weapon_id": "valaris_war_arrow",
       "name": "Valaris War Arrow",
-      "summary": "Weathered ash-wood war arrow gripped near the horned V-nock at (0,0,0) with barred bone-and-rust-red three-vane feather fletching, grained ash shaft, iron ferrule collar, and forged barbed steel bodkin broadhead.",
+      "summary": "Sleek Valaris war arrow (79 vox / 0.81 m) gripped near the horned V-nock at (0,0,0) with crisp ivory-white and charcoal-black barred three-vane goose-feather fletching, slender ash-wood shaft, iron ferrule collar, and forged barbed pewter-steel bodkin broadhead.",
       "socket": "weapon_r",
       "glb": "assets/weapons/arrow/valaris_war_arrow/weapon.glb",
       "turnaround": "assets/weapons/arrow/valaris_war_arrow/turnaround.png",
@@ -35676,7 +35860,7 @@
       "weapon_type": "bow",
       "weapon_id": "valaris_recurve_bow",
       "name": "Valaris Recurve Bow",
-      "summary": "Weathered dark ash-wood recurve war bow (~119 vox tall) held in the left palm at a pale cord-wrapped grip strictly at (0,0,0), with tapered dark wooden limbs sweeping along +Z/-Z to carved horn nock tips and a crisp straight taut hemp bowstring along +Y.",
+      "summary": "Tall slender chestnut-yew war longbow (171 vox / 1.80 m) held in the left palm at a leather-and-hemp-collar riser grip strictly at (0,0,0), with gracefully curved tapered yew limbs sweeping to dark carved horn nocks and a razor-straight taut pale hemp bowstring.",
       "socket": "shield_l",
       "glb": "assets/weapons/bow/valaris_recurve_bow/weapon.glb",
       "turnaround": "assets/weapons/bow/valaris_recurve_bow/turnaround.png",
@@ -35968,5 +36152,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-08T21:53:14Z"
+  "generated_at": "2026-12-08T22:24:40Z"
 }
