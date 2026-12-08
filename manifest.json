@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T02:21:49Z",
-  "latest_note": "Valaris Swordsman: attack_2_followup апрувнут (9/22 ✓); новый bespoke 09. attack_3_combo (35f, hitstop=24) — 3-ударная серия: диагональный форхэнд (f07) → бэкхэнд с подшагом (f14) → закладка у ребра (f19) → глубокий фехтовальный протыкающий выпад (f24, 166°/164°, spear_pierce_streak, 0.000 скольжения).",
+  "updated_at": "2026-12-08T03:59:30Z",
+  "latest_note": "Valaris Swordsman: attack_3_combo принята (10/22 ✓); новый bespoke 10. attack_heavy_smash (31f, hitstop=18) — сокрушающий удар в прыжке: пружинный присед → взлёт +42 vox с высокой группировкой ног и замахом над шлемом (f11) → метеоритный удар в землю (164°/163°) с каменной ударной волной, осколками и искрами (f18).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -596,7 +596,26 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_3_combo_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация attack_3_combo принята пользователем с первого раза (35f, hitstop=24, 3-ударная серия: диагональный форхэнд -> слитный обратный бэкхэнд с подшагом -> закладка меча у ребра -> глубокий фехтовальный протыкающий выпад на 44 vox со стальным шлейфом пробития).",
+                "strengths": [
+                  "Три абсолютно разных боевых вектора с честным продвижением и поочерёдным отшагом (0.000 vox скольжения стоп, 0.000 ошибки IK): форхэнд (f07) -> бэкхэнд (f14) -> протыкающий выпад (f24)",
+                  "Полная работа тела и живое разгибание локтей на обеих руках (elR: 94°->162°, 98°->163°, 86°->166°; elL: 150°->102°->158°, 104°->158°, 148°->116°->164°)",
+                  "Эффектный финишер с spear_pierce_streak, искрами на острие и разворотом Cine Cam в 3/4-профиль (az - 18°), 0 флипов костей и 0 пересечений брони"
+                ],
+                "issues": []
+              },
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "attack_heavy_smash",
@@ -620,8 +639,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6251946,
-                "avg_quads": 64665
+                "bytes": 6658034,
+                "avg_quads": 67092
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_heavy_smash_cam.json",
               "gif": null,
@@ -1468,7 +1487,26 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_3_combo_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация attack_3_combo принята пользователем с первого раза (35f, hitstop=24, 3-ударная серия: диагональный форхэнд -> слитный обратный бэкхэнд с подшагом -> закладка меча у ребра -> глубокий фехтовальный протыкающий выпад на 44 vox со стальным шлейфом пробития).",
+                    "strengths": [
+                      "Три абсолютно разных боевых вектора с честным продвижением и поочерёдным отшагом (0.000 vox скольжения стоп, 0.000 ошибки IK): форхэнд (f07) -> бэкхэнд (f14) -> протыкающий выпад (f24)",
+                      "Полная работа тела и живое разгибание локтей на обеих руках (elR: 94°->162°, 98°->163°, 86°->166°; elL: 150°->102°->158°, 104°->158°, 148°->116°->164°)",
+                      "Эффектный финишер с spear_pierce_streak, искрами на острие и разворотом Cine Cam в 3/4-профиль (az - 18°), 0 флипов костей и 0 пересечений брони"
+                    ],
+                    "issues": []
+                  },
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "attack_heavy_smash",
@@ -1492,8 +1530,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6251946,
-                    "avg_quads": 64665
+                    "bytes": 6658034,
+                    "avg_quads": 67092
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_heavy_smash_cam.json",
                   "gif": null,
@@ -1863,20 +1901,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 9,
+                "approved_clips": 10,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman: attack_2_followup апрувнут (9/22 ✓); новый bespoke 09. attack_3_combo (35f, hitstop=24) — 3-ударная серия: диагональный форхэнд (f07) → бэкхэнд с подшагом (f14) → закладка у ребра (f19) → глубокий фехтовальный протыкающий выпад (f24, 166°/164°, spear_pierce_streak, 0.000 скольжения)."
+                "latest_note": "Valaris Swordsman: attack_3_combo принята (10/22 ✓); новый bespoke 10. attack_heavy_smash (31f, hitstop=18) — сокрушающий удар в прыжке: пружинный присед → взлёт +42 vox с высокой группировкой ног и замахом над шлемом (f11) → метеоритный удар в землю (164°/163°) с каменной ударной волной, осколками и искрами (f18)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 9,
+            "approved_clips": 10,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman: attack_2_followup апрувнут (9/22 ✓); новый bespoke 09. attack_3_combo (35f, hitstop=24) — 3-ударная серия: диагональный форхэнд (f07) → бэкхэнд с подшагом (f14) → закладка у ребра (f19) → глубокий фехтовальный протыкающий выпад (f24, 166°/164°, spear_pierce_streak, 0.000 скольжения)."
+            "latest_note": "Valaris Swordsman: attack_3_combo принята (10/22 ✓); новый bespoke 10. attack_heavy_smash (31f, hitstop=18) — сокрушающий удар в прыжке: пружинный присед → взлёт +42 vox с высокой группировкой ног и замахом над шлемом (f11) → метеоритный удар в землю (164°/163°) с каменной ударной волной, осколками и искрами (f18)."
           }
         }
       ]
@@ -35520,5 +35558,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T02:21:49Z"
+  "generated_at": "2026-12-08T03:59:30Z"
 }
