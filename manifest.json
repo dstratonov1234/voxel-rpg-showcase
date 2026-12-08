@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T07:11:13Z",
-  "latest_note": "Valaris Swordsman (13/22 ✓ — принят 12. crit!): переделан 13. attack_ranged (v1, Valaris Tempest Draw, 31f, hitstop=15, IDLE_FAR -> IDLE_FAR) — приземлённый рыцарский размах с чистой серебристой воздушной волной (без фиолетовой магии!): плавный подъём воткнутого меча с шагом назад в упор → глубокое скручивание (-65°) → взрывной хлёсткий срез на полном вытяжении (elR=166°, elL=160°, wrist ≤ 54.7°, edge.vel ≈ +0.90, 0.000 slide), срывающий острую воздушную дугу с дорожкой каменной пыли по арене → шаг обратно и точная постановка клинка на камень (стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T07:25:21Z",
+  "latest_note": "Valaris Swordsman (13/22 ✓): переделан 13. attack_ranged (v2b, Valaris Spinning Hurl, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — настоящий бросок самого 3D-меча с вращением в полёте (без энергетической волны!): чёткий захват рукояти и прямой вертикальный подъём клинка с камня (f00–f06) → бросковый замах (f08, wrist ≤ 55.1°) → силовой бросок (f12, elR=165°, 0.000 slide) → сам 3D-меч (включая живой сокет weapon_r) летит с полным переворотом (-60°/кадр), бьёт искрами на f18 (hitstop) и по высокой дуге вращается прямо в поднятую руку (f26) → чёткая постановка клинка остриём обратно на камень (стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -768,20 +768,20 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 35,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 15,
+                "hitstop_frame": 18,
                 "hitstop_ms": 85,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 6526798,
-                "avg_quads": 66470
+                "bytes": 7005973,
+                "avg_quads": 63120
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.gif",
@@ -1711,20 +1711,20 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 35,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 15,
+                    "hitstop_frame": 18,
                     "hitstop_ms": 85,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 6526798,
-                    "avg_quads": 66470
+                    "bytes": 7005973,
+                    "avg_quads": 63120
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.gif",
@@ -2008,7 +2008,7 @@
                 "approved_clips": 13,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (13/22 ✓ — принят 12. crit!): переделан 13. attack_ranged (v1, Valaris Tempest Draw, 31f, hitstop=15, IDLE_FAR -> IDLE_FAR) — приземлённый рыцарский размах с чистой серебристой воздушной волной (без фиолетовой магии!): плавный подъём воткнутого меча с шагом назад в упор → глубокое скручивание (-65°) → взрывной хлёсткий срез на полном вытяжении (elR=166°, elL=160°, wrist ≤ 54.7°, edge.vel ≈ +0.90, 0.000 slide), срывающий острую воздушную дугу с дорожкой каменной пыли по арене → шаг обратно и точная постановка клинка на камень (стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (13/22 ✓): переделан 13. attack_ranged (v2b, Valaris Spinning Hurl, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — настоящий бросок самого 3D-меча с вращением в полёте (без энергетической волны!): чёткий захват рукояти и прямой вертикальный подъём клинка с камня (f00–f06) → бросковый замах (f08, wrist ≤ 55.1°) → силовой бросок (f12, elR=165°, 0.000 slide) → сам 3D-меч (включая живой сокет weapon_r) летит с полным переворотом (-60°/кадр), бьёт искрами на f18 (hitstop) и по высокой дуге вращается прямо в поднятую руку (f26) → чёткая постановка клинка остриём обратно на камень (стыки 0.0000 vox)."
               }
             }
           ],
@@ -2018,7 +2018,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (13/22 ✓ — принят 12. crit!): переделан 13. attack_ranged (v1, Valaris Tempest Draw, 31f, hitstop=15, IDLE_FAR -> IDLE_FAR) — приземлённый рыцарский размах с чистой серебристой воздушной волной (без фиолетовой магии!): плавный подъём воткнутого меча с шагом назад в упор → глубокое скручивание (-65°) → взрывной хлёсткий срез на полном вытяжении (elR=166°, elL=160°, wrist ≤ 54.7°, edge.vel ≈ +0.90, 0.000 slide), срывающий острую воздушную дугу с дорожкой каменной пыли по арене → шаг обратно и точная постановка клинка на камень (стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (13/22 ✓): переделан 13. attack_ranged (v2b, Valaris Spinning Hurl, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — настоящий бросок самого 3D-меча с вращением в полёте (без энергетической волны!): чёткий захват рукояти и прямой вертикальный подъём клинка с камня (f00–f06) → бросковый замах (f08, wrist ≤ 55.1°) → силовой бросок (f12, elR=165°, 0.000 slide) → сам 3D-меч (включая живой сокет weapon_r) летит с полным переворотом (-60°/кадр), бьёт искрами на f18 (hitstop) и по высокой дуге вращается прямо в поднятую руку (f26) → чёткая постановка клинка остриём обратно на камень (стыки 0.0000 vox)."
           }
         }
       ]
@@ -35662,5 +35662,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T07:11:13Z"
+  "generated_at": "2026-12-08T07:25:21Z"
 }
