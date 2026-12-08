@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T20:40:41Z",
-  "latest_note": "Valaris Swordsman (18/22 ✓ — parry_deflect v1 approved!): 18. parry_counter v1 (Valaris Imperial Deflect-Estoc, 33f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — начинается точно с одобренного парирования Quarte -> Tierce (f00..f09, искры на f05 + чистая J-дуга сбивания), затем мгновенно падает в плотную фехтовальную зарядку на f12 и взрывается классическим глубоким выпадом-уколом (74.5-вокс база, вылет клинка 1.84 м, wrist=8.3° на пробитии f18 hitstop, сверхзвуковой стально-алый след spear_pierce_streak + вспышка на острие, MAX BONE 41.64°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T20:57:48Z",
+  "latest_note": "Valaris Swordsman (18/22 ✓): 18. parry_counter v2 (Valaris Recoil-Cleave Counter, 35f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный импакт на отбивании Quarte (f05, крупные искры + толчок камеры) отбрасывает правую руку с мечом далеко назад-вправо за спину (f07..f12, корпус скручивается до -55°), превращая саму отдачу удара в глубокий горизонтальный замах, из которого мечник без паузы взрывается ровным 190° горизонтальным контр-разрубом (f15..f19, hitstop на пике дуги f18, wrist=12.7°, MAX BONE 49.08°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -1003,7 +1003,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 33,
+                "frames": 35,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 18,
@@ -1015,8 +1015,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6647955,
-                "avg_quads": 63389
+                "bytes": 7158418,
+                "avg_quads": 64255
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.gif",
@@ -2031,7 +2031,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 33,
+                    "frames": 35,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 18,
@@ -2043,8 +2043,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6647955,
-                    "avg_quads": 63389
+                    "bytes": 7158418,
+                    "avg_quads": 64255
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.gif",
@@ -2178,7 +2178,7 @@
                 "approved_clips": 18,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (18/22 ✓ — parry_deflect v1 approved!): 18. parry_counter v1 (Valaris Imperial Deflect-Estoc, 33f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — начинается точно с одобренного парирования Quarte -> Tierce (f00..f09, искры на f05 + чистая J-дуга сбивания), затем мгновенно падает в плотную фехтовальную зарядку на f12 и взрывается классическим глубоким выпадом-уколом (74.5-вокс база, вылет клинка 1.84 м, wrist=8.3° на пробитии f18 hitstop, сверхзвуковой стально-алый след spear_pierce_streak + вспышка на острие, MAX BONE 41.64°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (18/22 ✓): 18. parry_counter v2 (Valaris Recoil-Cleave Counter, 35f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный импакт на отбивании Quarte (f05, крупные искры + толчок камеры) отбрасывает правую руку с мечом далеко назад-вправо за спину (f07..f12, корпус скручивается до -55°), превращая саму отдачу удара в глубокий горизонтальный замах, из которого мечник без паузы взрывается ровным 190° горизонтальным контр-разрубом (f15..f19, hitstop на пике дуги f18, wrist=12.7°, MAX BONE 49.08°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
               }
             }
           ],
@@ -2188,7 +2188,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (18/22 ✓ — parry_deflect v1 approved!): 18. parry_counter v1 (Valaris Imperial Deflect-Estoc, 33f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — начинается точно с одобренного парирования Quarte -> Tierce (f00..f09, искры на f05 + чистая J-дуга сбивания), затем мгновенно падает в плотную фехтовальную зарядку на f12 и взрывается классическим глубоким выпадом-уколом (74.5-вокс база, вылет клинка 1.84 м, wrist=8.3° на пробитии f18 hitstop, сверхзвуковой стально-алый след spear_pierce_streak + вспышка на острие, MAX BONE 41.64°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (18/22 ✓): 18. parry_counter v2 (Valaris Recoil-Cleave Counter, 35f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный импакт на отбивании Quarte (f05, крупные искры + толчок камеры) отбрасывает правую руку с мечом далеко назад-вправо за спину (f07..f12, корпус скручивается до -55°), превращая саму отдачу удара в глубокий горизонтальный замах, из которого мечник без паузы взрывается ровным 190° горизонтальным контр-разрубом (f15..f19, hitstop на пике дуги f18, wrist=12.7°, MAX BONE 49.08°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35831,6 +35831,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 134,
-  "generated_at": "2026-12-08T20:40:41Z"
+  "iteration_count": 135,
+  "generated_at": "2026-12-08T20:57:48Z"
 }
