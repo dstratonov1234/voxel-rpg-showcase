@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T03:59:30Z",
-  "latest_note": "Valaris Swordsman: attack_3_combo принята (10/22 ✓); новый bespoke 10. attack_heavy_smash (31f, hitstop=18) — сокрушающий удар в прыжке: пружинный присед → взлёт +42 vox с высокой группировкой ног и замахом над шлемом (f11) → метеоритный удар в землю (164°/163°) с каменной ударной волной, осколками и искрами (f18).",
+  "updated_at": "2026-12-08T04:34:04Z",
+  "latest_note": "Valaris Swordsman (10/22 ✓): переделан 10. attack_heavy_smash (v2g, 31f, hitstop=18) — 100% приземлённый тяжёлый рыцарский разлом без прыжка: глубокий замах-подъём с опорой на вбитую заднюю ногу (0.000 slide) → высокий топот коленом (z=35.5, f12–f13) → взрывной 5-кадровый сокрушительный удар с полным разгибанием локтей (165°/164°) прямо в камень (tipZ=8.4→4.5) + ударная просадка с выдёргиванием клинка и суровые каменные комья + волна пыли без магических колец.",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -631,16 +631,16 @@
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 18,
-                "hitstop_ms": 85,
+                "hitstop_ms": 105,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 6658034,
-                "avg_quads": 67092
+                "bytes": 6644561,
+                "avg_quads": 67542
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_heavy_smash_cam.json",
               "gif": null,
@@ -1522,16 +1522,16 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 18,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 105,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 6658034,
-                    "avg_quads": 67092
+                    "bytes": 6644561,
+                    "avg_quads": 67542
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_heavy_smash_cam.json",
                   "gif": null,
@@ -1904,7 +1904,7 @@
                 "approved_clips": 10,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman: attack_3_combo принята (10/22 ✓); новый bespoke 10. attack_heavy_smash (31f, hitstop=18) — сокрушающий удар в прыжке: пружинный присед → взлёт +42 vox с высокой группировкой ног и замахом над шлемом (f11) → метеоритный удар в землю (164°/163°) с каменной ударной волной, осколками и искрами (f18)."
+                "latest_note": "Valaris Swordsman (10/22 ✓): переделан 10. attack_heavy_smash (v2g, 31f, hitstop=18) — 100% приземлённый тяжёлый рыцарский разлом без прыжка: глубокий замах-подъём с опорой на вбитую заднюю ногу (0.000 slide) → высокий топот коленом (z=35.5, f12–f13) → взрывной 5-кадровый сокрушительный удар с полным разгибанием локтей (165°/164°) прямо в камень (tipZ=8.4→4.5) + ударная просадка с выдёргиванием клинка и суровые каменные комья + волна пыли без магических колец."
               }
             }
           ],
@@ -1914,7 +1914,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman: attack_3_combo принята (10/22 ✓); новый bespoke 10. attack_heavy_smash (31f, hitstop=18) — сокрушающий удар в прыжке: пружинный присед → взлёт +42 vox с высокой группировкой ног и замахом над шлемом (f11) → метеоритный удар в землю (164°/163°) с каменной ударной волной, осколками и искрами (f18)."
+            "latest_note": "Valaris Swordsman (10/22 ✓): переделан 10. attack_heavy_smash (v2g, 31f, hitstop=18) — 100% приземлённый тяжёлый рыцарский разлом без прыжка: глубокий замах-подъём с опорой на вбитую заднюю ногу (0.000 slide) → высокий топот коленом (z=35.5, f12–f13) → взрывной 5-кадровый сокрушительный удар с полным разгибанием локтей (165°/164°) прямо в камень (tipZ=8.4→4.5) + ударная просадка с выдёргиванием клинка и суровые каменные комья + волна пыли без магических колец."
           }
         }
       ]
@@ -35558,5 +35558,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T03:59:30Z"
+  "generated_at": "2026-12-08T04:34:04Z"
 }
