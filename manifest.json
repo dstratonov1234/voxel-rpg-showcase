@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T19:18:34Z",
-  "latest_note": "Valaris Swordsman (16/22 ✓): обновлён 16. guard_clang v3 (Sword-as-Shield + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — рукоятка и жёстко зафиксированный полумечевой клинок (s=38, hand_l_grip_w=1.0) вынесены далеко вперёд как стальной щит (grip_rel.y: -58.5, на отжиме -62.0), задняя правая нога отставлена в мощный диагональный упор (foot_r=[-18, +46.5], стойка 62.5 вокс), единый силовой толчок от пятки на f12 (MAX BONE 54.87°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T19:27:16Z",
+  "latest_note": "Valaris Swordsman (16/22 ✓): 16. guard_clang v4 (Flush Palm-on-Flat Shield Block + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — клинок развёрнут широкой плоскостью к ладони и врагу как щит, левая латная перчатка через weapon-local hand_l_shaft_offset упирается строго вплотную в заднюю плоскую грань лезвия (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь меч на всех кадрах f04..f12!), рукоятка вынесена вперёд, задняя нога в мощном диагональном упоре [-18, +46.5] (MAX BONE 53.66°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -921,8 +921,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4849490,
-                "avg_quads": 61710
+                "bytes": 4858801,
+                "avg_quads": 61765
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
@@ -1915,8 +1915,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4849490,
-                    "avg_quads": 61710
+                    "bytes": 4858801,
+                    "avg_quads": 61765
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
@@ -2110,7 +2110,7 @@
                 "approved_clips": 16,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (16/22 ✓): обновлён 16. guard_clang v3 (Sword-as-Shield + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — рукоятка и жёстко зафиксированный полумечевой клинок (s=38, hand_l_grip_w=1.0) вынесены далеко вперёд как стальной щит (grip_rel.y: -58.5, на отжиме -62.0), задняя правая нога отставлена в мощный диагональный упор (foot_r=[-18, +46.5], стойка 62.5 вокс), единый силовой толчок от пятки на f12 (MAX BONE 54.87°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (16/22 ✓): 16. guard_clang v4 (Flush Palm-on-Flat Shield Block + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — клинок развёрнут широкой плоскостью к ладони и врагу как щит, левая латная перчатка через weapon-local hand_l_shaft_offset упирается строго вплотную в заднюю плоскую грань лезвия (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь меч на всех кадрах f04..f12!), рукоятка вынесена вперёд, задняя нога в мощном диагональном упоре [-18, +46.5] (MAX BONE 53.66°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox)."
               }
             }
           ],
@@ -2120,7 +2120,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (16/22 ✓): обновлён 16. guard_clang v3 (Sword-as-Shield + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — рукоятка и жёстко зафиксированный полумечевой клинок (s=38, hand_l_grip_w=1.0) вынесены далеко вперёд как стальной щит (grip_rel.y: -58.5, на отжиме -62.0), задняя правая нога отставлена в мощный диагональный упор (foot_r=[-18, +46.5], стойка 62.5 вокс), единый силовой толчок от пятки на f12 (MAX BONE 54.87°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (16/22 ✓): 16. guard_clang v4 (Flush Palm-on-Flat Shield Block + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — клинок развёрнут широкой плоскостью к ладони и врагу как щит, левая латная перчатка через weapon-local hand_l_shaft_offset упирается строго вплотную в заднюю плоскую грань лезвия (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь меч на всех кадрах f04..f12!), рукоятка вынесена вперёд, задняя нога в мощном диагональном упоре [-18, +46.5] (MAX BONE 53.66°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35763,6 +35763,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 131,
-  "generated_at": "2026-12-08T19:18:34Z"
+  "iteration_count": 132,
+  "generated_at": "2026-12-08T19:27:16Z"
 }
