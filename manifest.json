@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T05:58:46Z",
-  "latest_note": "Valaris Swordsman (11/22 ✓): переделан 11. skill (v4, Valaris Blitz-Cleave, 35f, hitstop=22) — чистая мечевая техника без искр на пустой руке и без суеты: низкая скрученная стойка с блеском стали на клинке (f05–f11, естественный хват кисти) → взрывной 2-шаговый рывок вперёд на 43 vox с развевающимся плащом и пылью из-под сапог (f12–f19) → жёсткий тормозной топот (-58) и один огромный 118° горизонтальный казнящий срез (f18–f22, 165°/162°, edge.vel=+0.91..+0.97) со стальной дугой, искрами и каменной волной пыли.",
+  "updated_at": "2026-12-08T06:22:44Z",
+  "latest_note": "Valaris Swordsman (11/22 ✓): исправлен баг стыка idle_far → approach_run в Сценарии 1 и 2 — переделан переходный клип approach_run_start (13f, root_delta=+0.441м, end_hold=0): плавный подъём воткнутого клинка с перехватом на рукоять (wrist ≤ 51°, без выворота), опора на левую ногу (0.18 vox slide) и стыки 0.0000 vox с idle_far и approach_run; также на ревью ждёт 11. skill v4 (Valaris Blitz-Cleave, 35f, hitstop=22).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -1006,7 +1006,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 11,
+                "frames": 13,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -1015,14 +1015,15 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 2291560,
-                "avg_quads": 65336
+                "bytes": 2398516,
+                "avg_quads": 58673
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start_sheet.png",
               "critique": null
             }
           },
@@ -1914,7 +1915,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 11,
+                    "frames": 13,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1923,14 +1924,15 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 2291560,
-                    "avg_quads": 65336
+                    "bytes": 2398516,
+                    "avg_quads": 58673
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/approach_run_start_sheet.png",
                   "critique": null
                 }
               },
@@ -1938,7 +1940,7 @@
                 "approved_clips": 11,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (11/22 ✓): переделан 11. skill (v4, Valaris Blitz-Cleave, 35f, hitstop=22) — чистая мечевая техника без искр на пустой руке и без суеты: низкая скрученная стойка с блеском стали на клинке (f05–f11, естественный хват кисти) → взрывной 2-шаговый рывок вперёд на 43 vox с развевающимся плащом и пылью из-под сапог (f12–f19) → жёсткий тормозной топот (-58) и один огромный 118° горизонтальный казнящий срез (f18–f22, 165°/162°, edge.vel=+0.91..+0.97) со стальной дугой, искрами и каменной волной пыли."
+                "latest_note": "Valaris Swordsman (11/22 ✓): исправлен баг стыка idle_far → approach_run в Сценарии 1 и 2 — переделан переходный клип approach_run_start (13f, root_delta=+0.441м, end_hold=0): плавный подъём воткнутого клинка с перехватом на рукоять (wrist ≤ 51°, без выворота), опора на левую ногу (0.18 vox slide) и стыки 0.0000 vox с idle_far и approach_run; также на ревью ждёт 11. skill v4 (Valaris Blitz-Cleave, 35f, hitstop=22)."
               }
             }
           ],
@@ -1948,7 +1950,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (11/22 ✓): переделан 11. skill (v4, Valaris Blitz-Cleave, 35f, hitstop=22) — чистая мечевая техника без искр на пустой руке и без суеты: низкая скрученная стойка с блеском стали на клинке (f05–f11, естественный хват кисти) → взрывной 2-шаговый рывок вперёд на 43 vox с развевающимся плащом и пылью из-под сапог (f12–f19) → жёсткий тормозной топот (-58) и один огромный 118° горизонтальный казнящий срез (f18–f22, 165°/162°, edge.vel=+0.91..+0.97) со стальной дугой, искрами и каменной волной пыли."
+            "latest_note": "Valaris Swordsman (11/22 ✓): исправлен баг стыка idle_far → approach_run в Сценарии 1 и 2 — переделан переходный клип approach_run_start (13f, root_delta=+0.441м, end_hold=0): плавный подъём воткнутого клинка с перехватом на рукоять (wrist ≤ 51°, без выворота), опора на левую ногу (0.18 vox slide) и стыки 0.0000 vox с idle_far и approach_run; также на ревью ждёт 11. skill v4 (Valaris Blitz-Cleave, 35f, hitstop=22)."
           }
         }
       ]
@@ -35592,5 +35594,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T05:58:46Z"
+  "generated_at": "2026-12-08T06:22:44Z"
 }
