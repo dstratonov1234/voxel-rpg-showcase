@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T21:33:44Z",
-  "latest_note": "Valaris Swordsman (19/22 ✓ — parry_counter v3 approved!): 19. clash_recoil v1 (Valaris Steel-Clash Recoil, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — лобовое столкновение клинков на f05 после агрессивного шага вперёд (крупный взрыв искр по центру), резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), тяжёлый двухшаговый отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс амплитуды) и собранный двухшаговый возврат в IDLE_CLOSE (MAX BONE 31.20°, MAX WRIST 60.82° / 39–49° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T21:40:28Z",
+  "latest_note": "Valaris Swordsman (20/22 ✓ — clash_recoil v1 approved!): 20. hurt_light v1 (Valaris Stoic Armored Flinch, 21f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — стойкий рыцарский флинч без потери позиции (обе стопы вбиты на месте, резкий контраст с финальным hurt_heavy_break): мгновенный импакт по передней левой пластине кирасы на f01 с рикошетом искр вперёд-вверх (0 искр сквозь спину), резкое откидывание груди и шлема назад-вправо на f03, короткое болезненное сжатие вперёд на f08 и собранный возврат в IDLE_CLOSE (MAX BONE 54.93°, MAX WRIST 60.97° / 47–55° в движении, FOOT SLIDE 0.00, FLOOR PEN 0.50, 0 пересечений по всем 360°, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -1068,7 +1068,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация clash_recoil (v1, Valaris Steel-Clash Recoil) принята пользователем с первой попытки (27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): агрессивный встречный шаг в лобовое столкновение клинков на f05 с крупным симметричным взрывом искр по центру, резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), двухшаговый силовой отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс) и собранный возврат в IDLE_CLOSE.",
+                "strengths": [
+                  "Чёткое визуальное отличие от guard_clang, parry_deflect и parry_counter: настоящее встречное столкновение с последующим силовым отскоком меча вверх и двухшаговым отбросом корпуса назад",
+                  "Высокая плавность и естественность: MAX BONE=31.20°, MAX WRIST=60.82° (39–49° в движении), нулевое проскальзывание стоп и реалистичное откидывание груди",
+                  "Полная техническая чистота: AUDIT PASSED (ISSUES: []), FOOT SLIDE=0.00, FLOOR PEN=0.62, footErr/handErr=0.000, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                ],
+                "issues": []
+              }
             },
             {
               "name": "hurt_light",
@@ -1080,7 +1097,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 21,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -1092,12 +1109,12 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3676903,
-                "avg_quads": 61481
+                "bytes": 4100452,
+                "avg_quads": 61806
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light_sheet.png",
               "critique": null
             },
             {
@@ -2113,7 +2130,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация clash_recoil (v1, Valaris Steel-Clash Recoil) принята пользователем с первой попытки (27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): агрессивный встречный шаг в лобовое столкновение клинков на f05 с крупным симметричным взрывом искр по центру, резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), двухшаговый силовой отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс) и собранный возврат в IDLE_CLOSE.",
+                    "strengths": [
+                      "Чёткое визуальное отличие от guard_clang, parry_deflect и parry_counter: настоящее встречное столкновение с последующим силовым отскоком меча вверх и двухшаговым отбросом корпуса назад",
+                      "Высокая плавность и естественность: MAX BONE=31.20°, MAX WRIST=60.82° (39–49° в движении), нулевое проскальзывание стоп и реалистичное откидывание груди",
+                      "Полная техническая чистота: AUDIT PASSED (ISSUES: []), FOOT SLIDE=0.00, FLOOR PEN=0.62, footErr/handErr=0.000, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                    ],
+                    "issues": []
+                  }
                 },
                 {
                   "name": "hurt_light",
@@ -2125,7 +2159,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 21,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -2137,12 +2171,12 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3676903,
-                    "avg_quads": 61481
+                    "bytes": 4100452,
+                    "avg_quads": 61806
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_light_sheet.png",
                   "critique": null
                 },
                 {
@@ -2209,20 +2243,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 19,
+                "approved_clips": 20,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (19/22 ✓ — parry_counter v3 approved!): 19. clash_recoil v1 (Valaris Steel-Clash Recoil, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — лобовое столкновение клинков на f05 после агрессивного шага вперёд (крупный взрыв искр по центру), резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), тяжёлый двухшаговый отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс амплитуды) и собранный двухшаговый возврат в IDLE_CLOSE (MAX BONE 31.20°, MAX WRIST 60.82° / 39–49° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (20/22 ✓ — clash_recoil v1 approved!): 20. hurt_light v1 (Valaris Stoic Armored Flinch, 21f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — стойкий рыцарский флинч без потери позиции (обе стопы вбиты на месте, резкий контраст с финальным hurt_heavy_break): мгновенный импакт по передней левой пластине кирасы на f01 с рикошетом искр вперёд-вверх (0 искр сквозь спину), резкое откидывание груди и шлема назад-вправо на f03, короткое болезненное сжатие вперёд на f08 и собранный возврат в IDLE_CLOSE (MAX BONE 54.93°, MAX WRIST 60.97° / 47–55° в движении, FOOT SLIDE 0.00, FLOOR PEN 0.50, 0 пересечений по всем 360°, стыки 0.0000 vox)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 19,
+            "approved_clips": 20,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (19/22 ✓ — parry_counter v3 approved!): 19. clash_recoil v1 (Valaris Steel-Clash Recoil, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — лобовое столкновение клинков на f05 после агрессивного шага вперёд (крупный взрыв искр по центру), резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), тяжёлый двухшаговый отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс амплитуды) и собранный двухшаговый возврат в IDLE_CLOSE (MAX BONE 31.20°, MAX WRIST 60.82° / 39–49° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (20/22 ✓ — clash_recoil v1 approved!): 20. hurt_light v1 (Valaris Stoic Armored Flinch, 21f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — стойкий рыцарский флинч без потери позиции (обе стопы вбиты на месте, резкий контраст с финальным hurt_heavy_break): мгновенный импакт по передней левой пластине кирасы на f01 с рикошетом искр вперёд-вверх (0 искр сквозь спину), резкое откидывание груди и шлема назад-вправо на f03, короткое болезненное сжатие вперёд на f08 и собранный возврат в IDLE_CLOSE (MAX BONE 54.93°, MAX WRIST 60.97° / 47–55° в движении, FOOT SLIDE 0.00, FLOOR PEN 0.50, 0 пересечений по всем 360°, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35865,6 +35899,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 137,
-  "generated_at": "2026-12-08T21:33:44Z"
+  "iteration_count": 138,
+  "generated_at": "2026-12-08T21:40:28Z"
 }
