@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T16:14:27Z",
-  "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 06. retreat_backstep (v3, Canonical -2.65 m 2-Beat Asymmetric Retreat, 41f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR) — два разных по ритму и силуэту движения вместо трёх одинаковых прыжков: (1) низкий стелющийся защитный рывок назад в полупрофиль -42° с мечом на защите и тяжёлым тормозящим приседом (+1.39 м, f03–f16) → (2) более высокий раскрытый отскок с маятниковым уводом меча и фирменной постановкой острия на камень (+1.26 м -> ровно -2.65 м, 0.000 slide, 0.000 overstretch, 0.0000 seams).",
+  "updated_at": "2026-12-08T16:43:39Z",
+  "latest_note": "Valaris Swordsman (14/22 ✓): готов 14. dodge_evade (v1, Valaris Imperial Slip-Step, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — быстрый рыцарский уход с линии удара влево и вниз (+53 vox / 0.56 м вбок, -31 vox вниз) в широкую устойчивую стойку (44 vox между стопами) с выносом меча вправо в полный профиль готовности к контратаке, собранным левым предплечьем на защите и чётким возвратом в центр без единого шага скольжения (0.000 slide, 0 пересечений, стыки 0.0000 vox) + зафиксирован апрув 06. retreat_backstep v3.",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -459,11 +459,11 @@
                   "major": 0,
                   "minor": 0
                 },
-                "summary": "Анимация retreat_backstep принята пользователем (27f, dy=+92 vox, естественный разворот меча по внешней дуге в полёте, одновременная посадка стопы и втыкание острия в камень на f15, перенос веса и опора на меч на f15..f18 с 0.0000 vox дрейфа острия и плавный подъём в IDLE_FAR).",
+                "summary": "Анимация retreat_backstep (v3, Canonical -2.65 m 2-Beat Asymmetric Knightly Retreat) принята пользователем (41f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR): два контрастных движения вместо однообразных прыжков — низкий стелющийся защитный рывок назад в полупрофиль -42° с тормозящим приседом (+1.39 м) и последующий более высокий раскрытый рыцарский отскок с маятниковым уводом меча прямо в фирменную вертикальную постановку острия на камень (+1.26 м -> ровно канонические -2.65 м, 0.000 slide, 0.000 overstretch, 0.0000 seams).",
                 "strengths": [
-                  "Вся хореография отпрыга построена вокруг позы IDLE_FAR: клинок плавно разворачивается в полёте по открытой дуге с естественным углом кисти (17°–60°), без искусственного переворота после приземления",
-                  "Одновременное касание передней стопы и втыкание острия меча в точку IDLE_FAR (f15) с микро-искрой камня, ощутимый перенос веса на навершие (f15..f18) и 0.0000 vox дрейфа острия до конца клипа",
-                  "Ноль скольжения стоп (0.000), ноль пересечений, 0 перевёрнутых кадров лезвия и точные 0.0000 vox швы IDLE_CLOSE -> shift(IDLE_FAR)"
+                  "Единая каноническая дистанция CANONICAL_RETREAT_BACKSTEP_M = 2.65 м (ровно 4.70 м IDLE_FAR - 2.05 м IDLE_CLOSE): возвращает мечника точно в стартовую точку после сближения без повторов, скачков и скольжения",
+                  "Выразительный контраст двух движений: (1) низкий плоский защитный рывок в полупрофиль с горизонтальным блоком и тяжёлым широким торможением (f03–f16) -> (2) более высокий открытый ветеранский отскок с маятниковым спуском клинка в точку постановки (f18–f40)",
+                  "Фирменная постановка меча на камень с микро-искрой, опорой веса на навершие и спокойным подъёмом в IDLE_FAR при нулевом дрейфе острия (0.0000 vox) и нулевом скольжении ног"
                 ],
                 "issues": []
               },
@@ -815,7 +815,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -824,15 +824,15 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3801659,
-                "avg_quads": 63178
+                "bytes": 5228541,
+                "avg_quads": 66014,
+                "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_sheet.png",
               "critique": null
             },
             {
@@ -1166,8 +1166,8 @@
                     "avg_quads": 57548
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_close_sheet.png",
                   "critique": {
                     "approved": true,
                     "user_approved": true,
@@ -1213,8 +1213,8 @@
                     "avg_quads": 61526
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/idle_broken_sheet.png",
                   "critique": {
                     "approved": true,
                     "user_approved": true,
@@ -1419,11 +1419,11 @@
                       "major": 0,
                       "minor": 0
                     },
-                    "summary": "Анимация retreat_backstep принята пользователем (27f, dy=+92 vox, естественный разворот меча по внешней дуге в полёте, одновременная посадка стопы и втыкание острия в камень на f15, перенос веса и опора на меч на f15..f18 с 0.0000 vox дрейфа острия и плавный подъём в IDLE_FAR).",
+                    "summary": "Анимация retreat_backstep (v3, Canonical -2.65 m 2-Beat Asymmetric Knightly Retreat) принята пользователем (41f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR): два контрастных движения вместо однообразных прыжков — низкий стелющийся защитный рывок назад в полупрофиль -42° с тормозящим приседом (+1.39 м) и последующий более высокий раскрытый рыцарский отскок с маятниковым уводом меча прямо в фирменную вертикальную постановку острия на камень (+1.26 м -> ровно канонические -2.65 м, 0.000 slide, 0.000 overstretch, 0.0000 seams).",
                     "strengths": [
-                      "Вся хореография отпрыга построена вокруг позы IDLE_FAR: клинок плавно разворачивается в полёте по открытой дуге с естественным углом кисти (17°–60°), без искусственного переворота после приземления",
-                      "Одновременное касание передней стопы и втыкание острия меча в точку IDLE_FAR (f15) с микро-искрой камня, ощутимый перенос веса на навершие (f15..f18) и 0.0000 vox дрейфа острия до конца клипа",
-                      "Ноль скольжения стоп (0.000), ноль пересечений, 0 перевёрнутых кадров лезвия и точные 0.0000 vox швы IDLE_CLOSE -> shift(IDLE_FAR)"
+                      "Единая каноническая дистанция CANONICAL_RETREAT_BACKSTEP_M = 2.65 м (ровно 4.70 м IDLE_FAR - 2.05 м IDLE_CLOSE): возвращает мечника точно в стартовую точку после сближения без повторов, скачков и скольжения",
+                      "Выразительный контраст двух движений: (1) низкий плоский защитный рывок в полупрофиль с горизонтальным блоком и тяжёлым широким торможением (f03–f16) -> (2) более высокий открытый ветеранский отскок с маятниковым спуском клинка в точку постановки (f18–f40)",
+                      "Фирменная постановка меча на камень с микро-искрой, опорой веса на навершие и спокойным подъёмом в IDLE_FAR при нулевом дрейфе острия (0.0000 vox) и нулевом скольжении ног"
                     ],
                     "issues": []
                   },
@@ -1775,7 +1775,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1784,15 +1784,15 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3801659,
-                    "avg_quads": 63178
+                    "bytes": 5228541,
+                    "avg_quads": 66014,
+                    "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_sheet.png",
                   "critique": null
                 },
                 {
@@ -2039,10 +2039,10 @@
                 }
               },
               "progress": {
-                "approved_clips": 13,
+                "approved_clips": 14,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (13/22 ✓): переделан 13. attack_ranged (v2b, Valaris Spinning Hurl, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — настоящий бросок самого 3D-меча с вращением в полёте (без энергетической волны!): чёткий захват рукояти и прямой вертикальный подъём клинка с камня (f00–f06) → бросковый замах (f08, wrist ≤ 55.1°) → силовой бросок (f12, elR=165°, 0.000 slide) → сам 3D-меч (включая живой сокет weapon_r) летит с полным переворотом (-60°/кадр), бьёт искрами на f18 (hitstop) и по высокой дуге вращается прямо в поднятую руку (f26) → чёткая постановка клинка остриём обратно на камень (стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (14/22 ✓): готов 14. dodge_evade (v1, Valaris Imperial Slip-Step, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — быстрый рыцарский уход с линии удара влево и вниз (+53 vox / 0.56 м вбок, -31 vox вниз) в широкую устойчивую стойку (44 vox между стопами) с выносом меча вправо в полный профиль готовности к контратаке, собранным левым предплечьем на защите и чётким возвратом в центр без единого шага скольжения (0.000 slide, 0 пересечений, стыки 0.0000 vox) + зафиксирован апрув 06. retreat_backstep v3."
               }
             }
           ],
@@ -2052,7 +2052,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 06. retreat_backstep (v3, Canonical -2.65 m 2-Beat Asymmetric Retreat, 41f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR) — два разных по ритму и силуэту движения вместо трёх одинаковых прыжков: (1) низкий стелющийся защитный рывок назад в полупрофиль -42° с мечом на защите и тяжёлым тормозящим приседом (+1.39 м, f03–f16) → (2) более высокий раскрытый отскок с маятниковым уводом меча и фирменной постановкой острия на камень (+1.26 м -> ровно -2.65 м, 0.000 slide, 0.000 overstretch, 0.0000 seams)."
+            "latest_note": "Valaris Swordsman (14/22 ✓): готов 14. dodge_evade (v1, Valaris Imperial Slip-Step, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — быстрый рыцарский уход с линии удара влево и вниз (+53 vox / 0.56 м вбок, -31 vox вниз) в широкую устойчивую стойку (44 vox между стопами) с выносом меча вправо в полный профиль готовности к контратаке, собранным левым предплечьем на защите и чётким возвратом в центр без единого шага скольжения (0.000 slide, 0 пересечений, стыки 0.0000 vox) + зафиксирован апрув 06. retreat_backstep v3."
           }
         }
       ]
@@ -35695,6 +35695,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 125,
-  "generated_at": "2026-12-08T16:14:27Z"
+  "iteration_count": 126,
+  "generated_at": "2026-12-08T16:43:39Z"
 }
