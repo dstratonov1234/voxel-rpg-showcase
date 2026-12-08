@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T21:05:50Z",
-  "latest_note": "Valaris Swordsman (18/22 ✓): 18. parry_counter v3 (Valaris Impact-Recoil Counter, 34f, hitstop=16, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — настоящий баллистический отброс от удара: на f05 вражеский клинок с мощным взрывом искр назад-вправо (без ленты замаха!) за 3 резких кадра (f05..f08) выбивает почти прямую руку мечника (elR=148°) далеко за правое плечо, откидывая грудь и голову назад (rot.x +10° -> -1.5°, верх корпуса -26.8 вокс); на f08..f10 мечник гасит откат задней ногой, приседает и тут же использует уже отброшенный назад меч для взрывного 190° горизонтального контр-разруба (hitstop на пике f16, MAX BONE 53.30°, MAX WRIST 60.82° / 2.8° на разрубе, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T21:33:44Z",
+  "latest_note": "Valaris Swordsman (19/22 ✓ — parry_counter v3 approved!): 19. clash_recoil v1 (Valaris Steel-Clash Recoil, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — лобовое столкновение клинков на f05 после агрессивного шага вперёд (крупный взрыв искр по центру), резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), тяжёлый двухшаговый отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс амплитуды) и собранный двухшаговый возврат в IDLE_CLOSE (MAX BONE 31.20°, MAX WRIST 60.82° / 39–49° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -1021,7 +1021,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация parry_counter (v3, Valaris Impact-Recoil Counter) принята пользователем (34f, hitstop=16, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): настоящий баллистический отброс от удара — на f05 мощный импакт со взрывом искр назад-вправо (без ленты замаха) за 3 резких кадра (f05..f08) выбивает почти прямую правую руку (elR=148°) далеко за правое плечо и откидывает грудь назад (rot.x +10° -> -1.5°); на f08..f10 мечник гасит откат задней ногой, проседает и мгновенно использует уже отброшенный назад меч для взрывного 190° горизонтального контр-разруба (hitstop на пике полной дуги f16).",
+                "strengths": [
+                  "Достоверная ньютоновская физика отброса (f05..f08): взрывной старт импульса на ударе без искусственного плавного замаха, заметное откидывание груди и головы назад на 26.8 вокс, рефлекторный баланс левой руки и гашение отката задней ногой",
+                  "Бесшовная конвертация отдачи в разрушительный 190° горизонтальный контр-разруб (f10..f17) с ровной стальной дугой, wrist=2.8° в центре удара и hitstop ровно на пике f16",
+                  "Безупречная техническая чистота: AUDIT PASSED (ISSUES: []), MAX BONE=53.30°, MAX WRIST=60.82°, FOOT SLIDE=0.00, FLOOR PEN=1.95, footErr/handErr=0.000, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                ],
+                "issues": []
+              }
             },
             {
               "name": "clash_recoil",
@@ -1033,7 +1050,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 23,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -1045,12 +1062,12 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4587739,
-                "avg_quads": 63296
+                "bytes": 5341587,
+                "avg_quads": 62437
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_sheet.png",
               "critique": null
             },
             {
@@ -2049,7 +2066,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация parry_counter (v3, Valaris Impact-Recoil Counter) принята пользователем (34f, hitstop=16, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): настоящий баллистический отброс от удара — на f05 мощный импакт со взрывом искр назад-вправо (без ленты замаха) за 3 резких кадра (f05..f08) выбивает почти прямую правую руку (elR=148°) далеко за правое плечо и откидывает грудь назад (rot.x +10° -> -1.5°); на f08..f10 мечник гасит откат задней ногой, проседает и мгновенно использует уже отброшенный назад меч для взрывного 190° горизонтального контр-разруба (hitstop на пике полной дуги f16).",
+                    "strengths": [
+                      "Достоверная ньютоновская физика отброса (f05..f08): взрывной старт импульса на ударе без искусственного плавного замаха, заметное откидывание груди и головы назад на 26.8 вокс, рефлекторный баланс левой руки и гашение отката задней ногой",
+                      "Бесшовная конвертация отдачи в разрушительный 190° горизонтальный контр-разруб (f10..f17) с ровной стальной дугой, wrist=2.8° в центре удара и hitstop ровно на пике f16",
+                      "Безупречная техническая чистота: AUDIT PASSED (ISSUES: []), MAX BONE=53.30°, MAX WRIST=60.82°, FOOT SLIDE=0.00, FLOOR PEN=1.95, footErr/handErr=0.000, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                    ],
+                    "issues": []
+                  }
                 },
                 {
                   "name": "clash_recoil",
@@ -2061,7 +2095,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 23,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -2073,12 +2107,12 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4587739,
-                    "avg_quads": 63296
+                    "bytes": 5341587,
+                    "avg_quads": 62437
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/clash_recoil_sheet.png",
                   "critique": null
                 },
                 {
@@ -2175,20 +2209,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 18,
+                "approved_clips": 19,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (18/22 ✓): 18. parry_counter v3 (Valaris Impact-Recoil Counter, 34f, hitstop=16, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — настоящий баллистический отброс от удара: на f05 вражеский клинок с мощным взрывом искр назад-вправо (без ленты замаха!) за 3 резких кадра (f05..f08) выбивает почти прямую руку мечника (elR=148°) далеко за правое плечо, откидывая грудь и голову назад (rot.x +10° -> -1.5°, верх корпуса -26.8 вокс); на f08..f10 мечник гасит откат задней ногой, приседает и тут же использует уже отброшенный назад меч для взрывного 190° горизонтального контр-разруба (hitstop на пике f16, MAX BONE 53.30°, MAX WRIST 60.82° / 2.8° на разрубе, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (19/22 ✓ — parry_counter v3 approved!): 19. clash_recoil v1 (Valaris Steel-Clash Recoil, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — лобовое столкновение клинков на f05 после агрессивного шага вперёд (крупный взрыв искр по центру), резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), тяжёлый двухшаговый отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс амплитуды) и собранный двухшаговый возврат в IDLE_CLOSE (MAX BONE 31.20°, MAX WRIST 60.82° / 39–49° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 18,
+            "approved_clips": 19,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (18/22 ✓): 18. parry_counter v3 (Valaris Impact-Recoil Counter, 34f, hitstop=16, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — настоящий баллистический отброс от удара: на f05 вражеский клинок с мощным взрывом искр назад-вправо (без ленты замаха!) за 3 резких кадра (f05..f08) выбивает почти прямую руку мечника (elR=148°) далеко за правое плечо, откидывая грудь и голову назад (rot.x +10° -> -1.5°, верх корпуса -26.8 вокс); на f08..f10 мечник гасит откат задней ногой, приседает и тут же использует уже отброшенный назад меч для взрывного 190° горизонтального контр-разруба (hitstop на пике f16, MAX BONE 53.30°, MAX WRIST 60.82° / 2.8° на разрубе, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (19/22 ✓ — parry_counter v3 approved!): 19. clash_recoil v1 (Valaris Steel-Clash Recoil, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — лобовое столкновение клинков на f05 после агрессивного шага вперёд (крупный взрыв искр по центру), резкий отскок правой руки с мечом вверх-вправо и откидывание груди назад (rot.x +14° -> -4°), тяжёлый двухшаговый отброс назад с гашением инерции на задней [-16.5, +38] и передней [12, -4] ноге (26 вокс амплитуды) и собранный двухшаговый возврат в IDLE_CLOSE (MAX BONE 31.20°, MAX WRIST 60.82° / 39–49° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35831,6 +35865,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 136,
-  "generated_at": "2026-12-08T21:05:50Z"
+  "iteration_count": 137,
+  "generated_at": "2026-12-08T21:33:44Z"
 }
