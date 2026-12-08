@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T07:49:21Z",
-  "latest_note": "Valaris Swordsman (13/22 ✓): обновлён 13. attack_ranged (v3, Valaris Spinning Hurl — Bent-Elbow Whip Throw, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — реалистичная биомеханика хлёсткого броска сверху через сгибание и разгибание локтя: чёткий перехват и вертикальный подъём меча с камня (f00–f05) → глубокий замах с согнутым локтем за плечо (f08, elR=64°, wrist ≤ 58.9°) → вынос локтя вперёд с запаздыванием клинка (f09, elR=68°) → жёсткий стопор передней ногой на -26 и взрывное хлёсткое разгибание руки (f10–f12, elR 88°→132°→166°) с передачей крутящего момента вращающемуся 3D-мечу (-60°/кадр, сокет weapon_r) → удар с искрами (f18) → возврат по дуге (+48°/кадр), чёткий перехват на f26 и постановка клинка на камень (0.000 slide, 0 overlaps, 0.0000 seams).",
+  "updated_at": "2026-12-08T08:03:51Z",
+  "latest_note": "Valaris Swordsman (13/22 ✓): обновлён 13. attack_ranged (v4, Valaris Spinning Hurl — Canonical 4.50 m Ranged Range, 41f, hitstop=21, IDLE_FAR -> IDLE_FAR) — зафиксирована единая каноническая дистанция дальних атак для всех юнитов CANONICAL_RANGED_IMPACT_M = 4.50 м (точно под Unity 6 VOXEL_START_HALF_DISTANCE = 2.35 м → 4.70 м между юнитами): глубокий замах со сгибанием локтя (f08, elR=64°) → хлёсткое разгибание (f09–f12, 68°→88°→132°→166°) → полёт вращающегося 3D-меча через всю арену ровно до 4.500 м (-428.6 vox, 2 переворота -80°/кадр) → взрыв искр на f21 → возврат по высокой дуге (+68°/кадр), чёткий перехват на f32 и постановка на камень (0.000 slide, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -768,10 +768,10 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 35,
+                "frames": 41,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 18,
+                "hitstop_frame": 21,
                 "hitstop_ms": 85,
                 "end_hold_ms": 260,
                 "has_ao": true,
@@ -779,8 +779,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7022474,
-                "avg_quads": 63031,
+                "bytes": 8350393,
+                "avg_quads": 63528,
                 "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
@@ -1711,10 +1711,10 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 35,
+                    "frames": 41,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 18,
+                    "hitstop_frame": 21,
                     "hitstop_ms": 85,
                     "end_hold_ms": 260,
                     "has_ao": true,
@@ -1722,8 +1722,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7022474,
-                    "avg_quads": 63031,
+                    "bytes": 8350393,
+                    "avg_quads": 63528,
                     "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
@@ -2018,7 +2018,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (13/22 ✓): обновлён 13. attack_ranged (v3, Valaris Spinning Hurl — Bent-Elbow Whip Throw, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — реалистичная биомеханика хлёсткого броска сверху через сгибание и разгибание локтя: чёткий перехват и вертикальный подъём меча с камня (f00–f05) → глубокий замах с согнутым локтем за плечо (f08, elR=64°, wrist ≤ 58.9°) → вынос локтя вперёд с запаздыванием клинка (f09, elR=68°) → жёсткий стопор передней ногой на -26 и взрывное хлёсткое разгибание руки (f10–f12, elR 88°→132°→166°) с передачей крутящего момента вращающемуся 3D-мечу (-60°/кадр, сокет weapon_r) → удар с искрами (f18) → возврат по дуге (+48°/кадр), чёткий перехват на f26 и постановка клинка на камень (0.000 slide, 0 overlaps, 0.0000 seams)."
+            "latest_note": "Valaris Swordsman (13/22 ✓): обновлён 13. attack_ranged (v4, Valaris Spinning Hurl — Canonical 4.50 m Ranged Range, 41f, hitstop=21, IDLE_FAR -> IDLE_FAR) — зафиксирована единая каноническая дистанция дальних атак для всех юнитов CANONICAL_RANGED_IMPACT_M = 4.50 м (точно под Unity 6 VOXEL_START_HALF_DISTANCE = 2.35 м → 4.70 м между юнитами): глубокий замах со сгибанием локтя (f08, elR=64°) → хлёсткое разгибание (f09–f12, 68°→88°→132°→166°) → полёт вращающегося 3D-меча через всю арену ровно до 4.500 м (-428.6 vox, 2 переворота -80°/кадр) → взрыв искр на f21 → возврат по высокой дуге (+68°/кадр), чёткий перехват на f32 и постановка на камень (0.000 slide, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35661,6 +35661,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 121,
-  "generated_at": "2026-12-08T07:49:21Z"
+  "iteration_count": 122,
+  "generated_at": "2026-12-08T08:03:51Z"
 }
