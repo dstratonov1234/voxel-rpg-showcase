@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T19:27:16Z",
-  "latest_note": "Valaris Swordsman (16/22 ✓): 16. guard_clang v4 (Flush Palm-on-Flat Shield Block + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — клинок развёрнут широкой плоскостью к ладони и врагу как щит, левая латная перчатка через weapon-local hand_l_shaft_offset упирается строго вплотную в заднюю плоскую грань лезвия (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь меч на всех кадрах f04..f12!), рукоятка вынесена вперёд, задняя нога в мощном диагональном упоре [-18, +46.5] (MAX BONE 53.66°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T19:53:12Z",
+  "latest_note": "Valaris Swordsman (17/22 ✓ — guard_clang v4 approved!): 17. parry_deflect v1 (Valaris Imperial Quarte-to-Tierce Beat, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — активное одноручное фехтовальное парирование: передняя левая нога вбита на месте, задняя уходит в быстрый пивот-шаг [-23.5, +26.5] с резким перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр от сильной части клинка) и взрывным сбиванием вражеского меча по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер (MAX BONE 38.80°, MAX WRIST 61.15° / 17–44° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -927,7 +927,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация guard_clang (v4, Flush Palm-on-Flat Shield Block + Back-Leg Prop) принята пользователем (25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): меч вынесен далеко вперёд и развёрнут широкой 8-воксельной плоскостью как стальной щит, левая латная перчатка (через weapon-local hand_l_shaft_offset) упирается строго вплотную в заднюю плоскую грань клинка (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь клинок), задняя нога уходит в мощный диагональный силовой упор (62.5 вокс) с тяжёлым приёмом удара на f06–f08 и поршневым двуручным отжимом на f12.",
+                "strengths": [
+                  "Безупречный контакт ладони с плоскостью клинка: 0 вокселей сквозь лезвие, 0 вокселей внутри клинка, 0.00–0.47 вокс прилегания по задней плоскости (hand_l_grip_w=1.0 + hand_l_shaft_offset, без скольжения и отлетания руки на входе/выходе)",
+                  "Мощная читаемая поза «меч как щит + задняя нога как упор»: вынесенная вперёд рукоятка (grip_rel.y=-58.5/-62.0), широкая 62.5-воксельная база с диагональной задней ногой-упором [-18, +46.5] и поршневой отжим на f12",
+                  "Полная техническая чистота: AUDIT PASSED (ISSUES: []), MAX BONE=53.66°, MAX WRIST=60.82°, FOOT SLIDE=0.00, footErr/handErr=0.000, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                ],
+                "issues": []
+              }
             },
             {
               "name": "parry_deflect",
@@ -939,7 +956,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 21,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -951,12 +968,12 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3947514,
-                "avg_quads": 59457
+                "bytes": 4837211,
+                "avg_quads": 61232
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_sheet.png",
               "critique": null
             },
             {
@@ -1921,7 +1938,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация guard_clang (v4, Flush Palm-on-Flat Shield Block + Back-Leg Prop) принята пользователем (25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): меч вынесен далеко вперёд и развёрнут широкой 8-воксельной плоскостью как стальной щит, левая латная перчатка (через weapon-local hand_l_shaft_offset) упирается строго вплотную в заднюю плоскую грань клинка (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь клинок), задняя нога уходит в мощный диагональный силовой упор (62.5 вокс) с тяжёлым приёмом удара на f06–f08 и поршневым двуручным отжимом на f12.",
+                    "strengths": [
+                      "Безупречный контакт ладони с плоскостью клинка: 0 вокселей сквозь лезвие, 0 вокселей внутри клинка, 0.00–0.47 вокс прилегания по задней плоскости (hand_l_grip_w=1.0 + hand_l_shaft_offset, без скольжения и отлетания руки на входе/выходе)",
+                      "Мощная читаемая поза «меч как щит + задняя нога как упор»: вынесенная вперёд рукоятка (grip_rel.y=-58.5/-62.0), широкая 62.5-воксельная база с диагональной задней ногой-упором [-18, +46.5] и поршневой отжим на f12",
+                      "Полная техническая чистота: AUDIT PASSED (ISSUES: []), MAX BONE=53.66°, MAX WRIST=60.82°, FOOT SLIDE=0.00, footErr/handErr=0.000, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                    ],
+                    "issues": []
+                  }
                 },
                 {
                   "name": "parry_deflect",
@@ -1933,7 +1967,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 21,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1945,12 +1979,12 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3947514,
-                    "avg_quads": 59457
+                    "bytes": 4837211,
+                    "avg_quads": 61232
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_sheet.png",
                   "critique": null
                 },
                 {
@@ -2107,20 +2141,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 16,
+                "approved_clips": 17,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (16/22 ✓): 16. guard_clang v4 (Flush Palm-on-Flat Shield Block + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — клинок развёрнут широкой плоскостью к ладони и врагу как щит, левая латная перчатка через weapon-local hand_l_shaft_offset упирается строго вплотную в заднюю плоскую грань лезвия (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь меч на всех кадрах f04..f12!), рукоятка вынесена вперёд, задняя нога в мощном диагональном упоре [-18, +46.5] (MAX BONE 53.66°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (17/22 ✓ — guard_clang v4 approved!): 17. parry_deflect v1 (Valaris Imperial Quarte-to-Tierce Beat, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — активное одноручное фехтовальное парирование: передняя левая нога вбита на месте, задняя уходит в быстрый пивот-шаг [-23.5, +26.5] с резким перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр от сильной части клинка) и взрывным сбиванием вражеского меча по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер (MAX BONE 38.80°, MAX WRIST 61.15° / 17–44° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 16,
+            "approved_clips": 17,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (16/22 ✓): 16. guard_clang v4 (Flush Palm-on-Flat Shield Block + Back-Leg Prop, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — клинок развёрнут широкой плоскостью к ладони и врагу как щит, левая латная перчатка через weapon-local hand_l_shaft_offset упирается строго вплотную в заднюю плоскую грань лезвия (0.00–0.47 вокс контакта, ровно 0 вокселей сквозь меч на всех кадрах f04..f12!), рукоятка вынесена вперёд, задняя нога в мощном диагональном упоре [-18, +46.5] (MAX BONE 53.66°, MAX WRIST 60.82°, 0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (17/22 ✓ — guard_clang v4 approved!): 17. parry_deflect v1 (Valaris Imperial Quarte-to-Tierce Beat, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — активное одноручное фехтовальное парирование: передняя левая нога вбита на месте, задняя уходит в быстрый пивот-шаг [-23.5, +26.5] с резким перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр от сильной части клинка) и взрывным сбиванием вражеского меча по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер (MAX BONE 38.80°, MAX WRIST 61.15° / 17–44° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35763,6 +35797,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 132,
-  "generated_at": "2026-12-08T19:27:16Z"
+  "iteration_count": 133,
+  "generated_at": "2026-12-08T19:53:12Z"
 }
