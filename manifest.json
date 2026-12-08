@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T17:47:50Z",
-  "latest_note": "Valaris Swordsman (15/22 ✓): зафиксирован апрув 14. dodge_evade v2 + готов 15. dodge_to_counter (v1, Valaris Void-Riposte, 35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — фирменный диагональный уход на 0.85 м (f00–f10) → взрывной выпад вперёд с восходящим диагональным контрударом (elR=156°, wrist 14°, серповидный след стали и искры на f20 прямо в корпус врага на 2.05 м) → чистый одношаговый возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T18:02:08Z",
+  "latest_note": "Valaris Swordsman (16/22 ✓): зафиксирован апрув 15. dodge_to_counter v1 + готов 16. guard_clang (v1, Valaris Iron-Wall Clang, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — исторический полумечевой блок двумя руками (левая латная перчатка подпирает голомень клинка), жёсткий приём удара с отдачей корпуса +20 вокс, стальными искрами на f06–f10 и каменной опорой ног, спокойный отжим клинка на f12 и возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -880,7 +880,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация dodge_to_counter (v1, Valaris Void-Riposte) принята пользователем (35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): фирменный диагональный уход назад-влево на 0.85 м (f00–f10, единый почерк с dodge_evade v2) переходит в сжатый замах Unterhau (f12) и взрывной выпад вперёд с восходящим диагональным контрударом (f20 hitstop, elR=156°, wrist=14°, серповидный след стали и холодные искры точно в грудь врага на канонической дистанции 2.05 м), с последующим чистым одношаговым возвратом в IDLE_CLOSE.",
+                "strengths": [
+                  "Идеальная стилистическая связка с dodge_evade v2: та же явная фаза диагонального ухода на 0.85 м (f00–f10) органично переходит в мгновенную контратаку без лишних движений",
+                  "Мощнейший читаемый контрудар на f20: глубокий выпад с пылью толчка/торможения, полное разгибание ударной руки (156°), чистая дуга стали без паразитного хвостика на f22 и сноп искр ровно на корпусе противника в боевом дуэльном тесте 2.05 м",
+                  "Безупречная техническая чистота: root_delta=[0.0, 0.0], FOOT SLIDE=0.00, foot_err=0.000, 0 перекрутов костей, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                ],
+                "issues": []
+              }
             },
             {
               "name": "guard_clang",
@@ -892,7 +909,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -901,15 +918,15 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "has_equip_slots": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 3742796,
-                "avg_quads": 62818
+                "bytes": 4860486,
+                "avg_quads": 61791,
+                "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_sheet.png",
               "critique": null
             },
             {
@@ -1857,7 +1874,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация dodge_to_counter (v1, Valaris Void-Riposte) принята пользователем (35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): фирменный диагональный уход назад-влево на 0.85 м (f00–f10, единый почерк с dodge_evade v2) переходит в сжатый замах Unterhau (f12) и взрывной выпад вперёд с восходящим диагональным контрударом (f20 hitstop, elR=156°, wrist=14°, серповидный след стали и холодные искры точно в грудь врага на канонической дистанции 2.05 м), с последующим чистым одношаговым возвратом в IDLE_CLOSE.",
+                    "strengths": [
+                      "Идеальная стилистическая связка с dodge_evade v2: та же явная фаза диагонального ухода на 0.85 м (f00–f10) органично переходит в мгновенную контратаку без лишних движений",
+                      "Мощнейший читаемый контрудар на f20: глубокий выпад с пылью толчка/торможения, полное разгибание ударной руки (156°), чистая дуга стали без паразитного хвостика на f22 и сноп искр ровно на корпусе противника в боевом дуэльном тесте 2.05 м",
+                      "Безупречная техническая чистота: root_delta=[0.0, 0.0], FOOT SLIDE=0.00, foot_err=0.000, 0 перекрутов костей, 0 пересечений по всем 360°, стыки с IDLE_CLOSE 0.0000 vox"
+                    ],
+                    "issues": []
+                  }
                 },
                 {
                   "name": "guard_clang",
@@ -1869,7 +1903,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1878,15 +1912,15 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "has_equip_slots": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 3742796,
-                    "avg_quads": 62818
+                    "bytes": 4860486,
+                    "avg_quads": 61791,
+                    "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_sheet.png",
                   "critique": null
                 },
                 {
@@ -2073,20 +2107,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 15,
+                "approved_clips": 16,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (15/22 ✓): зафиксирован апрув 14. dodge_evade v2 + готов 15. dodge_to_counter (v1, Valaris Void-Riposte, 35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — фирменный диагональный уход на 0.85 м (f00–f10) → взрывной выпад вперёд с восходящим диагональным контрударом (elR=156°, wrist 14°, серповидный след стали и искры на f20 прямо в корпус врага на 2.05 м) → чистый одношаговый возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (16/22 ✓): зафиксирован апрув 15. dodge_to_counter v1 + готов 16. guard_clang (v1, Valaris Iron-Wall Clang, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — исторический полумечевой блок двумя руками (левая латная перчатка подпирает голомень клинка), жёсткий приём удара с отдачей корпуса +20 вокс, стальными искрами на f06–f10 и каменной опорой ног, спокойный отжим клинка на f12 и возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 15,
+            "approved_clips": 16,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (15/22 ✓): зафиксирован апрув 14. dodge_evade v2 + готов 15. dodge_to_counter (v1, Valaris Void-Riposte, 35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — фирменный диагональный уход на 0.85 м (f00–f10) → взрывной выпад вперёд с восходящим диагональным контрударом (elR=156°, wrist 14°, серповидный след стали и искры на f20 прямо в корпус врага на 2.05 м) → чистый одношаговый возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (16/22 ✓): зафиксирован апрув 15. dodge_to_counter v1 + готов 16. guard_clang (v1, Valaris Iron-Wall Clang, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — исторический полумечевой блок двумя руками (левая латная перчатка подпирает голомень клинка), жёсткий приём удара с отдачей корпуса +20 вокс, стальными искрами на f06–f10 и каменной опорой ног, спокойный отжим клинка на f12 и возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35729,6 +35763,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 128,
-  "generated_at": "2026-12-08T17:47:50Z"
+  "iteration_count": 129,
+  "generated_at": "2026-12-08T18:02:08Z"
 }
