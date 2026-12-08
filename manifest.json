@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-07T23:55:14Z",
-  "latest_note": "02_valaris_swordsman: полнотелый апгрейд attack_1 и attack_2_followup — глубокий перенос веса на ногах, мощный выпад/шаг, скрутка корпуса и активная работа левой руки в замахе и противовесе",
+  "updated_at": "2026-12-08T00:22:46Z",
+  "latest_note": "Valaris Swordsman v3b Whip-Elbow upgrade (attack_1 + attack_2_followup): живое разгибание локтей на обеих руках (88-110° замах/скрутка -> 160-163° хлыстовое выпрямление на ударе и противовесе) с чистыми диагональными силуэтами без T-pose.",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -492,8 +492,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5516221,
-                "avg_quads": 64634
+                "bytes": 5564020,
+                "avg_quads": 65020
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -541,8 +541,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5337958,
-                "avg_quads": 62630
+                "bytes": 5375819,
+                "avg_quads": 63032
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
@@ -1345,8 +1345,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5516221,
-                    "avg_quads": 64634
+                    "bytes": 5564020,
+                    "avg_quads": 65020
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_1.gif",
@@ -1394,8 +1394,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5337958,
-                    "avg_quads": 62630
+                    "bytes": 5375819,
+                    "avg_quads": 63032
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
@@ -1827,7 +1827,8 @@
               "progress": {
                 "approved_clips": 8,
                 "total_clips": 22,
-                "poses_approved": false
+                "poses_approved": false,
+                "latest_note": "v3b Whip-Elbow upgrade for attack_1 & attack_2_followup: live dynamic elbow fold (88-110°) -> whip-straight full-arm extension (160-163°) on BOTH arms with diagonal HEMA silhouettes (zero T-pose, 0.000 foot slide, 0 bone flips, 0 overlaps)."
               }
             }
           ],
@@ -1836,7 +1837,8 @@
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
-            "portrait_approved": false
+            "portrait_approved": false,
+            "latest_note": "v3b Whip-Elbow upgrade for attack_1 & attack_2_followup: live dynamic elbow fold (88-110°) -> whip-straight full-arm extension (160-163°) on BOTH arms with diagonal HEMA silhouettes (zero T-pose, 0.000 foot slide, 0 bone flips, 0 overlaps)."
           }
         }
       ]
@@ -35480,5 +35482,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-07T23:55:14Z"
+  "generated_at": "2026-12-08T00:22:46Z"
 }
