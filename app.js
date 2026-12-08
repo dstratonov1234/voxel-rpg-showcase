@@ -388,6 +388,13 @@ const state = {
   glbCache: new Map(),
   vfaCache: new Map(),
   camTrackCache: new Map(),
+  assetMirrors: [],
+  preferredMirrorIdx: 0,
+  charsRendered: false,
+  weaponsRendered: false,
+  feedRendered: false,
+  portraitsRenderedCharId: null,
+  routeBootApplied: false,
   pollTimer: null,
 };
 
@@ -1190,14 +1197,317 @@ function applyCineCamFrame(frameFloat, dt = 0) {
   currentCamRollDeg = rollDeg;
 }
 
+// ============================================================================
+// MULTI-CDN ASSET FETCHER (STALL TIMEOUT, HEDGED FAILOVER, LIVE PROGRESS)
+// ============================================================================
+function extractAssetsSubpath(url) {
+  if (!url || typeof url !== 'string') return null;
+  const clean = url.split('?')[0].split('#')[0];
+  if (clean.startsWith('assets/')) return clean;
+  const idx = clean.indexOf('/assets/');
+  if (idx >= 0) return clean.slice(idx + 1);
+  return null;
+}
+
+function mirrorShortLabel(url) {
+  if (!url) return '';
+  if (url.includes('cdn.jsdelivr.net')) return 'jsDelivr CDN';
+  if (url.includes('raw.githubusercontent.com')) return 'GitHub Raw';
+  return 'local';
+}
+
+function buildMirrorUrlList(url) {
+  if (!url) return [];
+  const mirrors = Array.isArray(state.assetMirrors) ? state.assetMirrors : [];
+  if (mirrors.length > 0) {
+    const sub = extractAssetsSubpath(url);
+    if (sub) {
+      const pref = Math.max(0, Math.min(state.preferredMirrorIdx || 0, mirrors.length - 1));
+      const ordered = [];
+      for (let i = 0; i < mirrors.length; i++) {
+        const idx = (pref + i) % mirrors.length;
+        ordered.push({ url: mirrors[idx] + sub, mirrorIdx: idx });
+      }
+      return ordered;
+    }
+  }
+  // Localhost / non-mirror URL: append manifest updated_at cache-buster
+  const sep = url.includes('?') ? '&' : '?';
+  return [{ url: url + sep + 'v=' + encodeURIComponent(state.manifest?.updated_at || '1'), mirrorIdx: -1 }];
+}
+
+function concatChunks(chunks, totalLen) {
+  const out = new Uint8Array(totalLen);
+  let off = 0;
+  for (const ch of chunks) {
+    out.set(ch, off);
+    off += ch.byteLength;
+  }
+  return out.buffer;
+}
+
+async function readResponseWithStallWatchdog(resp, targetUrl, { responseType, stallTimeoutMs, onProgress, abortCtrl }) {
+  if (responseType === 'json') {
+    let stallTimer = setTimeout(() => abortCtrl.abort(new Error('Response body stall timeout')), stallTimeoutMs);
+    try {
+      return await resp.json();
+    } finally {
+      clearTimeout(stallTimer);
+    }
+  }
+
+  const totalBytes = parseInt(resp.headers.get('content-length') || '0', 10) || 0;
+  if (!resp.body || typeof resp.body.getReader !== 'function') {
+    let stallTimer = setTimeout(() => abortCtrl.abort(new Error('Response body stall timeout')), stallTimeoutMs);
+    try {
+      const buf = await resp.arrayBuffer();
+      if (onProgress) onProgress(buf.byteLength, totalBytes || buf.byteLength, mirrorShortLabel(targetUrl));
+      return buf;
+    } finally {
+      clearTimeout(stallTimer);
+    }
+  }
+
+  const reader = resp.body.getReader();
+  const chunks = [];
+  let received = 0;
+  const label = mirrorShortLabel(targetUrl);
+  let stallTimer = null;
+  const resetStall = () => {
+    if (stallTimer) clearTimeout(stallTimer);
+    stallTimer = setTimeout(() => {
+      try { abortCtrl.abort(new Error('Download stalled')); } catch (_) { /* ignore */ }
+    }, stallTimeoutMs);
+  };
+  resetStall();
+  try {
+    if (onProgress) onProgress(0, totalBytes, label);
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      resetStall();
+      chunks.push(value);
+      received += value.byteLength;
+      if (onProgress) onProgress(received, totalBytes, label);
+    }
+    return concatChunks(chunks, received);
+  } finally {
+    if (stallTimer) clearTimeout(stallTimer);
+    try { reader.releaseLock(); } catch (_) { /* ignore */ }
+  }
+}
+
+function makeLinkedAbortController(outerSignal) {
+  const ctrl = new AbortController();
+  const onOuterAbort = () => ctrl.abort(outerSignal?.reason || new DOMException('Aborted', 'AbortError'));
+  if (outerSignal) {
+    if (outerSignal.aborted) {
+      onOuterAbort();
+    } else {
+      outerSignal.addEventListener('abort', onOuterAbort, { once: true });
+    }
+  }
+  return {
+    ctrl,
+    cleanup: () => {
+      if (outerSignal) outerSignal.removeEventListener('abort', onOuterAbort);
+    },
+  };
+}
+
+async function fetchAssetWithFallback(url, {
+  signal = null,
+  hedgeDelayMs = 3500,
+  headerTimeoutMs = 12000,
+  stallTimeoutMs = 12000,
+  responseType = 'arrayBuffer',
+  onProgress = null,
+} = {}) {
+  const candidates = buildMirrorUrlList(url);
+  if (candidates.length === 0) throw new Error(`Invalid asset URL: ${url}`);
+
+  // Helper: fetch headers from one candidate mirror with headerTimeoutMs
+  const startCandidate = (cand) => {
+    const { ctrl, cleanup } = makeLinkedAbortController(signal);
+    const hdrTimer = setTimeout(() => {
+      try { ctrl.abort(new Error(`Timeout connecting to ${mirrorShortLabel(cand.url)}`)); } catch (_) { /* ignore */ }
+    }, headerTimeoutMs);
+    const promise = fetch(cand.url, { signal: ctrl.signal, mode: 'cors' })
+      .then((resp) => {
+        clearTimeout(hdrTimer);
+        if (!resp.ok) {
+          try { resp.body?.cancel(); } catch (_) { /* ignore */ }
+          throw new Error(`HTTP ${resp.status} from ${mirrorShortLabel(cand.url)}`);
+        }
+        return { resp, cand, ctrl, cleanup };
+      })
+      .catch((err) => {
+        clearTimeout(hdrTimer);
+        cleanup();
+        throw err;
+      });
+    return { promise, ctrl, cleanup, cand };
+  };
+
+  let lastErr = null;
+  let idx = 0;
+
+  // Try hedged race between primary and secondary mirror when >= 2 mirrors exist
+  if (candidates.length >= 2) {
+    const first = startCandidate(candidates[0]);
+    let second = null;
+    let hedgeTimer = null;
+
+    try {
+      const winner = await new Promise((resolve, reject) => {
+        let settled = false;
+        let firstFailed = false;
+        let secondFailed = false;
+        let err1 = null;
+        let err2 = null;
+
+        const finishWin = (res, loser) => {
+          if (settled) {
+            try { res.resp.body?.cancel(); } catch (_) { /* ignore */ }
+            res.cleanup();
+            return;
+          }
+          settled = true;
+          if (hedgeTimer) { clearTimeout(hedgeTimer); hedgeTimer = null; }
+          if (loser) {
+            try { loser.ctrl.abort(new Error('Lost mirror race')); } catch (_) { /* ignore */ }
+            loser.cleanup();
+          }
+          resolve(res);
+        };
+
+        const launchSecond = () => {
+          if (settled || second || signal?.aborted) return;
+          second = startCandidate(candidates[1]);
+          second.promise.then(
+            (res) => finishWin(res, first),
+            (err) => {
+              secondFailed = true;
+              err2 = err;
+              if (firstFailed && !settled) {
+                settled = true;
+                reject(err2 || err1);
+              }
+            }
+          );
+        };
+
+        hedgeTimer = setTimeout(launchSecond, hedgeDelayMs);
+
+        first.promise.then(
+          (res) => finishWin(res, second),
+          (err) => {
+            firstFailed = true;
+            err1 = err;
+            if (signal?.aborted) {
+              settled = true;
+              if (hedgeTimer) clearTimeout(hedgeTimer);
+              reject(err);
+              return;
+            }
+            if (!second) {
+              if (hedgeTimer) { clearTimeout(hedgeTimer); hedgeTimer = null; }
+              launchSecond();
+            } else if (secondFailed && !settled) {
+              settled = true;
+              reject(err1 || err2);
+            }
+          }
+        );
+      });
+
+      try {
+        const data = await readResponseWithStallWatchdog(winner.resp, winner.cand.url, {
+          responseType,
+          stallTimeoutMs,
+          onProgress,
+          abortCtrl: winner.ctrl,
+        });
+        if (winner.cand.mirrorIdx >= 0) {
+          state.preferredMirrorIdx = winner.cand.mirrorIdx;
+        }
+        return data;
+      } catch (bodyErr) {
+        if (signal?.aborted) throw bodyErr;
+        lastErr = bodyErr;
+        // Body stalled/errored on winner — retry cleanly on the other mirror!
+        const fallbackCand = candidates.find((c) => c.mirrorIdx !== winner.cand.mirrorIdx);
+        if (fallbackCand) {
+          const retry = startCandidate(fallbackCand);
+          try {
+            const r = await retry.promise;
+            try {
+              const data = await readResponseWithStallWatchdog(r.resp, r.cand.url, {
+                responseType,
+                stallTimeoutMs,
+                onProgress,
+                abortCtrl: r.ctrl,
+              });
+              if (r.cand.mirrorIdx >= 0) state.preferredMirrorIdx = r.cand.mirrorIdx;
+              return data;
+            } finally {
+              r.cleanup();
+            }
+          } catch (retryErr) {
+            lastErr = retryErr;
+          }
+        }
+        throw lastErr;
+      } finally {
+        winner.cleanup();
+      }
+    } catch (raceErr) {
+      if (hedgeTimer) clearTimeout(hedgeTimer);
+      if (signal?.aborted) throw raceErr;
+      lastErr = raceErr;
+      idx = 2; // fall through to any additional mirrors
+    }
+  }
+
+  // Sequential fallback for single candidate (localhost) or remaining mirrors
+  for (; idx < candidates.length; idx++) {
+    if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
+    const attempt = startCandidate(candidates[idx]);
+    try {
+      const r = await attempt.promise;
+      try {
+        const data = await readResponseWithStallWatchdog(r.resp, r.cand.url, {
+          responseType,
+          stallTimeoutMs,
+          onProgress,
+          abortCtrl: r.ctrl,
+        });
+        if (r.cand.mirrorIdx >= 0) state.preferredMirrorIdx = r.cand.mirrorIdx;
+        return data;
+      } finally {
+        r.cleanup();
+      }
+    } catch (err) {
+      if (signal?.aborted) throw err;
+      lastErr = err;
+    }
+  }
+
+  throw lastErr || new Error(`Failed to load ${url}`);
+}
+
 async function loadCamTrack(url, signal) {
   if (!url) return null;
   if (state.camTrackCache.has(url)) {
     return state.camTrackCache.get(url);
   }
-  const resp = await fetch(url + '?v=' + encodeURIComponent(state.manifest?.updated_at || '1'), { signal });
-  if (!resp.ok) return null;
-  const data = await resp.json();
+  const data = await fetchAssetWithFallback(url, {
+    signal,
+    responseType: 'json',
+    hedgeDelayMs: 3000,
+    headerTimeoutMs: 10000,
+    stallTimeoutMs: 10000,
+  });
   if (!data || !Array.isArray(data.frames) || data.frames.length === 0) return null;
   state.camTrackCache.set(url, data);
   return data;
@@ -1287,13 +1597,20 @@ function computeObjectBounds(obj) {
   updateStudioRigForBounds();
 }
 
-async function loadGLB(url) {
+async function loadGLB(url, signal = null) {
   if (state.glbCache.has(url)) {
     const clone = state.glbCache.get(url).clone(true);
     calibrateImportedMaterials(clone);
     return clone;
   }
-  const gltf = await gltfLoader.loadAsync(url + '?v=' + encodeURIComponent(state.manifest?.updated_at || '1'));
+  const rawBuf = await fetchAssetWithFallback(url, {
+    signal,
+    responseType: 'arrayBuffer',
+    hedgeDelayMs: 3500,
+    headerTimeoutMs: 12000,
+    stallTimeoutMs: 12000,
+  });
+  const gltf = await gltfLoader.parseAsync(rawBuf, '');
   calibrateImportedMaterials(gltf.scene);
   state.glbCache.set(url, gltf.scene);
   const clone = gltf.scene.clone(true);
@@ -1304,7 +1621,7 @@ async function loadGLB(url) {
 // ============================================================================
 // VFA2 & LEGACY VFA1 BINARY DECODER + BOUNDED LRU INDEXED WEBGL2 PLAYER
 // ============================================================================
-async function loadVfaAnim(url, signal) {
+async function loadVfaAnim(url, signal, onProgress = null) {
   if (state.vfaCache.has(url)) {
     // Refresh LRU order in vfaCache
     const cached = state.vfaCache.get(url);
@@ -1313,10 +1630,14 @@ async function loadVfaAnim(url, signal) {
     return cached;
   }
 
-  const resp = await fetch(url + '?v=' + encodeURIComponent(state.manifest?.updated_at || '1'), { signal });
-  if (!resp.ok) throw new Error(`HTTP ${resp.status} loading ${url}`);
-
-  const rawBuf = await resp.arrayBuffer();
+  const rawBuf = await fetchAssetWithFallback(url, {
+    signal,
+    responseType: 'arrayBuffer',
+    hedgeDelayMs: 3500,
+    headerTimeoutMs: 12000,
+    stallTimeoutMs: 15000,
+    onProgress,
+  });
   const hdr = new Uint8Array(rawBuf, 0, 4);
   let arrayBuf = rawBuf;
   if (hdr[0] === 0x1f && hdr[1] === 0x8b) {
@@ -2241,7 +2562,7 @@ function animateLoop(now) {
 async function loadCharacterStaticRig(resetCam = false, loadCtx = null) {
   const cl = state.classObj;
   if (!cl) return;
-  const { token } = loadCtx || beginAsyncLoad();
+  const { token, signal } = loadCtx || beginAsyncLoad();
   setLoading(true, 'Loading 3D Voxel Character Rig…');
   document.getElementById('anim-transport').style.display = 'none';
   document.getElementById('media-3d').classList.add('no-transport');
@@ -2251,7 +2572,7 @@ async function loadCharacterStaticRig(resetCam = false, loadCtx = null) {
     const rootUrl = useBody ? cl.body_glb : cl.mounted_glb;
     if (!rootUrl) throw new Error('No 3D GLB exported yet for this character');
 
-    const bodyScene = await loadGLB(rootUrl);
+    const bodyScene = await loadGLB(rootUrl, signal);
     if (token !== loadToken) return;
 
     // Preload chosen weapons before mutating stage (eliminating half-mounted flashes!)
@@ -2263,7 +2584,7 @@ async function loadCharacterStaticRig(resetCam = false, loadCtx = null) {
         const wObj = state.manifest.weapons.find((w) => w.id === wId);
         if (wObj?.glb) {
           setLoading(true, `Mounting ${wObj.name}…`);
-          const wScene = await loadGLB(wObj.glb);
+          const wScene = await loadGLB(wObj.glb, signal);
           if (token !== loadToken) return;
           mountedAttachments.push({ slot, wScene });
         }
@@ -2305,9 +2626,20 @@ async function loadCharacterStaticRig(resetCam = false, loadCtx = null) {
 async function loadCharacterVfaClip(vfanimUrl, label, isPoses = false, resetCam = false, loadCtx = null, camJsonUrl = null) {
   const { token, signal } = loadCtx || beginAsyncLoad();
   setLoading(true, `Streaming 3D Volumetric Animation (${label})…`);
+  let lastProgressTs = 0;
+  const onProgress = (loaded, total, mirrorName) => {
+    if (token !== loadToken) return;
+    const now = performance.now();
+    if (now - lastProgressTs < 80 && loaded < total) return;
+    lastProgressTs = now;
+    const mb = (loaded / 1048576).toFixed(1);
+    const suffix = total > 0 ? `${mb} / ${(total / 1048576).toFixed(1)} MB` : `${mb} MB`;
+    const via = mirrorName ? ` · ${mirrorName}` : '';
+    setLoading(true, `Streaming ${label}… ${suffix}${via}`);
+  };
   try {
     const [clip, camTrack] = await Promise.all([
-      loadVfaAnim(vfanimUrl, signal),
+      loadVfaAnim(vfanimUrl, signal, onProgress),
       camJsonUrl ? loadCamTrack(camJsonUrl, signal).catch(() => null) : Promise.resolve(null),
     ]);
     if (token !== loadToken) return;
@@ -2362,13 +2694,13 @@ async function loadCharacterVfaClip(vfanimUrl, label, isPoses = false, resetCam 
 }
 
 async function loadStandaloneWeapon(wObj) {
-  const { token } = beginAsyncLoad();
+  const { token, signal } = beginAsyncLoad();
   setLoading(true, `Loading ${wObj.name}…`);
   document.getElementById('anim-transport').style.display = 'none';
   document.getElementById('media-3d').classList.add('no-transport');
   try {
     if (!wObj.glb) throw new Error('No 3D GLB available yet');
-    const wScene = await loadGLB(wObj.glb);
+    const wScene = await loadGLB(wObj.glb, signal);
     if (token !== loadToken) return;
 
     clearStage();
@@ -2885,18 +3217,25 @@ async function startScenario(presetOrCustom, resetCam = false) {
     const loadedClips = new Map();
     const loadedCams = new Map();
 
-    await Promise.all(uniqueMetas.map(async (meta) => {
-      const [clip, camTrack] = await Promise.all([
-        loadVfaAnim(meta.vfanim, signal),
-        meta.cam_json ? loadCamTrack(meta.cam_json, signal).catch(() => null) : Promise.resolve(null),
-      ]);
-      loadedClips.set(meta.vfanim, clip);
-      loadedCams.set(meta.vfanim, camTrack);
-      loadedCount++;
-      if (token === loadToken) {
-        setLoading(true, `Preloading ${presetOrCustom.name} (${loadedCount}/${uniqueMetas.length} clips)…`);
+    // Bounded concurrency (3 workers) so remote networks don't stall under 12 parallel binary streams
+    const queue = uniqueMetas.slice();
+    const workers = Array.from({ length: Math.min(3, queue.length) }, async () => {
+      while (queue.length > 0) {
+        if (signal.aborted || token !== loadToken) return;
+        const meta = queue.shift();
+        const [clip, camTrack] = await Promise.all([
+          loadVfaAnim(meta.vfanim, signal),
+          meta.cam_json ? loadCamTrack(meta.cam_json, signal).catch(() => null) : Promise.resolve(null),
+        ]);
+        loadedClips.set(meta.vfanim, clip);
+        loadedCams.set(meta.vfanim, camTrack);
+        loadedCount++;
+        if (token === loadToken) {
+          setLoading(true, `Preloading ${presetOrCustom.name} (${loadedCount}/${uniqueMetas.length} clips)…`);
+        }
       }
-    }));
+    });
+    await Promise.all(workers);
 
     if (token !== loadToken) return;
 
@@ -3013,6 +3352,7 @@ function verdictBadgeHtml(crit) {
 }
 
 function renderCharactersGrid() {
+  state.charsRendered = true;
   const grid = document.getElementById('characters-grid');
   grid.innerHTML = '';
   for (const ch of state.manifest.characters) {
@@ -3024,7 +3364,7 @@ function renderCharactersGrid() {
     const isPixel = ch.thumbnail && ch.thumbnail.includes('/portraits/');
     card.innerHTML = `
       <div class="card-thumb">
-        ${ch.thumbnail ? `<img src="${escAttr(ch.thumbnail)}" class="${isPixel ? 'pixel-art' : ''}" alt="${escAttr(ch.name)}" />` : '<span class="muted">No preview</span>'}
+        ${ch.thumbnail ? `<img src="${escAttr(ch.thumbnail)}" loading="lazy" decoding="async" class="${isPixel ? 'pixel-art' : ''}" alt="${escAttr(ch.name)}" />` : '<span class="muted">No preview</span>'}
         <div class="card-badges">
           ${prog.model_approved ? `<span class="badge badge-green">${cl?.model_critique?.user_approved ? '✓ Модель принята' : 'Model ✓'}</span>` : '<span class="badge badge-amber">Model WIP</span>'}
           ${prog.portrait_approved ? '<span class="badge badge-green">Portraits ✓</span>' : ''}
@@ -3049,6 +3389,7 @@ function renderCharactersGrid() {
 }
 
 function renderWeaponsGrid() {
+  state.weaponsRendered = true;
   const filtersEl = document.getElementById('weapon-type-filters');
   const types = ['all', ...new Set(state.manifest.weapons.map((w) => w.weapon_type))];
   filtersEl.innerHTML = '';
@@ -3068,7 +3409,7 @@ function renderWeaponsGrid() {
     card.className = 'roster-card';
     card.innerHTML = `
       <div class="card-thumb">
-        ${w.turnaround ? `<img src="${escAttr(w.turnaround)}" alt="${escAttr(w.name)}" />` : '<span class="muted">3D Weapon</span>'}
+        ${w.turnaround ? `<img src="${escAttr(w.turnaround)}" loading="lazy" decoding="async" alt="${escAttr(w.name)}" />` : '<span class="muted">3D Weapon</span>'}
         <div class="card-badges">
           <span class="badge badge-neutral">${escHtml(w.weapon_type)}</span>
           ${verdictBadgeHtml(w.critique)}
@@ -3086,6 +3427,7 @@ function renderWeaponsGrid() {
 }
 
 function renderIterationsFeed() {
+  state.feedRendered = true;
   const list = document.getElementById('iterations-list');
   list.innerHTML = '';
   if (!state.iterations.length) {
@@ -3386,46 +3728,105 @@ function updateMediaViews() {
 
   if (state.mediaTab === '3d') {
     resizeViewport();
+    updateVfxToggleVisibility();
+    // Do NOT eagerly fetch hidden GIF (3+ MB), Contact Sheet (1.5 MB), Turnaround (1+ MB), or 12 Portraits while in 3D mode!
+    return;
   }
   updateVfxToggleVisibility();
 
   if (state.mode === 'weapon' && w) {
-    document.getElementById('img-turnaround').src = w.turnaround || '';
+    if (state.mediaTab === 'turnaround') {
+      document.getElementById('img-turnaround').src = w.turnaround || '';
+    }
     return;
   }
 
   if (!cl || !ch) return;
-  document.getElementById('img-turnaround').src = cl.turnaround || '';
+
+  if (state.mediaTab === 'turnaround') {
+    document.getElementById('img-turnaround').src = cl.turnaround || '';
+    return;
+  }
 
   const clipObj = (state.selectedClip && typeof state.selectedClip === 'object') ? state.selectedClip : null;
-  if (clipObj) {
-    document.getElementById('img-gif').src = clipObj.gif || '';
-    document.getElementById('cap-gif').textContent = clipObj.gif
-      ? `${ch.name} — ${clipObj.name} (${clipObj.start_pose} → ${clipObj.end_pose})`
-      : 'No Blender GIF rendered for this clip yet.';
-    document.getElementById('img-sheet').src = clipObj.sheet || '';
-  } else {
-    document.getElementById('img-gif').src = cl.turnaround || '';
-    document.getElementById('cap-gif').textContent = 'Select an animation clip on the left to view its Blender HD GIF.';
-    document.getElementById('img-sheet').src = cl.turnaround || '';
+  if (state.mediaTab === 'gif') {
+    if (clipObj) {
+      document.getElementById('img-gif').src = clipObj.gif || '';
+      document.getElementById('cap-gif').textContent = clipObj.gif
+        ? `${ch.name} — ${clipObj.name} (${clipObj.start_pose} → ${clipObj.end_pose})`
+        : 'No Blender GIF rendered for this clip yet.';
+    } else {
+      document.getElementById('img-gif').src = cl.turnaround || '';
+      document.getElementById('cap-gif').textContent = 'Select an animation clip on the left to view its Blender HD GIF.';
+    }
+    return;
   }
 
-  // Portraits tab (HTML-escaped!)
-  const pGrid = document.getElementById('portraits-grid');
-  pGrid.innerHTML = '';
-  for (const emo of (ch.portraits?.emotions || [])) {
-    const tile = document.createElement('div');
-    tile.className = 'portrait-tile';
-    tile.innerHTML = `<img src="${escAttr(emo.path)}" alt="${escAttr(emo.name)}" /><span>${escHtml(emo.name)}</span>`;
-    pGrid.appendChild(tile);
+  if (state.mediaTab === 'sheet') {
+    document.getElementById('img-sheet').src = (clipObj ? clipObj.sheet : cl.turnaround) || '';
+    return;
   }
-  const dlg = document.getElementById('img-dialogue-preview');
-  if (ch.portraits?.dialogue) {
-    dlg.src = ch.portraits.dialogue;
-    dlg.style.display = 'block';
-  } else {
-    dlg.style.display = 'none';
+
+  if (state.mediaTab === 'portraits') {
+    if (state.portraitsRenderedCharId !== ch.id) {
+      state.portraitsRenderedCharId = ch.id;
+      const pGrid = document.getElementById('portraits-grid');
+      pGrid.innerHTML = '';
+      for (const emo of (ch.portraits?.emotions || [])) {
+        const tile = document.createElement('div');
+        tile.className = 'portrait-tile';
+        tile.innerHTML = `<img src="${escAttr(emo.path)}" loading="lazy" decoding="async" alt="${escAttr(emo.name)}" /><span>${escHtml(emo.name)}</span>`;
+        pGrid.appendChild(tile);
+      }
+      const dlg = document.getElementById('img-dialogue-preview');
+      if (ch.portraits?.dialogue) {
+        dlg.src = ch.portraits.dialogue;
+        dlg.style.display = 'block';
+      } else {
+        dlg.removeAttribute('src');
+        dlg.style.display = 'none';
+      }
+    }
   }
+}
+
+function parseRouteHash() {
+  const raw = (window.location.hash || '').replace(/^#/, '');
+  if (!raw) return null;
+  const params = new URLSearchParams(raw);
+  const charId = params.get('char');
+  const weaponId = params.get('weapon');
+  if (!charId && !weaponId) return null;
+  return {
+    char: charId || null,
+    clip: params.get('clip') || null,
+    cls: params.get('class') || null,
+    style: params.get('style') || null,
+    media: params.get('media') || null,
+    weapon: weaponId || null,
+  };
+}
+
+function syncRouteHash() {
+  try {
+    let nextHash = '';
+    if (state.mode === 'character' && state.charObj) {
+      const p = new URLSearchParams();
+      p.set('char', state.charObj.id);
+      if (state.selectedClip && typeof state.selectedClip === 'object' && state.selectedClip.name) {
+        p.set('clip', state.selectedClip.name);
+      }
+      if (state.mediaTab && state.mediaTab !== '3d') {
+        p.set('media', state.mediaTab);
+      }
+      nextHash = '#' + p.toString();
+    } else if (state.mode === 'weapon' && state.weaponObj) {
+      nextHash = '#weapon=' + encodeURIComponent(state.weaponObj.id);
+    }
+    if (window.location.hash !== nextHash) {
+      history.replaceState(null, '', nextHash || (window.location.pathname + window.location.search));
+    }
+  } catch (_) { /* ignore history API restrictions */ }
 }
 
 async function selectCharacterClip(clipChoice, resetCam = false) {
@@ -3433,6 +3834,7 @@ async function selectCharacterClip(clipChoice, resetCam = false) {
   state.scenario = null;
   renderScenarioBar();
   state.selectedClip = clipChoice;
+  syncRouteHash();
   renderAnimationList();
   renderScenariosPanel();
   updateMediaViews();
@@ -3505,6 +3907,7 @@ async function openWeaponStudio(weaponId) {
   state.selectedClip = null;
   state.scenario = null;
   state.mediaTab = '3d';
+  syncRouteHash();
   renderScenarioBar();
 
   showSection('studio');
@@ -3532,25 +3935,56 @@ function showSection(which) {
     resizeViewport();
   } else {
     state.activeTab = which;
+    state.mode = null;
+    syncRouteHash();
     document.getElementById(`view-${which}`).classList.add('active');
     document.querySelectorAll('.nav-tab').forEach((t) => t.classList.toggle('active', t.dataset.tab === which));
+    if (state.manifest) {
+      if (which === 'characters' && !state.charsRendered) renderCharactersGrid();
+      else if (which === 'weapons' && !state.weaponsRendered) renderWeaponsGrid();
+      else if (which === 'feed' && !state.feedRendered) renderIterationsFeed();
+    }
   }
 }
 
 // ============================================================================
 // BOOTSTRAP & LIVE MANIFEST POLLING
 // ============================================================================
-function resolveRemoteAssetBase(deployMeta) {
-  if (deployMeta && typeof deployMeta.asset_base === 'string' && deployMeta.asset_base) {
-    return deployMeta.asset_base.endsWith('/') ? deployMeta.asset_base : deployMeta.asset_base + '/';
+function resolveRemoteAssetMirrors(deployMeta) {
+  const out = [];
+  const pushNorm = (u) => {
+    if (typeof u !== 'string' || !u) return;
+    const norm = u.endsWith('/') ? u : u + '/';
+    if (!out.includes(norm)) out.push(norm);
+  };
+  if (deployMeta && Array.isArray(deployMeta.asset_mirrors)) {
+    for (const m of deployMeta.asset_mirrors) pushNorm(m);
   }
-  const host = window.location.hostname || '';
-  if (!host.endsWith('.github.io')) return '';
-  const owner = host.slice(0, -'.github.io'.length);
-  const repo = (window.location.pathname || '').split('/').filter(Boolean)[0];
-  if (!owner || !repo) return '';
-  const ref = (deployMeta && typeof deployMeta.ref === 'string' && deployMeta.ref) ? deployMeta.ref : 'main';
-  return `https://raw.githubusercontent.com/${owner}/${repo}/${ref}/`;
+  if (deployMeta && typeof deployMeta.asset_base === 'string' && deployMeta.asset_base) {
+    pushNorm(deployMeta.asset_base);
+    // Synthesize jsDelivr CDN mirror alongside raw.githubusercontent.com
+    const rawMatch = deployMeta.asset_base.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/?$/);
+    if (rawMatch) {
+      pushNorm(`https://cdn.jsdelivr.net/gh/${rawMatch[1]}/${rawMatch[2]}@${rawMatch[3]}/`);
+    }
+  }
+  if (out.length === 0) {
+    const host = window.location.hostname || '';
+    if (host.endsWith('.github.io')) {
+      const owner = host.slice(0, -'.github.io'.length);
+      const repo = (window.location.pathname || '').split('/').filter(Boolean)[0];
+      if (owner && repo) {
+        const ref = (deployMeta && typeof deployMeta.ref === 'string' && deployMeta.ref) ? deployMeta.ref : 'main';
+        pushNorm(`https://raw.githubusercontent.com/${owner}/${repo}/${ref}/`);
+        pushNorm(`https://cdn.jsdelivr.net/gh/${owner}/${repo}@${ref}/`);
+      }
+    }
+  }
+  const qCdn = new URLSearchParams(window.location.search || '').get('cdn');
+  if (qCdn === 'jsdelivr') {
+    out.sort((a, b) => (b.includes('cdn.jsdelivr.net') ? 1 : 0) - (a.includes('cdn.jsdelivr.net') ? 1 : 0));
+  }
+  return out;
 }
 
 function rewriteAssetUrlsInPlace(node, assetBase) {
@@ -3588,7 +4022,8 @@ async function fetchPipelineData(silent = false, forceReloadScene = false) {
   const nextManifest = await mResp.json();
   const nextIters = iResp && iResp.ok ? await iResp.json() : [];
   const deployMeta = dResp && dResp.ok ? await dResp.json().catch(() => null) : null;
-  const assetBase = resolveRemoteAssetBase(deployMeta);
+  state.assetMirrors = resolveRemoteAssetMirrors(deployMeta);
+  const assetBase = state.assetMirrors[state.preferredMirrorIdx] || state.assetMirrors[0] || '';
   if (assetBase) {
     rewriteAssetUrlsInPlace(nextManifest, assetBase);
     rewriteAssetUrlsInPlace(nextIters, assetBase);
@@ -3605,9 +4040,34 @@ async function fetchPipelineData(silent = false, forceReloadScene = false) {
   const dt = new Date(state.manifest.updated_at).toLocaleTimeString();
   document.getElementById('sync-status').textContent = `Updated ${dt} · ${state.manifest.latest_note || 'Live'}`;
 
-  renderCharactersGrid();
-  renderWeaponsGrid();
-  renderIterationsFeed();
+  // Lazy-render ONLY the currently visible tab (eliminates 16+ MB hidden weapon turnaround flood on boot!)
+  state.charsRendered = false;
+  state.weaponsRendered = false;
+  state.feedRendered = false;
+  state.portraitsRenderedCharId = null;
+
+  const initialRoute = (!state.routeBootApplied && !silent) ? parseRouteHash() : null;
+  if (!state.routeBootApplied) state.routeBootApplied = true;
+
+  if (initialRoute?.char) {
+    await openCharacterStudio(initialRoute.char, initialRoute.clip, initialRoute.cls, initialRoute.style);
+    if (initialRoute.media && ['3d', 'gif', 'sheet', 'turnaround', 'portraits'].includes(initialRoute.media)) {
+      state.mediaTab = initialRoute.media;
+      updateMediaViews();
+      renderActiveCriticDrawer();
+    }
+    return;
+  }
+  if (initialRoute?.weapon) {
+    await openWeaponStudio(initialRoute.weapon);
+    return;
+  }
+
+  if (!state.mode) {
+    if (state.activeTab === 'characters') renderCharactersGrid();
+    else if (state.activeTab === 'weapons') renderWeaponsGrid();
+    else if (state.activeTab === 'feed') renderIterationsFeed();
+  }
 
   const shouldReload = forceReloadScene || (silent && prevUpdated && prevUpdated !== nextManifest.updated_at);
   if (shouldReload && state.mode === 'character' && state.charObj) {
@@ -3686,11 +4146,28 @@ function wireEvents() {
   document.querySelectorAll('#media-switcher .pill').forEach((btn) => {
     btn.onclick = () => {
       state.mediaTab = btn.dataset.media;
+      syncRouteHash();
       updateMediaViews();
       // Always sync Critic Drawer: shows Portraits critique on Portraits tab, restores active clip/model critique on leaving!
       renderActiveCriticDrawer();
     };
   });
+
+  // Automatic <img> mirror failover (raw.githubusercontent.com <-> cdn.jsdelivr.net)
+  document.addEventListener('error', (ev) => {
+    const img = ev.target;
+    if (!img || img.tagName !== 'IMG' || !img.src) return;
+    const mirrors = Array.isArray(state.assetMirrors) ? state.assetMirrors : [];
+    if (mirrors.length < 2) return;
+    const tried = parseInt(img.dataset.mirrorTry || '0', 10);
+    if (tried >= mirrors.length - 1) return;
+    const sub = extractAssetsSubpath(img.src);
+    if (!sub) return;
+    const curIdx = mirrors.findIndex((m) => img.src.startsWith(m));
+    const nextIdx = (curIdx >= 0 ? curIdx + 1 : 1) % mirrors.length;
+    img.dataset.mirrorTry = String(tried + 1);
+    img.src = mirrors[nextIdx] + sub;
+  }, true);
 
   const selClass = document.getElementById('sel-char-class');
   if (selClass) {
