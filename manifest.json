@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T16:43:39Z",
-  "latest_note": "Valaris Swordsman (14/22 ✓): готов 14. dodge_evade (v1, Valaris Imperial Slip-Step, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — быстрый рыцарский уход с линии удара влево и вниз (+53 vox / 0.56 м вбок, -31 vox вниз) в широкую устойчивую стойку (44 vox между стопами) с выносом меча вправо в полный профиль готовности к контратаке, собранным левым предплечьем на защите и чётким возвратом в центр без единого шага скольжения (0.000 slide, 0 пересечений, стыки 0.0000 vox) + зафиксирован апрув 06. retreat_backstep v3.",
+  "updated_at": "2026-12-08T17:32:12Z",
+  "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 14. dodge_evade (v2, Valaris Imperial Void-Step, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный, читаемый с любого ракурса диагональный уход назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси рубящих ударов = 0.85 м чистого зазора!) с упругой паузой на пике, мечом в полном профиле готовности к контратаке и возвратным шагом в IDLE_CLOSE (0.000 slide, 0 пересечений, wrist 28.2° на пике, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -815,7 +815,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 25,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -826,8 +826,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5228541,
-                "avg_quads": 66014,
+                "bytes": 5601046,
+                "avg_quads": 65587,
                 "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
@@ -1775,7 +1775,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 25,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1786,8 +1786,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5228541,
-                    "avg_quads": 66014,
+                    "bytes": 5601046,
+                    "avg_quads": 65587,
                     "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
@@ -2042,7 +2042,7 @@
                 "approved_clips": 14,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (14/22 ✓): готов 14. dodge_evade (v1, Valaris Imperial Slip-Step, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — быстрый рыцарский уход с линии удара влево и вниз (+53 vox / 0.56 м вбок, -31 vox вниз) в широкую устойчивую стойку (44 vox между стопами) с выносом меча вправо в полный профиль готовности к контратаке, собранным левым предплечьем на защите и чётким возвратом в центр без единого шага скольжения (0.000 slide, 0 пересечений, стыки 0.0000 vox) + зафиксирован апрув 06. retreat_backstep v3."
+                "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 14. dodge_evade (v2, Valaris Imperial Void-Step, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный, читаемый с любого ракурса диагональный уход назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси рубящих ударов = 0.85 м чистого зазора!) с упругой паузой на пике, мечом в полном профиле готовности к контратаке и возвратным шагом в IDLE_CLOSE (0.000 slide, 0 пересечений, wrist 28.2° на пике, стыки 0.0000 vox)."
               }
             }
           ],
@@ -2052,7 +2052,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (14/22 ✓): готов 14. dodge_evade (v1, Valaris Imperial Slip-Step, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — быстрый рыцарский уход с линии удара влево и вниз (+53 vox / 0.56 м вбок, -31 vox вниз) в широкую устойчивую стойку (44 vox между стопами) с выносом меча вправо в полный профиль готовности к контратаке, собранным левым предплечьем на защите и чётким возвратом в центр без единого шага скольжения (0.000 slide, 0 пересечений, стыки 0.0000 vox) + зафиксирован апрув 06. retreat_backstep v3."
+            "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 14. dodge_evade (v2, Valaris Imperial Void-Step, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный, читаемый с любого ракурса диагональный уход назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси рубящих ударов = 0.85 м чистого зазора!) с упругой паузой на пике, мечом в полном профиле готовности к контратаке и возвратным шагом в IDLE_CLOSE (0.000 slide, 0 пересечений, wrist 28.2° на пике, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35695,6 +35695,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 126,
-  "generated_at": "2026-12-08T16:43:39Z"
+  "iteration_count": 127,
+  "generated_at": "2026-12-08T17:32:12Z"
 }
