@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T01:18:26Z",
-  "latest_note": "Valaris Swordsman attack_2_followup v4b (по рефам HEMA Unterhau / Shadow Fight / Sharpshua): глубокий проходной выпад правой ногой вперёд (40 vox), наклон корпуса вперёд в удар (+25° вместо откидывания назад), высокий восходящий выхлест меча над головой (163°) и противовес левой рукой назад-вниз (162°).",
+  "updated_at": "2026-12-08T01:31:09Z",
+  "latest_note": "Valaris Swordsman attack_2_followup v5b: переделан в чистый вертикальный рубящий удар сверху вниз (Scheitelhau) — высокий замах над шлемом (102°), взрывной проходной выпад вперёд правой ногой (38 vox), вертикальная дуга 210° с хлыстовым выпрямлением обеих рук (163° / 162°).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -541,8 +541,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5541380,
-                "avg_quads": 64658
+                "bytes": 5370449,
+                "avg_quads": 62301
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
@@ -1394,8 +1394,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5541380,
-                    "avg_quads": 64658
+                    "bytes": 5370449,
+                    "avg_quads": 62301
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
@@ -1828,7 +1828,7 @@
                 "approved_clips": 8,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman attack_2_followup v4b (по рефам HEMA Unterhau / Shadow Fight / Sharpshua): глубокий проходной выпад правой ногой вперёд (40 vox), наклон корпуса вперёд в удар (+25° вместо откидывания назад), высокий восходящий выхлест меча над головой (163°) и противовес левой рукой назад-вниз (162°)."
+                "latest_note": "Valaris Swordsman attack_2_followup v5b: переделан в чистый вертикальный рубящий удар сверху вниз (Scheitelhau) — высокий замах над шлемом (102°), взрывной проходной выпад вперёд правой ногой (38 vox), вертикальная дуга 210° с хлыстовым выпрямлением обеих рук (163° / 162°)."
               }
             }
           ],
@@ -1838,7 +1838,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman attack_2_followup v4b (по рефам HEMA Unterhau / Shadow Fight / Sharpshua): глубокий проходной выпад правой ногой вперёд (40 vox), наклон корпуса вперёд в удар (+25° вместо откидывания назад), высокий восходящий выхлест меча над головой (163°) и противовес левой рукой назад-вниз (162°)."
+            "latest_note": "Valaris Swordsman attack_2_followup v5b: переделан в чистый вертикальный рубящий удар сверху вниз (Scheitelhau) — высокий замах над шлемом (102°), взрывной проходной выпад вперёд правой ногой (38 vox), вертикальная дуга 210° с хлыстовым выпрямлением обеих рук (163° / 162°)."
           }
         }
       ]
@@ -35482,5 +35482,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T01:18:26Z"
+  "generated_at": "2026-12-08T01:31:09Z"
 }
