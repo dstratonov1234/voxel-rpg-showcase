@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T06:22:44Z",
-  "latest_note": "Valaris Swordsman (11/22 ✓): исправлен баг стыка idle_far → approach_run в Сценарии 1 и 2 — переделан переходный клип approach_run_start (13f, root_delta=+0.441м, end_hold=0): плавный подъём воткнутого клинка с перехватом на рукоять (wrist ≤ 51°, без выворота), опора на левую ногу (0.18 vox slide) и стыки 0.0000 vox с idle_far и approach_run; также на ревью ждёт 11. skill v4 (Valaris Blitz-Cleave, 35f, hitstop=22).",
+  "updated_at": "2026-12-08T06:58:42Z",
+  "latest_note": "Valaris Swordsman (12/22 ✓ — принят 11. skill!): переделан 12. crit (v1b, Valaris Imperial Execution, 39f, hitstop=25) — приземлённый рыцарский финишер в духе Fire Emblem Engage без прыжков и магии: вертикальный салют мечом со стальным отблеском на крупном плане (f04–f09) → проходящий шаг и сбивающий защиту диагональный срез (f11–f15) → сжатая колющая изготовка Pflug (f17–f20) → бронебойный выпад-укол на полном вытяжении руки и клинка (f21–f25, elR=167°, wrist=6.4°, elL=164°, 0.000 slide) с воздушным конусом и искрами → жёсткое выдёргивание клинка и чистый 2-шаговый отход.",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -692,7 +692,17 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/skill_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "summary": "Анимация skill (v4, Valaris Blitz-Cleave) принята пользователем (35f, hitstop=22, 100% чистая мечевая техника без искр на пустой руке и без суеты: компактная низкая стойка с блеском холодной стали на клинке -> взрывной 2-шаговый рывок на 43 vox с развевающимся плащом и пылью -> жёсткий тормозной топот и огромный 118° горизонтальный казнящий срез -> чистый 2-шаговый отход).",
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                }
+              }
             },
             {
               "name": "crit",
@@ -707,17 +717,17 @@
                 "frames": 39,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 24,
-                "hitstop_ms": 95,
+                "hitstop_frame": 25,
+                "hitstop_ms": 85,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 8177100,
-                "avg_quads": 68602
+                "bytes": 7944094,
+                "avg_quads": 64205
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit.gif",
@@ -1601,7 +1611,17 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/skill_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "summary": "Анимация skill (v4, Valaris Blitz-Cleave) принята пользователем (35f, hitstop=22, 100% чистая мечевая техника без искр на пустой руке и без суеты: компактная низкая стойка с блеском холодной стали на клинке -> взрывной 2-шаговый рывок на 43 vox с развевающимся плащом и пылью -> жёсткий тормозной топот и огромный 118° горизонтальный казнящий срез -> чистый 2-шаговый отход).",
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    }
+                  }
                 },
                 {
                   "name": "crit",
@@ -1616,17 +1636,17 @@
                     "frames": 39,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 24,
-                    "hitstop_ms": 95,
+                    "hitstop_frame": 25,
+                    "hitstop_ms": 85,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 8177100,
-                    "avg_quads": 68602
+                    "bytes": 7944094,
+                    "avg_quads": 64205
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/crit.gif",
@@ -1937,20 +1957,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 11,
+                "approved_clips": 12,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (11/22 ✓): исправлен баг стыка idle_far → approach_run в Сценарии 1 и 2 — переделан переходный клип approach_run_start (13f, root_delta=+0.441м, end_hold=0): плавный подъём воткнутого клинка с перехватом на рукоять (wrist ≤ 51°, без выворота), опора на левую ногу (0.18 vox slide) и стыки 0.0000 vox с idle_far и approach_run; также на ревью ждёт 11. skill v4 (Valaris Blitz-Cleave, 35f, hitstop=22)."
+                "latest_note": "Valaris Swordsman (12/22 ✓ — принят 11. skill!): переделан 12. crit (v1b, Valaris Imperial Execution, 39f, hitstop=25) — приземлённый рыцарский финишер в духе Fire Emblem Engage без прыжков и магии: вертикальный салют мечом со стальным отблеском на крупном плане (f04–f09) → проходящий шаг и сбивающий защиту диагональный срез (f11–f15) → сжатая колющая изготовка Pflug (f17–f20) → бронебойный выпад-укол на полном вытяжении руки и клинка (f21–f25, elR=167°, wrist=6.4°, elL=164°, 0.000 slide) с воздушным конусом и искрами → жёсткое выдёргивание клинка и чистый 2-шаговый отход."
               }
             }
           ],
           "progress": {
-            "approved_clips": 11,
+            "approved_clips": 12,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (11/22 ✓): исправлен баг стыка idle_far → approach_run в Сценарии 1 и 2 — переделан переходный клип approach_run_start (13f, root_delta=+0.441м, end_hold=0): плавный подъём воткнутого клинка с перехватом на рукоять (wrist ≤ 51°, без выворота), опора на левую ногу (0.18 vox slide) и стыки 0.0000 vox с idle_far и approach_run; также на ревью ждёт 11. skill v4 (Valaris Blitz-Cleave, 35f, hitstop=22)."
+            "latest_note": "Valaris Swordsman (12/22 ✓ — принят 11. skill!): переделан 12. crit (v1b, Valaris Imperial Execution, 39f, hitstop=25) — приземлённый рыцарский финишер в духе Fire Emblem Engage без прыжков и магии: вертикальный салют мечом со стальным отблеском на крупном плане (f04–f09) → проходящий шаг и сбивающий защиту диагональный срез (f11–f15) → сжатая колющая изготовка Pflug (f17–f20) → бронебойный выпад-укол на полном вытяжении руки и клинка (f21–f25, elR=167°, wrist=6.4°, elL=164°, 0.000 slide) с воздушным конусом и искрами → жёсткое выдёргивание клинка и чистый 2-шаговый отход."
           }
         }
       ]
@@ -35594,5 +35614,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T06:22:44Z"
+  "generated_at": "2026-12-08T06:58:42Z"
 }
