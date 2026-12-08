@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T17:32:12Z",
-  "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 14. dodge_evade (v2, Valaris Imperial Void-Step, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный, читаемый с любого ракурса диагональный уход назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси рубящих ударов = 0.85 м чистого зазора!) с упругой паузой на пике, мечом в полном профиле готовности к контратаке и возвратным шагом в IDLE_CLOSE (0.000 slide, 0 пересечений, wrist 28.2° на пике, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T17:47:50Z",
+  "latest_note": "Valaris Swordsman (15/22 ✓): зафиксирован апрув 14. dodge_evade v2 + готов 15. dodge_to_counter (v1, Valaris Void-Riposte, 35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — фирменный диагональный уход на 0.85 м (f00–f10) → взрывной выпад вперёд с восходящим диагональным контрударом (elR=156°, wrist 14°, серповидный след стали и искры на f20 прямо в корпус врага на 2.05 м) → чистый одношаговый возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -833,7 +833,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация dodge_evade (v2, Valaris Imperial Void-Step) принята пользователем (27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): мощный, читаемый с любого ракурса рыцарский уход по диагонали назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси вертикальных ударов = 0.85 м чистого воздушного зазора), проверенный в реальном 2-персонажном дуэльном превью на канонической дистанции 2.05 м против attack_heavy_smash и attack_1, с упругим двухшаговым возвратом в IDLE_CLOSE.",
+                "strengths": [
+                  "Явный 10/10 игровой уворот с любого ракурса (Combat Side 3/4 и Axis View): голова и корпус уходят на 0.85 м от зоны удара (+0.53 м назад + +0.67 м вбок), открывая полметра чистого воздуха перед клинком атакующего",
+                  "Выразительная поза и силуэт на пике (f08–f13): широкая 50-vox стойка, взлёт красного плаща, меч вынесен вправо в полный профиль готовности к контратаке (wrist 28.2° на пике, MAX WRIST 60.89°), собранная защита левой рукой (elL=88°)",
+                  "Безупречная физика и совместимость с Unity 6: root_delta=[0.0, 0.0] (без телепорта), FOOT SLIDE=0.00, foot_err=0.000, 0 пересечений по всем 360°, rel_skirt=1.49, стыки с IDLE_CLOSE 0.0000 vox"
+                ],
+                "issues": []
+              }
             },
             {
               "name": "dodge_to_counter",
@@ -845,24 +862,24 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 29,
+                "frames": 35,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 15,
+                "hitstop_frame": 20,
                 "hitstop_ms": 85,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5851660,
-                "avg_quads": 63833
+                "bytes": 7260796,
+                "avg_quads": 65263,
+                "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_sheet.png",
               "critique": null
             },
             {
@@ -1793,7 +1810,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_evade_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация dodge_evade (v2, Valaris Imperial Void-Step) принята пользователем (27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): мощный, читаемый с любого ракурса рыцарский уход по диагонали назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси вертикальных ударов = 0.85 м чистого воздушного зазора), проверенный в реальном 2-персонажном дуэльном превью на канонической дистанции 2.05 м против attack_heavy_smash и attack_1, с упругим двухшаговым возвратом в IDLE_CLOSE.",
+                    "strengths": [
+                      "Явный 10/10 игровой уворот с любого ракурса (Combat Side 3/4 и Axis View): голова и корпус уходят на 0.85 м от зоны удара (+0.53 м назад + +0.67 м вбок), открывая полметра чистого воздуха перед клинком атакующего",
+                      "Выразительная поза и силуэт на пике (f08–f13): широкая 50-vox стойка, взлёт красного плаща, меч вынесен вправо в полный профиль готовности к контратаке (wrist 28.2° на пике, MAX WRIST 60.89°), собранная защита левой рукой (elL=88°)",
+                      "Безупречная физика и совместимость с Unity 6: root_delta=[0.0, 0.0] (без телепорта), FOOT SLIDE=0.00, foot_err=0.000, 0 пересечений по всем 360°, rel_skirt=1.49, стыки с IDLE_CLOSE 0.0000 vox"
+                    ],
+                    "issues": []
+                  }
                 },
                 {
                   "name": "dodge_to_counter",
@@ -1805,24 +1839,24 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 29,
+                    "frames": 35,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 15,
+                    "hitstop_frame": 20,
                     "hitstop_ms": 85,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5851660,
-                    "avg_quads": 63833
+                    "bytes": 7260796,
+                    "avg_quads": 65263,
+                    "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/dodge_to_counter_sheet.png",
                   "critique": null
                 },
                 {
@@ -2039,20 +2073,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 14,
+                "approved_clips": 15,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 14. dodge_evade (v2, Valaris Imperial Void-Step, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный, читаемый с любого ракурса диагональный уход назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси рубящих ударов = 0.85 м чистого зазора!) с упругой паузой на пике, мечом в полном профиле готовности к контратаке и возвратным шагом в IDLE_CLOSE (0.000 slide, 0 пересечений, wrist 28.2° на пике, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (15/22 ✓): зафиксирован апрув 14. dodge_evade v2 + готов 15. dodge_to_counter (v1, Valaris Void-Riposte, 35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — фирменный диагональный уход на 0.85 м (f00–f10) → взрывной выпад вперёд с восходящим диагональным контрударом (elR=156°, wrist 14°, серповидный след стали и искры на f20 прямо в корпус врага на 2.05 м) → чистый одношаговый возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 14,
+            "approved_clips": 15,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 14. dodge_evade (v2, Valaris Imperial Void-Step, 27f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — мощный, читаемый с любого ракурса диагональный уход назад-влево (+0.53 м назад от дуги горизонтальных взмахов + +0.67 м вбок с оси рубящих ударов = 0.85 м чистого зазора!) с упругой паузой на пике, мечом в полном профиле готовности к контратаке и возвратным шагом в IDLE_CLOSE (0.000 slide, 0 пересечений, wrist 28.2° на пике, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (15/22 ✓): зафиксирован апрув 14. dodge_evade v2 + готов 15. dodge_to_counter (v1, Valaris Void-Riposte, 35f, hitstop=20, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — фирменный диагональный уход на 0.85 м (f00–f10) → взрывной выпад вперёд с восходящим диагональным контрударом (elR=156°, wrist 14°, серповидный след стали и искры на f20 прямо в корпус врага на 2.05 м) → чистый одношаговый возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35695,6 +35729,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 127,
-  "generated_at": "2026-12-08T17:32:12Z"
+  "iteration_count": 128,
+  "generated_at": "2026-12-08T17:47:50Z"
 }
