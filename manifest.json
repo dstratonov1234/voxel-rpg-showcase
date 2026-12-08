@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T21:50:16Z",
-  "latest_note": "Valaris Swordsman (21/22 ✓ — hurt_light v1 approved!): 21. hurt_heavy_break v1 (Valaris Guard-Break Collapse, 29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168]) — финальный клип мечника: сокрушительный удар в кирасу на f01 (крупный взрыв искр вперёд-вверх без пролёта через спину), раскрытие защиты настежь с откидыванием груди назад (-12.5°) и тяжёлым спотыканием задней ногой на [-15.5, +42] (f07), провал в коленях (f15) с опусканием меча к камню без касания пола и усталое дотягивание ноги точно в IDLE_BROKEN (0.0000 стык с IDLE_CLOSE и IDLE_BROKEN+rd, FOOT SLIDE 0.00, 0 пересечений по всем 360°).",
+  "updated_at": "2026-12-08T21:53:14Z",
+  "latest_note": "Valaris Swordsman — 22/22 ✓ COMPLETE! Все 22 боевых клипа + approach_run_start + 3D-модель одобрены пользователем! Финальный клип 21. hurt_heavy_break v1 принят (29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168], стыки 0.0000 vox). Полный комплект синхронизирован с Unity 6 (sw-project).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -1162,7 +1162,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация hurt_heavy_break (v1, Valaris Guard-Break Collapse) принята пользователем с первой попытки — завершая полный комплект 22/22 ✓ для #02 Мечника Валариса (29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168]): мощный пробой груди на f01 (крупный взрыв искр строго вперёд-вверх без пролёта через плащ), раскрытие защиты настежь с откидыванием груди назад (-12.5°), тяжёлое спотыкание задней ногой на [-15.5, +42] (f07), провал в коленях на f15 с бессильным опусканием клинка к камню без касания пола и усталое дотягивание стопы точно в IDLE_BROKEN.",
+                "strengths": [
+                  "Выразительный контраст со стойким hurt_light: полный срыв стойки с раскрытием рук, тяжёлым отлётом-спотыканием назад и провалом в коленях",
+                  "Безупречный бесшовный переход из IDLE_CLOSE в одобренную стойку IDLE_BROKEN + dy=16.0 (стыки 0.0000 vox, root_delta=[0.0, -0.168], FOOT SLIDE=0.00)",
+                  "Полная техническая чистота: AUDIT PASSED (ISSUES: []), MAX BONE=54.08°, MAX WRIST=60.82° (11–51° в движении), FLOOR PEN=2.32, footErr/handErr=0.000, 0 пересечений по всем 360°"
+                ],
+                "issues": []
+              }
             }
           ],
           "transitions": {
@@ -2241,7 +2258,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/hurt_heavy_break_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация hurt_heavy_break (v1, Valaris Guard-Break Collapse) принята пользователем с первой попытки — завершая полный комплект 22/22 ✓ для #02 Мечника Валариса (29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168]): мощный пробой груди на f01 (крупный взрыв искр строго вперёд-вверх без пролёта через плащ), раскрытие защиты настежь с откидыванием груди назад (-12.5°), тяжёлое спотыкание задней ногой на [-15.5, +42] (f07), провал в коленях на f15 с бессильным опусканием клинка к камню без касания пола и усталое дотягивание стопы точно в IDLE_BROKEN.",
+                    "strengths": [
+                      "Выразительный контраст со стойким hurt_light: полный срыв стойки с раскрытием рук, тяжёлым отлётом-спотыканием назад и провалом в коленях",
+                      "Безупречный бесшовный переход из IDLE_CLOSE в одобренную стойку IDLE_BROKEN + dy=16.0 (стыки 0.0000 vox, root_delta=[0.0, -0.168], FOOT SLIDE=0.00)",
+                      "Полная техническая чистота: AUDIT PASSED (ISSUES: []), MAX BONE=54.08°, MAX WRIST=60.82° (11–51° в движении), FLOOR PEN=2.32, footErr/handErr=0.000, 0 пересечений по всем 360°"
+                    ],
+                    "issues": []
+                  }
                 }
               ],
               "transitions": {
@@ -2277,20 +2311,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 21,
+                "approved_clips": 22,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (21/22 ✓ — hurt_light v1 approved!): 21. hurt_heavy_break v1 (Valaris Guard-Break Collapse, 29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168]) — финальный клип мечника: сокрушительный удар в кирасу на f01 (крупный взрыв искр вперёд-вверх без пролёта через спину), раскрытие защиты настежь с откидыванием груди назад (-12.5°) и тяжёлым спотыканием задней ногой на [-15.5, +42] (f07), провал в коленях (f15) с опусканием меча к камню без касания пола и усталое дотягивание ноги точно в IDLE_BROKEN (0.0000 стык с IDLE_CLOSE и IDLE_BROKEN+rd, FOOT SLIDE 0.00, 0 пересечений по всем 360°)."
+                "latest_note": "Valaris Swordsman — 22/22 ✓ COMPLETE! Все 22 боевых клипа + approach_run_start + 3D-модель одобрены пользователем! Финальный клип 21. hurt_heavy_break v1 принят (29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168], стыки 0.0000 vox). Полный комплект синхронизирован с Unity 6 (sw-project)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 21,
+            "approved_clips": 22,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (21/22 ✓ — hurt_light v1 approved!): 21. hurt_heavy_break v1 (Valaris Guard-Break Collapse, 29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168]) — финальный клип мечника: сокрушительный удар в кирасу на f01 (крупный взрыв искр вперёд-вверх без пролёта через спину), раскрытие защиты настежь с откидыванием груди назад (-12.5°) и тяжёлым спотыканием задней ногой на [-15.5, +42] (f07), провал в коленях (f15) с опусканием меча к камню без касания пола и усталое дотягивание ноги точно в IDLE_BROKEN (0.0000 стык с IDLE_CLOSE и IDLE_BROKEN+rd, FOOT SLIDE 0.00, 0 пересечений по всем 360°)."
+            "latest_note": "Valaris Swordsman — 22/22 ✓ COMPLETE! Все 22 боевых клипа + approach_run_start + 3D-модель одобрены пользователем! Финальный клип 21. hurt_heavy_break v1 принят (29f, IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, root_delta=[0.0, -0.168], стыки 0.0000 vox). Полный комплект синхронизирован с Unity 6 (sw-project)."
           }
         }
       ]
@@ -35933,6 +35967,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 139,
-  "generated_at": "2026-12-08T21:50:16Z"
+  "iteration_count": 140,
+  "generated_at": "2026-12-08T21:53:14Z"
 }
