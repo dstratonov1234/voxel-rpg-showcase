@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T18:02:08Z",
-  "latest_note": "Valaris Swordsman (16/22 ✓): зафиксирован апрув 15. dodge_to_counter v1 + готов 16. guard_clang (v1, Valaris Iron-Wall Clang, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — исторический полумечевой блок двумя руками (левая латная перчатка подпирает голомень клинка), жёсткий приём удара с отдачей корпуса +20 вокс, стальными искрами на f06–f10 и каменной опорой ног, спокойный отжим клинка на f12 и возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T19:01:00Z",
+  "latest_note": "Valaris Swordsman (16/22 ✓): переработан 16. guard_clang v2 (Fiore Half-Sword Iron-Wall, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — по рефам Fiore dei Liberi / Gladiatoria (mezza spada): левая латная перчатка жёстко зафиксирована на середине клинка (s=38, hand_l_grip_w=1.0, чисто и далеко от гарды, 0 скольжения и 0 взмаха в сторону на входе/выходе), оба локтя собраны в силовой треугольник (elR=97–100°, elL=81–91°), кисть 47–55° на блоке, единая жёсткая отдача +19.5 вокс и двуручный отжим на f12 (0.000 slide, 0 пересечений, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -918,11 +918,11 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 254,
+                "has_equip_slots": true,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4860486,
-                "avg_quads": 61791,
-                "has_equip_slots": true
+                "bytes": 4843492,
+                "avg_quads": 61575
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
@@ -1912,11 +1912,11 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 254,
+                    "has_equip_slots": true,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4860486,
-                    "avg_quads": 61791,
-                    "has_equip_slots": true
+                    "bytes": 4843492,
+                    "avg_quads": 61575
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/guard_clang.gif",
@@ -2110,7 +2110,7 @@
                 "approved_clips": 16,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (16/22 ✓): зафиксирован апрув 15. dodge_to_counter v1 + готов 16. guard_clang (v1, Valaris Iron-Wall Clang, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — исторический полумечевой блок двумя руками (левая латная перчатка подпирает голомень клинка), жёсткий приём удара с отдачей корпуса +20 вокс, стальными искрами на f06–f10 и каменной опорой ног, спокойный отжим клинка на f12 и возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (16/22 ✓): переработан 16. guard_clang v2 (Fiore Half-Sword Iron-Wall, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — по рефам Fiore dei Liberi / Gladiatoria (mezza spada): левая латная перчатка жёстко зафиксирована на середине клинка (s=38, hand_l_grip_w=1.0, чисто и далеко от гарды, 0 скольжения и 0 взмаха в сторону на входе/выходе), оба локтя собраны в силовой треугольник (elR=97–100°, elL=81–91°), кисть 47–55° на блоке, единая жёсткая отдача +19.5 вокс и двуручный отжим на f12 (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
               }
             }
           ],
@@ -2120,7 +2120,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (16/22 ✓): зафиксирован апрув 15. dodge_to_counter v1 + готов 16. guard_clang (v1, Valaris Iron-Wall Clang, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — исторический полумечевой блок двумя руками (левая латная перчатка подпирает голомень клинка), жёсткий приём удара с отдачей корпуса +20 вокс, стальными искрами на f06–f10 и каменной опорой ног, спокойный отжим клинка на f12 и возврат в IDLE_CLOSE (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (16/22 ✓): переработан 16. guard_clang v2 (Fiore Half-Sword Iron-Wall, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — по рефам Fiore dei Liberi / Gladiatoria (mezza spada): левая латная перчатка жёстко зафиксирована на середине клинка (s=38, hand_l_grip_w=1.0, чисто и далеко от гарды, 0 скольжения и 0 взмаха в сторону на входе/выходе), оба локтя собраны в силовой треугольник (elR=97–100°, elL=81–91°), кисть 47–55° на блоке, единая жёсткая отдача +19.5 вокс и двуручный отжим на f12 (0.000 slide, 0 пересечений, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35763,6 +35763,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 129,
-  "generated_at": "2026-12-08T18:02:08Z"
+  "iteration_count": 130,
+  "generated_at": "2026-12-08T19:01:00Z"
 }
