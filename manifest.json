@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T07:25:21Z",
-  "latest_note": "Valaris Swordsman (13/22 ✓): переделан 13. attack_ranged (v2b, Valaris Spinning Hurl, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — настоящий бросок самого 3D-меча с вращением в полёте (без энергетической волны!): чёткий захват рукояти и прямой вертикальный подъём клинка с камня (f00–f06) → бросковый замах (f08, wrist ≤ 55.1°) → силовой бросок (f12, elR=165°, 0.000 slide) → сам 3D-меч (включая живой сокет weapon_r) летит с полным переворотом (-60°/кадр), бьёт искрами на f18 (hitstop) и по высокой дуге вращается прямо в поднятую руку (f26) → чёткая постановка клинка остриём обратно на камень (стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T07:49:21Z",
+  "latest_note": "Valaris Swordsman (13/22 ✓): обновлён 13. attack_ranged (v3, Valaris Spinning Hurl — Bent-Elbow Whip Throw, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — реалистичная биомеханика хлёсткого броска сверху через сгибание и разгибание локтя: чёткий перехват и вертикальный подъём меча с камня (f00–f05) → глубокий замах с согнутым локтем за плечо (f08, elR=64°, wrist ≤ 58.9°) → вынос локтя вперёд с запаздыванием клинка (f09, elR=68°) → жёсткий стопор передней ногой на -26 и взрывное хлёсткое разгибание руки (f10–f12, elR 88°→132°→166°) с передачей крутящего момента вращающемуся 3D-мечу (-60°/кадр, сокет weapon_r) → удар с искрами (f18) → возврат по дуге (+48°/кадр), чёткий перехват на f26 и постановка клинка на камень (0.000 slide, 0 overlaps, 0.0000 seams).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -777,11 +777,11 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "has_equip_slots": true,
-                "palette_colors": 254,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7005973,
-                "avg_quads": 63120
+                "bytes": 7022474,
+                "avg_quads": 63031,
+                "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.gif",
@@ -1720,11 +1720,11 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7005973,
-                    "avg_quads": 63120
+                    "bytes": 7022474,
+                    "avg_quads": 63031,
+                    "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_ranged.gif",
@@ -2018,7 +2018,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (13/22 ✓): переделан 13. attack_ranged (v2b, Valaris Spinning Hurl, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — настоящий бросок самого 3D-меча с вращением в полёте (без энергетической волны!): чёткий захват рукояти и прямой вертикальный подъём клинка с камня (f00–f06) → бросковый замах (f08, wrist ≤ 55.1°) → силовой бросок (f12, elR=165°, 0.000 slide) → сам 3D-меч (включая живой сокет weapon_r) летит с полным переворотом (-60°/кадр), бьёт искрами на f18 (hitstop) и по высокой дуге вращается прямо в поднятую руку (f26) → чёткая постановка клинка остриём обратно на камень (стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (13/22 ✓): обновлён 13. attack_ranged (v3, Valaris Spinning Hurl — Bent-Elbow Whip Throw, 35f, hitstop=18, IDLE_FAR -> IDLE_FAR) — реалистичная биомеханика хлёсткого броска сверху через сгибание и разгибание локтя: чёткий перехват и вертикальный подъём меча с камня (f00–f05) → глубокий замах с согнутым локтем за плечо (f08, elR=64°, wrist ≤ 58.9°) → вынос локтя вперёд с запаздыванием клинка (f09, elR=68°) → жёсткий стопор передней ногой на -26 и взрывное хлёсткое разгибание руки (f10–f12, elR 88°→132°→166°) с передачей крутящего момента вращающемуся 3D-мечу (-60°/кадр, сокет weapon_r) → удар с искрами (f18) → возврат по дуге (+48°/кадр), чёткий перехват на f26 и постановка клинка на камень (0.000 slide, 0 overlaps, 0.0000 seams)."
           }
         }
       ]
@@ -35661,6 +35661,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 120,
-  "generated_at": "2026-12-08T07:25:21Z"
+  "iteration_count": 121,
+  "generated_at": "2026-12-08T07:49:21Z"
 }
