@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T08:36:51Z",
-  "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 06. retreat_backstep (v2, Canonical -2.65 m 3-Bound Tactical Retreat, 49f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR) — зафиксирована единая каноническая дистанция отхода CANONICAL_RETREAT_BACKSTEP_M = 2.65 м (ровно 4.70 м IDLE_FAR − 2.05 м IDLE_CLOSE): 3 приземлённых рыцарских отскока (~0.88 м каждый, без скольжения 0.000 vox) с удержанием меча в защите на 1–2-м отскоке и фирменным торможением-постановкой клинка на камень на 3-м отскоке (0.0000 дрейф острия, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T16:14:27Z",
+  "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 06. retreat_backstep (v3, Canonical -2.65 m 2-Beat Asymmetric Retreat, 41f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR) — два разных по ритму и силуэту движения вместо трёх одинаковых прыжков: (1) низкий стелющийся защитный рывок назад в полупрофиль -42° с мечом на защите и тяжёлым тормозящим приседом (+1.39 м, f03–f16) → (2) более высокий раскрытый отскок с маятниковым уводом меча и фирменной постановкой острия на камень (+1.26 м -> ровно -2.65 м, 0.000 slide, 0.000 overstretch, 0.0000 seams).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -431,7 +431,7 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 49,
+                "frames": 41,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -442,8 +442,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9787347,
-                "avg_quads": 63523,
+                "bytes": 8228154,
+                "avg_quads": 63731,
                 "has_equip_slots": true
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
@@ -1391,7 +1391,7 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 49,
+                    "frames": 41,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -1402,8 +1402,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9787347,
-                    "avg_quads": 63523,
+                    "bytes": 8228154,
+                    "avg_quads": 63731,
                     "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/retreat_backstep_cam.json",
@@ -2052,7 +2052,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 06. retreat_backstep (v2, Canonical -2.65 m 3-Bound Tactical Retreat, 49f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR) — зафиксирована единая каноническая дистанция отхода CANONICAL_RETREAT_BACKSTEP_M = 2.65 м (ровно 4.70 м IDLE_FAR − 2.05 м IDLE_CLOSE): 3 приземлённых рыцарских отскока (~0.88 м каждый, без скольжения 0.000 vox) с удержанием меча в защите на 1–2-м отскоке и фирменным торможением-постановкой клинка на камень на 3-м отскоке (0.0000 дрейф острия, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (14/22 ✓): обновлён 06. retreat_backstep (v3, Canonical -2.65 m 2-Beat Asymmetric Retreat, 41f, root_delta=[0.0, -2.65], IDLE_CLOSE -> IDLE_FAR) — два разных по ритму и силуэту движения вместо трёх одинаковых прыжков: (1) низкий стелющийся защитный рывок назад в полупрофиль -42° с мечом на защите и тяжёлым тормозящим приседом (+1.39 м, f03–f16) → (2) более высокий раскрытый отскок с маятниковым уводом меча и фирменной постановкой острия на камень (+1.26 м -> ровно -2.65 м, 0.000 slide, 0.000 overstretch, 0.0000 seams)."
           }
         }
       ]
@@ -35695,6 +35695,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 124,
-  "generated_at": "2026-12-08T08:36:51Z"
+  "iteration_count": 125,
+  "generated_at": "2026-12-08T16:14:27Z"
 }
