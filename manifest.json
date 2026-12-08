@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T19:53:12Z",
-  "latest_note": "Valaris Swordsman (17/22 ✓ — guard_clang v4 approved!): 17. parry_deflect v1 (Valaris Imperial Quarte-to-Tierce Beat, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — активное одноручное фехтовальное парирование: передняя левая нога вбита на месте, задняя уходит в быстрый пивот-шаг [-23.5, +26.5] с резким перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр от сильной части клинка) и взрывным сбиванием вражеского меча по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер (MAX BONE 38.80°, MAX WRIST 61.15° / 17–44° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
+  "updated_at": "2026-12-08T20:40:41Z",
+  "latest_note": "Valaris Swordsman (18/22 ✓ — parry_deflect v1 approved!): 18. parry_counter v1 (Valaris Imperial Deflect-Estoc, 33f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — начинается точно с одобренного парирования Quarte -> Tierce (f00..f09, искры на f05 + чистая J-дуга сбивания), затем мгновенно падает в плотную фехтовальную зарядку на f12 и взрывается классическим глубоким выпадом-уколом (74.5-вокс база, вылет клинка 1.84 м, wrist=8.3° на пробитии f18 hitstop, сверхзвуковой стально-алый след spear_pierce_streak + вспышка на острие, MAX BONE 41.64°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -974,7 +974,24 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация parry_deflect (v1, Valaris Imperial Quarte-to-Tierce Beat) принята пользователем с первой попытки (25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): чистое одноручное активное фехтовальное парирование (100% совместимо со щитом) с вбитой передней левой ногой, быстрым пивот-шагом задней ноги [-23.5, +26.5], агрессивным перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр с сильной части клинка, забрало полностью открыто) и взрывным сбиванием удара по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер.",
+                "strengths": [
+                  "Чёткий визуальный контраст с тяжёлым двуручным guard_clang: одноручная техника без отступления назад, резкий перехват вперёд в Quarte и открытый фехтовальный силуэт на сбивании в Tierce",
+                  "Безупречная чистота силуэта и VFX по всем 360°: забрало 100% открыто на всех кадрах, J-дуга стального следа исчезает на f09 без хвостика, левая перчатка компактно собрана у рёбер (elL=86–92°)",
+                  "Идеальные технические метрики: AUDIT PASSED (ISSUES: []), MAX BONE=38.80°, MAX WRIST=61.15° (17–44° в движении), FOOT SLIDE=0.00, FLOOR PEN=1.15, footErr/handErr=0.000, стыки с IDLE_CLOSE 0.0000 vox"
+                ],
+                "issues": []
+              }
             },
             {
               "name": "parry_counter",
@@ -986,10 +1003,10 @@
               "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 33,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 17,
+                "hitstop_frame": 18,
                 "hitstop_ms": 85,
                 "end_hold_ms": 260,
                 "has_ao": true,
@@ -998,12 +1015,12 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6045775,
-                "avg_quads": 61845
+                "bytes": 6647955,
+                "avg_quads": 63389
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.gif",
+              "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_sheet.png",
               "critique": null
             },
             {
@@ -1985,7 +2002,24 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_deflect_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация parry_deflect (v1, Valaris Imperial Quarte-to-Tierce Beat) принята пользователем с первой попытки (25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]): чистое одноручное активное фехтовальное парирование (100% совместимо со щитом) с вбитой передней левой ногой, быстрым пивот-шагом задней ноги [-23.5, +26.5], агрессивным перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр с сильной части клинка, забрало полностью открыто) и взрывным сбиванием удара по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер.",
+                    "strengths": [
+                      "Чёткий визуальный контраст с тяжёлым двуручным guard_clang: одноручная техника без отступления назад, резкий перехват вперёд в Quarte и открытый фехтовальный силуэт на сбивании в Tierce",
+                      "Безупречная чистота силуэта и VFX по всем 360°: забрало 100% открыто на всех кадрах, J-дуга стального следа исчезает на f09 без хвостика, левая перчатка компактно собрана у рёбер (elL=86–92°)",
+                      "Идеальные технические метрики: AUDIT PASSED (ISSUES: []), MAX BONE=38.80°, MAX WRIST=61.15° (17–44° в движении), FOOT SLIDE=0.00, FLOOR PEN=1.15, footErr/handErr=0.000, стыки с IDLE_CLOSE 0.0000 vox"
+                    ],
+                    "issues": []
+                  }
                 },
                 {
                   "name": "parry_counter",
@@ -1997,10 +2031,10 @@
                   "vfanim": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 33,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 17,
+                    "hitstop_frame": 18,
                     "hitstop_ms": 85,
                     "end_hold_ms": 260,
                     "has_ao": true,
@@ -2009,12 +2043,12 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6045775,
-                    "avg_quads": 61845
+                    "bytes": 6647955,
+                    "avg_quads": 63389
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter.gif",
+                  "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/parry_counter_sheet.png",
                   "critique": null
                 },
                 {
@@ -2141,20 +2175,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 17,
+                "approved_clips": 18,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman (17/22 ✓ — guard_clang v4 approved!): 17. parry_deflect v1 (Valaris Imperial Quarte-to-Tierce Beat, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — активное одноручное фехтовальное парирование: передняя левая нога вбита на месте, задняя уходит в быстрый пивот-шаг [-23.5, +26.5] с резким перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр от сильной части клинка) и взрывным сбиванием вражеского меча по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер (MAX BONE 38.80°, MAX WRIST 61.15° / 17–44° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+                "latest_note": "Valaris Swordsman (18/22 ✓ — parry_deflect v1 approved!): 18. parry_counter v1 (Valaris Imperial Deflect-Estoc, 33f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — начинается точно с одобренного парирования Quarte -> Tierce (f00..f09, искры на f05 + чистая J-дуга сбивания), затем мгновенно падает в плотную фехтовальную зарядку на f12 и взрывается классическим глубоким выпадом-уколом (74.5-вокс база, вылет клинка 1.84 м, wrist=8.3° на пробитии f18 hitstop, сверхзвуковой стально-алый след spear_pierce_streak + вспышка на острие, MAX BONE 41.64°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 17,
+            "approved_clips": 18,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman (17/22 ✓ — guard_clang v4 approved!): 17. parry_deflect v1 (Valaris Imperial Quarte-to-Tierce Beat, 25f, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — активное одноручное фехтовальное парирование: передняя левая нога вбита на месте, задняя уходит в быстрый пивот-шаг [-23.5, +26.5] с резким перехватом клинка вперёд-влево в Quarte на f04–f05 (вспышка искр от сильной части клинка) и взрывным сбиванием вражеского меча по чистой J-дуге на уровне груди в открытый высокий Tierce на f09 с компактным прикрытием левой руки у рёбер (MAX BONE 38.80°, MAX WRIST 61.15° / 17–44° в движении, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
+            "latest_note": "Valaris Swordsman (18/22 ✓ — parry_deflect v1 approved!): 18. parry_counter v1 (Valaris Imperial Deflect-Estoc, 33f, hitstop=18, IDLE_CLOSE -> IDLE_CLOSE, root_delta=[0.0, 0.0]) — начинается точно с одобренного парирования Quarte -> Tierce (f00..f09, искры на f05 + чистая J-дуга сбивания), затем мгновенно падает в плотную фехтовальную зарядку на f12 и взрывается классическим глубоким выпадом-уколом (74.5-вокс база, вылет клинка 1.84 м, wrist=8.3° на пробитии f18 hitstop, сверхзвуковой стально-алый след spear_pierce_streak + вспышка на острие, MAX BONE 41.64°, FOOT SLIDE 0.00, 0 пересечений по всем 360°, стыки 0.0000 vox)."
           }
         }
       ]
@@ -35797,6 +35831,6 @@
       "critique": null
     }
   ],
-  "iteration_count": 133,
-  "generated_at": "2026-12-08T19:53:12Z"
+  "iteration_count": 134,
+  "generated_at": "2026-12-08T20:40:41Z"
 }
