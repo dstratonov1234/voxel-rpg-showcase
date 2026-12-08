@@ -755,6 +755,7 @@ function initThree() {
 
   // GLTF + Draco loader
   gltfLoader = new GLTFLoader();
+  gltfLoader.setCrossOrigin('anonymous');
   const draco = new DRACOLoader();
   draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
   gltfLoader.setDRACOLoader(draco);
@@ -3539,15 +3540,59 @@ function showSection(which) {
 // ============================================================================
 // BOOTSTRAP & LIVE MANIFEST POLLING
 // ============================================================================
+function resolveRemoteAssetBase(deployMeta) {
+  if (deployMeta && typeof deployMeta.asset_base === 'string' && deployMeta.asset_base) {
+    return deployMeta.asset_base.endsWith('/') ? deployMeta.asset_base : deployMeta.asset_base + '/';
+  }
+  const host = window.location.hostname || '';
+  if (!host.endsWith('.github.io')) return '';
+  const owner = host.slice(0, -'.github.io'.length);
+  const repo = (window.location.pathname || '').split('/').filter(Boolean)[0];
+  if (!owner || !repo) return '';
+  const ref = (deployMeta && typeof deployMeta.ref === 'string' && deployMeta.ref) ? deployMeta.ref : 'main';
+  return `https://raw.githubusercontent.com/${owner}/${repo}/${ref}/`;
+}
+
+function rewriteAssetUrlsInPlace(node, assetBase) {
+  if (!assetBase || !node || typeof node !== 'object') return node;
+  if (Array.isArray(node)) {
+    for (let i = 0; i < node.length; i++) {
+      const v = node[i];
+      if (typeof v === 'string' && v.startsWith('assets/')) {
+        node[i] = assetBase + v;
+      } else if (v && typeof v === 'object') {
+        rewriteAssetUrlsInPlace(v, assetBase);
+      }
+    }
+  } else {
+    for (const k of Object.keys(node)) {
+      const v = node[k];
+      if (typeof v === 'string' && v.startsWith('assets/')) {
+        node[k] = assetBase + v;
+      } else if (v && typeof v === 'object') {
+        rewriteAssetUrlsInPlace(v, assetBase);
+      }
+    }
+  }
+  return node;
+}
+
 async function fetchPipelineData(silent = false, forceReloadScene = false) {
   const bust = '?t=' + Date.now();
-  const [mResp, iResp] = await Promise.all([
+  const [mResp, iResp, dResp] = await Promise.all([
     fetch('manifest.json' + bust),
     fetch('iterations.json' + bust).catch(() => null),
+    fetch('deploy_meta.json' + bust).catch(() => null),
   ]);
   if (!mResp.ok) throw new Error('Failed to load manifest.json');
   const nextManifest = await mResp.json();
   const nextIters = iResp && iResp.ok ? await iResp.json() : [];
+  const deployMeta = dResp && dResp.ok ? await dResp.json().catch(() => null) : null;
+  const assetBase = resolveRemoteAssetBase(deployMeta);
+  if (assetBase) {
+    rewriteAssetUrlsInPlace(nextManifest, assetBase);
+    rewriteAssetUrlsInPlace(nextIters, assetBase);
+  }
 
   const prevUpdated = state.manifest?.updated_at;
   state.manifest = nextManifest;

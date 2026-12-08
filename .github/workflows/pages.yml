@@ -1,0 +1,58 @@
+name: Deploy Showcase Shell to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout web shell only (sparse, <2 MB)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            index.html
+            app.js
+            style.css
+            manifest.json
+            iterations.json
+            .nojekyll
+
+      - name: Assemble lightweight Pages bundle + commit-pinned asset ref
+        run: |
+          mkdir -p _site
+          for f in index.html app.js style.css manifest.json iterations.json .nojekyll; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          printf '{"ref":"%s","asset_base":"https://raw.githubusercontent.com/%s/%s/"}\n' \
+            "${{ github.sha }}" "${{ github.repository }}" "${{ github.sha }}" > _site/deploy_meta.json
+          ls -lh _site/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
