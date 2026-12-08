@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-08T01:31:09Z",
-  "latest_note": "Valaris Swordsman attack_2_followup v5b: переделан в чистый вертикальный рубящий удар сверху вниз (Scheitelhau) — высокий замах над шлемом (102°), взрывной проходной выпад вперёд правой ногой (38 vox), вертикальная дуга 210° с хлыстовым выпрямлением обеих рук (163° / 162°).",
+  "updated_at": "2026-12-08T02:21:49Z",
+  "latest_note": "Valaris Swordsman: attack_2_followup апрувнут (9/22 ✓); новый bespoke 09. attack_3_combo (35f, hitstop=24) — 3-ударная серия: диагональный форхэнд (f07) → бэкхэнд с подшагом (f14) → закладка у ребра (f19) → глубокий фехтовальный протыкающий выпад (f24, 166°/164°, spear_pierce_streak, 0.000 скольжения).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -547,7 +547,26 @@
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
               "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
               "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_sheet.png",
-              "critique": null
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация attack_2_followup принята пользователем (27f, hitstop=11, вертикальный рубящий удар сверху вниз Scheitelhau с высоким замахом над шлемом, проходным выпадом правой ногой вперёд на 38 vox, хлыстовым выпрямлением обеих рук 163° / 162°, 210° вертикальной стальной дугой и 3/4-профильной Cine Cam).",
+                "strengths": [
+                  "Чистая вертикальная дуга сверху вниз (Scheitelhau, ~210°): пружинный высокий замах над шлемом (elR=102°, -12° раскрытие груди) -> взрывной проходной выпад правой ногой вперёд ([-14.5, -54], 0.000 vox скольжения) -> хлыстовое выпрямление правой руки (163°) и противовес левой руки назад-влево (162°) с мощным скручиванием корпуса (+36°)",
+                  "Точное ведение режущей кромки по вертикальной касательной (edge.vel = +0.92..+0.99), клинок останавливается чисто над камнем (min_tipZ = 7.9 vox, без клиппинга)",
+                  "Ноль флипов костей, 0 пересечений брони, 0.000 ошибки IK, 0.0000 vox швы IDLE_CLOSE и живые 6-DOF сокеты"
+                ],
+                "issues": []
+              },
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "attack_3_combo",
@@ -571,8 +590,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6875995,
-                "avg_quads": 62360
+                "bytes": 7389387,
+                "avg_quads": 66123
               },
               "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_3_combo_cam.json",
               "gif": null,
@@ -1400,7 +1419,26 @@
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_cam.json",
                   "gif": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup.gif",
                   "sheet": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_2_followup_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация attack_2_followup принята пользователем (27f, hitstop=11, вертикальный рубящий удар сверху вниз Scheitelhau с высоким замахом над шлемом, проходным выпадом правой ногой вперёд на 38 vox, хлыстовым выпрямлением обеих рук 163° / 162°, 210° вертикальной стальной дугой и 3/4-профильной Cine Cam).",
+                    "strengths": [
+                      "Чистая вертикальная дуга сверху вниз (Scheitelhau, ~210°): пружинный высокий замах над шлемом (elR=102°, -12° раскрытие груди) -> взрывной проходной выпад правой ногой вперёд ([-14.5, -54], 0.000 vox скольжения) -> хлыстовое выпрямление правой руки (163°) и противовес левой руки назад-влево (162°) с мощным скручиванием корпуса (+36°)",
+                      "Точное ведение режущей кромки по вертикальной касательной (edge.vel = +0.92..+0.99), клинок останавливается чисто над камнем (min_tipZ = 7.9 vox, без клиппинга)",
+                      "Ноль флипов костей, 0 пересечений брони, 0.000 ошибки IK, 0.0000 vox швы IDLE_CLOSE и живые 6-DOF сокеты"
+                    ],
+                    "issues": []
+                  },
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "attack_3_combo",
@@ -1424,8 +1462,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6875995,
-                    "avg_quads": 62360
+                    "bytes": 7389387,
+                    "avg_quads": 66123
                   },
                   "cam_json": "assets/characters/02_valaris_swordsman/valaris_swordsman/anims/attack_3_combo_cam.json",
                   "gif": null,
@@ -1825,20 +1863,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 8,
+                "approved_clips": 9,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "Valaris Swordsman attack_2_followup v5b: переделан в чистый вертикальный рубящий удар сверху вниз (Scheitelhau) — высокий замах над шлемом (102°), взрывной проходной выпад вперёд правой ногой (38 vox), вертикальная дуга 210° с хлыстовым выпрямлением обеих рук (163° / 162°)."
+                "latest_note": "Valaris Swordsman: attack_2_followup апрувнут (9/22 ✓); новый bespoke 09. attack_3_combo (35f, hitstop=24) — 3-ударная серия: диагональный форхэнд (f07) → бэкхэнд с подшагом (f14) → закладка у ребра (f19) → глубокий фехтовальный протыкающий выпад (f24, 166°/164°, spear_pierce_streak, 0.000 скольжения)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 8,
+            "approved_clips": 9,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "Valaris Swordsman attack_2_followup v5b: переделан в чистый вертикальный рубящий удар сверху вниз (Scheitelhau) — высокий замах над шлемом (102°), взрывной проходной выпад вперёд правой ногой (38 vox), вертикальная дуга 210° с хлыстовым выпрямлением обеих рук (163° / 162°)."
+            "latest_note": "Valaris Swordsman: attack_2_followup апрувнут (9/22 ✓); новый bespoke 09. attack_3_combo (35f, hitstop=24) — 3-ударная серия: диагональный форхэнд (f07) → бэкхэнд с подшагом (f14) → закладка у ребра (f19) → глубокий фехтовальный протыкающий выпад (f24, 166°/164°, spear_pierce_streak, 0.000 скольжения)."
           }
         }
       ]
@@ -35482,5 +35520,5 @@
     }
   ],
   "iteration_count": 120,
-  "generated_at": "2026-12-08T01:31:09Z"
+  "generated_at": "2026-12-08T02:21:49Z"
 }
