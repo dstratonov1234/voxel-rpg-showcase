@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T05:36:43Z",
-  "latest_note": "iter 160: 03_valaris_archer — 01. idle_close помечен ✓ Принято (2/22 ✓) + 02. idle_broken на ревью",
+  "updated_at": "2026-12-09T05:44:02Z",
+  "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -2471,12 +2471,12 @@
               "has_edge_convex": true,
               "has_equip_slots": true,
               "centered_xy": true,
-              "palette_colors": 255,
+              "palette_colors": 254,
               "voxel_m": 0.0105,
-              "bytes": 1004844,
-              "avg_quads": 62227
+              "bytes": 1005581,
+              "avg_quads": 62285
             },
-            "vfa_bytes": 1004844,
+            "vfa_bytes": 1005581,
             "frames": 5,
             "updated_at": "2026-12-09T02:57:23Z"
           },
@@ -2609,8 +2609,8 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5925533,
-                "avg_quads": 65446
+                "bytes": 5967414,
+                "avg_quads": 65684
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
@@ -3309,12 +3309,12 @@
                   "has_edge_convex": true,
                   "has_equip_slots": true,
                   "centered_xy": true,
-                  "palette_colors": 255,
+                  "palette_colors": 254,
                   "voxel_m": 0.0105,
-                  "bytes": 1004844,
-                  "avg_quads": 62227
+                  "bytes": 1005581,
+                  "avg_quads": 62285
                 },
-                "vfa_bytes": 1004844,
+                "vfa_bytes": 1005581,
                 "frames": 5,
                 "updated_at": "2026-12-09T02:57:23Z"
               },
@@ -3447,8 +3447,8 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5925533,
-                    "avg_quads": 65446
+                    "bytes": 5967414,
+                    "avg_quads": 65684
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
@@ -4126,7 +4126,7 @@
                 "approved_clips": 2,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Готов 02. idle_broken v1 (пробитая защита, усталое прерывистое дыхание, опущенный лук с 0 пересечений по всем 360° ракурсам — ждёт ревью).",
+                "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Обновлён 02. idle_broken v2: лучник опирается правой рукой на воткнутую в пол стрелу (наконечник зафиксирован 0.0000 vox на камне, правый локоть пружинит 136°->175° на вдохе, 0 пересечений лука/стрелы — ждёт ревью).",
                 "label": "2/22 ✓"
               }
             }
@@ -4137,7 +4137,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Готов 02. idle_broken v1 (пробитая защита, усталое прерывистое дыхание, опущенный лук с 0 пересечений по всем 360° ракурсам — ждёт ревью).",
+            "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Обновлён 02. idle_broken v2: лучник опирается правой рукой на воткнутую в пол стрелу (наконечник зафиксирован 0.0000 vox на камне, правый локоть пружинит 136°->175° на вдохе, 0 пересечений лука/стрелы — ждёт ревью).",
             "label": "2/22 ✓"
           }
         }
