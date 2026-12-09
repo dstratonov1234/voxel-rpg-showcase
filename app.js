@@ -2156,7 +2156,8 @@ function getVfaFrameDurationSec(clip, frameIdx) {
 
 function getLiveEquipSlotPolicy(slotName, clip = state.vfaClip, camTrack = state.camTrack) {
   const cl = state.classObj;
-  const defId = (cl?.default_loadout?.[slotName]) || null;
+  const ws = getActiveWeaponStyleObj();
+  const defId = (ws?.default_loadout?.[slotName] ?? cl?.default_loadout?.[slotName]) || null;
   const curId = state.loadout[slotName] || null;
   const track = camTrack?.sockets?.[slotName];
   const hasTrack = Array.isArray(track) && track.length > 0;
@@ -2183,7 +2184,8 @@ function canLiveSwapInCurrentVfa(slotName) {
   const clip = state.vfaClip;
   const camTrack = state.camTrack;
   const cl = state.classObj;
-  const defId = (cl?.default_loadout?.[slotName]) || null;
+  const ws = getActiveWeaponStyleObj();
+  const defId = (ws?.default_loadout?.[slotName] ?? cl?.default_loadout?.[slotName]) || null;
   const hasTrack = Array.isArray(camTrack?.sockets?.[slotName]) && camTrack.sockets[slotName].length > 0;
   if (!hasTrack) return false;
   return defId === null || Boolean(clip.hasEquipSlots);
@@ -2515,7 +2517,7 @@ function animateLoop(now) {
 
     if (isCineCamActive()) {
       let fFloat = state.frameIdx;
-      if (state.playing && state.vfaClip.nFrames > 1 && state.frameIdx < state.vfaClip.nFrames - 1) {
+      if (state.playing && state.vfaClip.nFrames > 1 && (state.frameIdx < state.vfaClip.nFrames - 1 || state.vfaClip.isLoop)) {
         fFloat = state.frameIdx + subFrac;
       }
       applyCineCamFrame(fFloat, dt);
@@ -2544,8 +2546,8 @@ function animateLoop(now) {
     if (state.playing && state.vfaClip && state.vfaClip.nFrames > 1) {
       const fDur = getVfaFrameDurationSec(state.vfaClip, state.frameIdx);
       const frac = fDur > 1e-4 ? Math.max(0, Math.min(1, state.frameAccum / fDur)) : 0;
-      // Smoothly glide between frames during active playback (hold cleanly on the final frame)
-      if (state.frameIdx < state.vfaClip.nFrames - 1) {
+      // Smoothly glide between frames during active playback (including wrap seam on loops; hold cleanly on non-loop final frame)
+      if (state.frameIdx < state.vfaClip.nFrames - 1 || state.vfaClip.isLoop) {
         fFloat = state.frameIdx + frac;
       }
     }
@@ -2682,8 +2684,12 @@ async function loadCharacterVfaClip(vfanimUrl, label, isPoses = false, resetCam 
     }
     const verTag = clip.version >= 2 ? 'VFA2' : 'VFA1';
     const camTag = state.camTrack ? ' · 🎬 Cine Cam' : '';
-    const swapTag = (getLiveEquipSlotPolicy('weapon_r').mountId || getLiveEquipSlotPolicy('shield_l').mountId || getLiveEquipSlotPolicy('weapon_r').hideBaked)
-      ? ' · ⚔ Live Swap' : '';
+    const swapTag = (
+      getLiveEquipSlotPolicy('weapon_r').mountId
+      || getLiveEquipSlotPolicy('shield_l').mountId
+      || getLiveEquipSlotPolicy('weapon_r').hideBaked
+      || getLiveEquipSlotPolicy('shield_l').hideBaked
+    ) ? ' · ⚔ Live Swap' : '';
     document.getElementById('hud-mode-label').textContent = `3D ${verTag} · ${label} (${clip.nFrames}f @ ${clip.fps}fps)${camTag}${swapTag}`;
   } catch (err) {
     if (token !== loadToken || err?.name === 'AbortError') return;
