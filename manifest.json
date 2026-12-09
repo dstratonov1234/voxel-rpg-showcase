@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T08:08:17Z",
+  "updated_at": "2026-12-09T08:16:44Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2779,7 +2779,25 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 05. reposition_step (v1: 2-тактный фланговый обходной шаг лучника 25f, dx=+82 vox / 0.86 м, dy=-16 vox с удержанием цели взглядом и стрелой на тетиве, лёгким преднатягом тетивы bow_draw_vox=5.5, 0.00 скольжения стоп и точными стыками с IDLE_CLOSE) принята пользователем.",
+                "strengths": [
+                  "2-тактная обходная работа ног с 0.00 скольжения на всех опорных фазах и 3 всплесками пыли при толчках и торможении",
+                  "Удержание цели взглядом и луком с 0.0000-vox фиксацией стрелы на тетиве на всех 25 кадрах и живым преднатягом тетивы",
+                  "Точные 0.0000-vox стыки с IDLE_CLOSE в начале и конце, passed=True (0 пересечений)"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              },
               "vfa_bytes": 5298181,
               "frames": 25,
               "has_equip_slots": true,
@@ -2800,7 +2818,7 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 23,
+                "frames": 41,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -2809,19 +2827,25 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 3614328,
-                "avg_quads": 47174
+                "bytes": 8635866,
+                "avg_quads": 65283
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
               "critique": null,
-              "vfa_bytes": 4626329,
-              "frames": 23,
+              "vfa_bytes": 8635866,
+              "frames": 41,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T08:16:44Z",
+              "root_delta": [
+                0.0,
+                -2.65
+              ],
+              "note": "v1: 2-тактный асимметричный отход лучника на канонические 2.65 м (41f, IDLE_CLOSE→IDLE_FAR): низкий стелющийся отскок с тормозным приседом (f00-16) + высокий открытый прыжок с плавным переводом лука в низкую дозорную стойку (f17-40), 0.0000-vox стыки и passed=True"
             },
             {
               "name": "attack_1",
@@ -3687,7 +3711,25 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 05. reposition_step (v1: 2-тактный фланговый обходной шаг лучника 25f, dx=+82 vox / 0.86 м, dy=-16 vox с удержанием цели взглядом и стрелой на тетиве, лёгким преднатягом тетивы bow_draw_vox=5.5, 0.00 скольжения стоп и точными стыками с IDLE_CLOSE) принята пользователем.",
+                    "strengths": [
+                      "2-тактная обходная работа ног с 0.00 скольжения на всех опорных фазах и 3 всплесками пыли при толчках и торможении",
+                      "Удержание цели взглядом и луком с 0.0000-vox фиксацией стрелы на тетиве на всех 25 кадрах и живым преднатягом тетивы",
+                      "Точные 0.0000-vox стыки с IDLE_CLOSE в начале и конце, passed=True (0 пересечений)"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  },
                   "vfa_bytes": 5298181,
                   "frames": 25,
                   "has_equip_slots": true,
@@ -3708,7 +3750,7 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 23,
+                    "frames": 41,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -3717,19 +3759,25 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "has_equip_slots": true,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 3614328,
-                    "avg_quads": 47174
+                    "bytes": 8635866,
+                    "avg_quads": 65283
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4626329,
-                  "frames": 23,
+                  "vfa_bytes": 8635866,
+                  "frames": 41,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T08:16:44Z",
+                  "root_delta": [
+                    0.0,
+                    -2.65
+                  ],
+                  "note": "v1: 2-тактный асимметричный отход лучника на канонические 2.65 м (41f, IDLE_CLOSE→IDLE_FAR): низкий стелющийся отскок с тормозным приседом (f00-16) + высокий открытый прыжок с плавным переводом лука в низкую дозорную стойку (f17-40), 0.0000-vox стыки и passed=True"
                 },
                 {
                   "name": "attack_1",
@@ -4272,13 +4320,13 @@
             }
           ],
           "progress": {
-            "approved_clips": 5,
+            "approved_clips": 6,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "5/22 ✓ (00. idle_far, 01. idle_close, 02. idle_broken, 03. approach_run, 04. approach_attack ОДОБРЕНЫ). Готов 05. reposition_step: 2-тактный фланговый шаг лучника (0.86м вбок, 25f) с удержанием прицела, лёгким преднатягом тетивы и 0.00 скольжения стоп.",
-            "label": "5/22 ✓"
+            "latest_note": "6/22 ✓ (00. idle_far .. 05. reposition_step ОДОБРЕНЫ). Готов 06. retreat_backstep: 2-тактный асимметричный отход лучника на 2.65 м (41f) с низким отскоком, открытым вторым прыжком и плавным переходом в IDLE_FAR.",
+            "label": "6/22 ✓"
           }
         }
       ]
