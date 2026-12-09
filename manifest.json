@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T05:34:29Z",
-  "latest_note": "iter 159: 03_valaris_archer — 01. idle_close APPROVED (2/22 ✓) + bespoke 02. idle_broken v1 (guard-broken winded stagger, slack arms 131/128 deg, 0 bow/leg/arm overlap, 0.00 slide & seam)",
+  "updated_at": "2026-12-09T05:36:43Z",
+  "latest_note": "iter 160: 03_valaris_archer — 01. idle_close помечен ✓ Принято (2/22 ✓) + 02. idle_broken на ревью",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -2561,7 +2561,25 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 01. idle_close (собранная ближняя боевая стойка на уровне груди + V15 с физически драпированной накидкой поверх плеч, 2-точечным колчаном по гравитации и чистой замкнутой юбкой) принята пользователем.",
+                "strengths": [
+                  "Собранная стойка ближнего боя с выведенным к груди луком и покадровым 0.00-vox замком стрелы на тетиве и полочке",
+                  "Сбалансированные локти (112.6° / 107.6°), 0.00 скольжения стоп и 0.00 шов цикла",
+                  "Физическая драпировка накидки поверх плеч (drape_mantle_over_arms), отвесный 2-точечный колчан без зазора и 0 клиппинга ног/юбки"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 5507190,
               "frames": 24,
               "has_equip_slots": true,
@@ -3381,7 +3399,25 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 01. idle_close (собранная ближняя боевая стойка на уровне груди + V15 с физически драпированной накидкой поверх плеч, 2-точечным колчаном по гравитации и чистой замкнутой юбкой) принята пользователем.",
+                    "strengths": [
+                      "Собранная стойка ближнего боя с выведенным к груди луком и покадровым 0.00-vox замком стрелы на тетиве и полочке",
+                      "Сбалансированные локти (112.6° / 107.6°), 0.00 скольжения стоп и 0.00 шов цикла",
+                      "Физическая драпировка накидки поверх плеч (drape_mantle_over_arms), отвесный 2-точечный колчан без зазора и 0 клиппинга ног/юбки"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 5507190,
                   "frames": 24,
                   "has_equip_slots": true,
@@ -4090,7 +4126,7 @@
                 "approved_clips": 2,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью).",
+                "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Готов 02. idle_broken v1 (пробитая защита, усталое прерывистое дыхание, опущенный лук с 0 пересечений по всем 360° ракурсам — ждёт ревью).",
                 "label": "2/22 ✓"
               }
             }
@@ -4101,7 +4137,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью).",
+            "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Готов 02. idle_broken v1 (пробитая защита, усталое прерывистое дыхание, опущенный лук с 0 пересечений по всем 360° ракурсам — ждёт ревью).",
             "label": "2/22 ✓"
           }
         }
