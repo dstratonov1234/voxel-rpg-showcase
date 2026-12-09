@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T08:16:44Z",
+  "updated_at": "2026-12-09T08:43:26Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2828,24 +2828,24 @@
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 254,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 8635866,
-                "avg_quads": 65283
+                "bytes": 8833260,
+                "avg_quads": 66691
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
               "critique": null,
-              "vfa_bytes": 8635866,
+              "vfa_bytes": 8833260,
               "frames": 41,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T08:16:44Z",
+              "updated_at": "2026-12-09T08:43:26Z",
               "root_delta": [
                 0.0,
                 -2.65
               ],
-              "note": "v1: 2-тактный асимметричный отход лучника на канонические 2.65 м (41f, IDLE_CLOSE→IDLE_FAR): низкий стелющийся отскок с тормозным приседом (f00-16) + высокий открытый прыжок с плавным переводом лука в низкую дозорную стойку (f17-40), 0.0000-vox стыки и passed=True"
+              "note": "v3 Ranger Turn-Sprint & Whip-Pivot Skid-Stop (41f, 2.65m): completely distinct from Swordsman — explosive crouch-pivot turn-out (-150 deg) with reverse-grip war arrow & streamlined low yew bow, 3 athletic forward-leaning sprint strides (0.00-vox ground lock, over-the-shoulder predator gaze, opposing arm pump), dramatic low whip-pivot braking stamp on fl_end with dust plume & crisp re-nock into IDLE_FAR (0.0000-vox seams, 0 audit issues)."
             },
             {
               "name": "attack_1",
@@ -3760,24 +3760,24 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 8635866,
-                    "avg_quads": 65283
+                    "bytes": 8833260,
+                    "avg_quads": 66691
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 8635866,
+                  "vfa_bytes": 8833260,
                   "frames": 41,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T08:16:44Z",
+                  "updated_at": "2026-12-09T08:43:26Z",
                   "root_delta": [
                     0.0,
                     -2.65
                   ],
-                  "note": "v1: 2-тактный асимметричный отход лучника на канонические 2.65 м (41f, IDLE_CLOSE→IDLE_FAR): низкий стелющийся отскок с тормозным приседом (f00-16) + высокий открытый прыжок с плавным переводом лука в низкую дозорную стойку (f17-40), 0.0000-vox стыки и passed=True"
+                  "note": "v3 Ranger Turn-Sprint & Whip-Pivot Skid-Stop (41f, 2.65m): completely distinct from Swordsman — explosive crouch-pivot turn-out (-150 deg) with reverse-grip war arrow & streamlined low yew bow, 3 athletic forward-leaning sprint strides (0.00-vox ground lock, over-the-shoulder predator gaze, opposing arm pump), dramatic low whip-pivot braking stamp on fl_end with dust plume & crisp re-nock into IDLE_FAR (0.0000-vox seams, 0 audit issues)."
                 },
                 {
                   "name": "attack_1",
