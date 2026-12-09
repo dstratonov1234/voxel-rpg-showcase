@@ -3037,29 +3037,29 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 43,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 18,
+                "hitstop_frame": 28,
                 "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 6539064,
-                "avg_quads": 64830
+                "bytes": 9107827,
+                "avg_quads": 65219
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_sheet.png",
-              "vfa_bytes": 6539064,
-              "frames": 31,
+              "vfa_bytes": 9107827,
+              "frames": 43,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T19:24:12Z",
-              "note": "iter 177 — Valaris Heavy Siege Armor-Piercer (31f, hitstop=18): heavy braced foot stamp, low counter-lean stance, deliberate 41.5-vox max warbow overdraw with 4-frame muscular strain hold & cold-steel aerodynamic tension filaments -> explosive 74-vox siege arrow release with twin silver sonic shock-rings, dual-boot dust shockburst & violent bowstring whip -> honest hip-quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+              "updated_at": "2026-12-09T21:46:25Z",
+              "note": "iter 178 — Valaris Heavy Siege Armor-Piercer v4 (43f, hitstop=28): extended 1.17s two-stage muscular overdraw haul to absolute maximum 46.5-vox D-flex with trembling strain hold & converging air drafts -> explosive 74-vox siege war arrow slicing through sculpted continuous 3D Mach bow-shock cone, twisting double-helix airflow vortex & 3 pierced supersonic pressure rings; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
             },
             {
               "name": "skill",
@@ -4051,29 +4051,29 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 43,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 18,
+                    "hitstop_frame": 28,
                     "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 6539064,
-                    "avg_quads": 64830
+                    "bytes": 9107827,
+                    "avg_quads": 65219
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_sheet.png",
-                  "vfa_bytes": 6539064,
-                  "frames": 31,
+                  "vfa_bytes": 9107827,
+                  "frames": 43,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T19:24:12Z",
-                  "note": "iter 177 — Valaris Heavy Siege Armor-Piercer (31f, hitstop=18): heavy braced foot stamp, low counter-lean stance, deliberate 41.5-vox max warbow overdraw with 4-frame muscular strain hold & cold-steel aerodynamic tension filaments -> explosive 74-vox siege arrow release with twin silver sonic shock-rings, dual-boot dust shockburst & violent bowstring whip -> honest hip-quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+                  "updated_at": "2026-12-09T21:46:25Z",
+                  "note": "iter 178 — Valaris Heavy Siege Armor-Piercer v4 (43f, hitstop=28): extended 1.17s two-stage muscular overdraw haul to absolute maximum 46.5-vox D-flex with trembling strain hold & converging air drafts -> explosive 74-vox siege war arrow slicing through sculpted continuous 3D Mach bow-shock cone, twisting double-helix airflow vortex & 3 pierced supersonic pressure rings; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
                 },
                 {
                   "name": "skill",
@@ -4489,7 +4489,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "10/22 ✓ (00. idle_far .. 09. attack_3_combo ОДОБРЕНЫ). Готов 10. attack_heavy_smash: тяжёлый бронебойный осадный выстрел (31f, hitstop f18) — широкий упор стопы с пылью, низкая стойка с лёгким контр-отклоном под 140-фунтовый лук, предельный перенатяг 41.5 vox с напряжённой паузой и потоками воздуха, мощный выпуск 74-vox стрелы с двойным звуковым кольцом ветра и взрывом пыли из-под обеих стоп.",
+            "latest_note": "10/22 ✓ (00. idle_far .. 09. attack_3_combo ОДОБРЕНЫ). Обновлён 10. attack_heavy_smash v4 (43f, hitstop f28): долгий силовой перенатяг 1.17 с до абсолютного максимума 46.5 vox с дрожью напряжения и стягивающимся потоком воздуха -> мощный выпуск тяжёлой 74-vox стрелы сквозь сплошной 3D-конус потока воздуха, двойную спираль вихря и 3 пробиваемых кольца давления.",
             "label": "10/22 ✓",
             "clips_approved": 10
           }
