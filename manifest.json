@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T05:44:02Z",
+  "updated_at": "2026-12-09T07:30:29Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2668,7 +2668,25 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 03. approach_run (v2: бег по рефам с контактом под ЦТ -16.5, мощным толчком +31.5→+39.5, 4 кадрами фазы полёта, наклоном ~28°, низким диагональным хватом лука и обратным хватом стрелы в правой руке + бесшовный разгон approach_run_start) принята пользователем.",
+                "strengths": [
+                  "Асимметричная биомеханика бега с 4 кадрами чистой фазы полёта, точным шагом 1.44 м/цикл (0.00 скольжения) и высоким захлёстом пятки",
+                  "Низкий расслабленный диагональный хват 1.8м лука в левой руке и обратный хват стрелы в правой руке с 0 клипинга с колчаном/телом",
+                  "Бесшовный 13f разгон approach_run_start из idle_far с переворотом стрелы в обратный хват (passed=True, issues=[])"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 4145731,
               "frames": 20,
               "has_equip_slots": true,
@@ -2695,19 +2713,25 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4630744,
-                "avg_quads": 47684
+                "bytes": 6037903,
+                "avg_quads": 63861
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_sheet.png",
               "critique": null,
-              "vfa_bytes": 5723857,
+              "vfa_bytes": 6037903,
               "frames": 29,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T07:30:29Z",
+              "root_delta": [
+                0.0,
+                0.63
+              ],
+              "note": "v1: торможение с разбега на переднюю ногу + живое натяжение тетивы и изгиб плеч лука (bow_draw_vox=35) + выстрел боевой стрелой на f12 с вибрацией тетивы + дозарядка из поясного колчана в IDLE_CLOSE (0.00-vox стыки, passed=True)"
             },
             {
               "name": "reposition_step",
@@ -3528,7 +3552,25 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 03. approach_run (v2: бег по рефам с контактом под ЦТ -16.5, мощным толчком +31.5→+39.5, 4 кадрами фазы полёта, наклоном ~28°, низким диагональным хватом лука и обратным хватом стрелы в правой руке + бесшовный разгон approach_run_start) принята пользователем.",
+                    "strengths": [
+                      "Асимметричная биомеханика бега с 4 кадрами чистой фазы полёта, точным шагом 1.44 м/цикл (0.00 скольжения) и высоким захлёстом пятки",
+                      "Низкий расслабленный диагональный хват 1.8м лука в левой руке и обратный хват стрелы в правой руке с 0 клипинга с колчаном/телом",
+                      "Бесшовный 13f разгон approach_run_start из idle_far с переворотом стрелы в обратный хват (passed=True, issues=[])"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 4145731,
                   "frames": 20,
                   "has_equip_slots": true,
@@ -3555,19 +3597,25 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4630744,
-                    "avg_quads": 47684
+                    "bytes": 6037903,
+                    "avg_quads": 63861
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5723857,
+                  "vfa_bytes": 6037903,
                   "frames": 29,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T07:30:29Z",
+                  "root_delta": [
+                    0.0,
+                    0.63
+                  ],
+                  "note": "v1: торможение с разбега на переднюю ногу + живое натяжение тетивы и изгиб плеч лука (bow_draw_vox=35) + выстрел боевой стрелой на f12 с вибрацией тетивы + дозарядка из поясного колчана в IDLE_CLOSE (0.00-vox стыки, passed=True)"
                 },
                 {
                   "name": "reposition_step",
@@ -4176,13 +4224,13 @@
             }
           ],
           "progress": {
-            "approved_clips": 2,
+            "approved_clips": 4,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Обновлён 02. idle_broken v2: лучник опирается правой рукой на воткнутую в пол стрелу (наконечник зафиксирован 0.0000 vox на камне, правый локоть пружинит 136°->175° на вдохе, 0 пересечений лука/стрелы — ждёт ревью).",
-            "label": "2/22 ✓"
+            "latest_note": "4/22 ✓ (00. idle_far, 01. idle_close, 02. idle_broken, 03. approach_run ОДОБРЕНЫ). Готов 04. approach_attack: торможение с разбега, живое V-натяжение тетивы с изгибом лука, выпуск боевой стрелы на f12 с отскоком тетивы и дозарядка из поясного колчана в IDLE_CLOSE.",
+            "label": "4/22 ✓"
           }
         }
       ]
