@@ -3231,7 +3231,29 @@
               "updated_at": "2026-12-09 23:28 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
-              "note": "Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms): tall proud +18.5-deg skyward warbow draw (39.5 vox), real gravity-curved parabolic 70-vox arrow pitching along live tangent to 428.6-vox battlefield range with sculpted silver-ash wind-arc ribbon & tilted release air-rings, honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
+              "note": "Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms): tall proud +18.5-deg skyward warbow draw (39.5 vox), real gravity-curved parabolic 70-vox arrow pitching along live tangent to 428.6-vox battlefield range with sculpted silver-ash wind-arc ribbon & tilted release air-rings, honest hollow-quiver reload (0 issues, 0.0000-vox seams).",
+              "critique": {
+                "clip": "attack_ranged",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (14/22 ✓): высокий навесной выстрел английского длинного лука с реальной параболической баллистикой — Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms). Высокая гордая стойка с подъёмом лука на +18.5°, лёгким отклоном корпуса назад и вытягом до 39.5 vox -> вылет 70-воксельной боевой стрелы на hitstop-кадре f17 сквозь наклонённое воздушное кольцо по реальной параболе до дальней дистанции 428.6 vox с динамическим наклоном по касательной и серебристой аэродинамической лентой -> честная перезарядка из полого колчана. 0 замечаний аудита, 0.0000-vox швы с IDLE_FAR.",
+                "strengths": [
+                  "Отчётливо уникальный высокий силуэт дальнобойного лучника: прямые ноги, поднятый под +18.5° длинный тисовый лук, отклон корпуса назад и взгляд вверх вдоль стрелы",
+                  "Реальная параболическая траектория полёта 70-воксельной стрелы: на hitstop-кадре f17 стрела чисто вырывается перед рукоятью, поднимается к вершине дуги и опускается носом вниз на полную боевую дистанцию 428.6 vox",
+                  "Непрерывная серебристая аэродинамическая лента со спиралью потока и наклонёнными кольцами давления вдоль параболы — 100% в стиле средневекового Валариса",
+                  "Безупречный аудит (passed: True, 0 issues), честный добор стрелы из полого колчана и точные 0.0000-vox швы с IDLE_FAR"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "dodge_evade",
@@ -3243,28 +3265,31 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 320,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3089149,
-                "avg_quads": 48289
+                "bytes": 5940704,
+                "avg_quads": 68181
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 3960735,
-              "frames": 19,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_sheet.png",
+              "vfa_bytes": 5940704,
+              "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09 23:41 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
+              "note": "Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms): explosive 0.78m diagonal back-right evade dropping head 28 vox & canting the 1.80m yew warbow -60 deg (bow top -56 vox clear of slashes) while keeping the arrow live-nocked (10-vox coiled tension) -> springy two-step glide back to combat line (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "dodge_to_counter",
@@ -4318,7 +4343,29 @@
                   "updated_at": "2026-12-09 23:28 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
-                  "note": "Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms): tall proud +18.5-deg skyward warbow draw (39.5 vox), real gravity-curved parabolic 70-vox arrow pitching along live tangent to 428.6-vox battlefield range with sculpted silver-ash wind-arc ribbon & tilted release air-rings, honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
+                  "note": "Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms): tall proud +18.5-deg skyward warbow draw (39.5 vox), real gravity-curved parabolic 70-vox arrow pitching along live tangent to 428.6-vox battlefield range with sculpted silver-ash wind-arc ribbon & tilted release air-rings, honest hollow-quiver reload (0 issues, 0.0000-vox seams).",
+                  "critique": {
+                    "clip": "attack_ranged",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (14/22 ✓): высокий навесной выстрел английского длинного лука с реальной параболической баллистикой — Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms). Высокая гордая стойка с подъёмом лука на +18.5°, лёгким отклоном корпуса назад и вытягом до 39.5 vox -> вылет 70-воксельной боевой стрелы на hitstop-кадре f17 сквозь наклонённое воздушное кольцо по реальной параболе до дальней дистанции 428.6 vox с динамическим наклоном по касательной и серебристой аэродинамической лентой -> честная перезарядка из полого колчана. 0 замечаний аудита, 0.0000-vox швы с IDLE_FAR.",
+                    "strengths": [
+                      "Отчётливо уникальный высокий силуэт дальнобойного лучника: прямые ноги, поднятый под +18.5° длинный тисовый лук, отклон корпуса назад и взгляд вверх вдоль стрелы",
+                      "Реальная параболическая траектория полёта 70-воксельной стрелы: на hitstop-кадре f17 стрела чисто вырывается перед рукоятью, поднимается к вершине дуги и опускается носом вниз на полную боевую дистанцию 428.6 vox",
+                      "Непрерывная серебристая аэродинамическая лента со спиралью потока и наклонёнными кольцами давления вдоль параболы — 100% в стиле средневекового Валариса",
+                      "Безупречный аудит (passed: True, 0 issues), честный добор стрелы из полого колчана и точные 0.0000-vox швы с IDLE_FAR"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "dodge_evade",
@@ -4330,28 +4377,31 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 320,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3089149,
-                    "avg_quads": 48289
+                    "bytes": 5940704,
+                    "avg_quads": 68181
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 3960735,
-                  "frames": 19,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_sheet.png",
+                  "vfa_bytes": 5940704,
+                  "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09 23:41 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
+                  "note": "Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms): explosive 0.78m diagonal back-right evade dropping head 28 vox & canting the 1.80m yew warbow -60 deg (bow top -56 vox clear of slashes) while keeping the arrow live-nocked (10-vox coiled tension) -> springy two-step glide back to combat line (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "dodge_to_counter",
@@ -4630,14 +4680,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 13,
+            "approved_clips": 14,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "12. crit APPROVED (13/22 ✓); 13. attack_ranged ready for review (Tall High-Arc Ballistic Volley, 0 issues)",
-            "label": "13/22 ✓",
-            "clips_approved": 13
+            "latest_note": "13. attack_ranged APPROVED (14/22 ✓); 14. dodge_evade ready for review (Agile Low-Ducking Canted-Bow Skirmisher Slip, 0 issues)",
+            "label": "14/22 ✓",
+            "clips_approved": 14
           }
         }
       ]
