@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T05:23:41Z",
-  "latest_note": "iter 158: 03_valaris_archer V15 physically grounded 2-strap right-hip quiver (plumb gravity hang, snug against skirt, 0 air gap, 0 inverted-pendulum tilt)",
+  "updated_at": "2026-12-09T05:34:29Z",
+  "latest_note": "iter 159: 03_valaris_archer — 01. idle_close APPROVED (2/22 ✓) + bespoke 02. idle_broken v1 (guard-broken winded stagger, slack arms 131/128 deg, 0 bow/leg/arm overlap, 0.00 slide & seam)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -2471,12 +2471,12 @@
               "has_edge_convex": true,
               "has_equip_slots": true,
               "centered_xy": true,
-              "palette_colors": 254,
+              "palette_colors": 255,
               "voxel_m": 0.0105,
-              "bytes": 1004184,
-              "avg_quads": 62142
+              "bytes": 1004844,
+              "avg_quads": 62227
             },
-            "vfa_bytes": 1004184,
+            "vfa_bytes": 1004844,
             "frames": 5,
             "updated_at": "2026-12-09T02:57:23Z"
           },
@@ -2565,7 +2565,9 @@
               "vfa_bytes": 5507190,
               "frames": 24,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T02:57:23Z"
+              "updated_at": "2026-12-09T02:57:23Z",
+              "approved": true,
+              "user_approved": true
             },
             {
               "name": "idle_broken",
@@ -2585,15 +2587,16 @@
                 "end_hold_ms": 0,
                 "has_ao": true,
                 "has_edge_convex": true,
+                "has_equip_slots": true,
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4427032,
-                "avg_quads": 47356
+                "bytes": 5925533,
+                "avg_quads": 65446
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_sheet.png",
               "critique": null,
               "vfa_bytes": 5683782,
               "frames": 28,
@@ -3288,12 +3291,12 @@
                   "has_edge_convex": true,
                   "has_equip_slots": true,
                   "centered_xy": true,
-                  "palette_colors": 254,
+                  "palette_colors": 255,
                   "voxel_m": 0.0105,
-                  "bytes": 1004184,
-                  "avg_quads": 62142
+                  "bytes": 1004844,
+                  "avg_quads": 62227
                 },
-                "vfa_bytes": 1004184,
+                "vfa_bytes": 1004844,
                 "frames": 5,
                 "updated_at": "2026-12-09T02:57:23Z"
               },
@@ -3382,7 +3385,9 @@
                   "vfa_bytes": 5507190,
                   "frames": 24,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T02:57:23Z"
+                  "updated_at": "2026-12-09T02:57:23Z",
+                  "approved": true,
+                  "user_approved": true
                 },
                 {
                   "name": "idle_broken",
@@ -3402,15 +3407,16 @@
                     "end_hold_ms": 0,
                     "has_ao": true,
                     "has_edge_convex": true,
+                    "has_equip_slots": true,
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4427032,
-                    "avg_quads": 47356
+                    "bytes": 5925533,
+                    "avg_quads": 65446
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_sheet.png",
                   "critique": null,
                   "vfa_bytes": 5683782,
                   "frames": 28,
@@ -4081,20 +4087,22 @@
                 }
               },
               "progress": {
-                "approved_clips": 1,
+                "approved_clips": 2,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью)."
+                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью).",
+                "label": "2/22 ✓"
               }
             }
           ],
           "progress": {
-            "approved_clips": 1,
+            "approved_clips": 2,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью)."
+            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью).",
+            "label": "2/22 ✓"
           }
         }
       ]
