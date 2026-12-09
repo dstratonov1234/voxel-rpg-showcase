@@ -3173,7 +3173,29 @@
               "updated_at": "2026-12-09 23:19 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
-              "note": "Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms): decisive drop onto right knee with vertical 90-deg front shin (0.00 floor pen), ice-cold 45.5-vox warbow draw with converging silver wind-ribbons & bodkin glint, explosive 78-vox Execution Arrow + piercing lance & 4 supersonic shock-rings, rise + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
+              "note": "Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms): decisive drop onto right knee with vertical 90-deg front shin (0.00 floor pen), ice-cold 45.5-vox warbow draw with converging silver wind-ribbons & bodkin glint, explosive 78-vox Execution Arrow + piercing lance & 4 supersonic shock-rings, rise + honest hollow-quiver reload (0 issues, 0.0000-vox seams).",
+              "critique": {
+                "clip": "crit",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (13/22 ✓): критическая казнь лучника Валариса с одного колена — Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms). Чёткий переход на правое колено с вертикальной передней голенью 90° (0.00 vox проваливания в пол, зазор 19 vox от нижнего плеча лука), вытяг тетивы до 45.5 vox с 4 кадрами ледяной фиксации, сходящимися воздушными потоками и стальным бликом на острие -> гиперскоростной выстрел 78-воксельной стрелой со вспышкой на рукояти, сквозным серебристым копьём-шлейфом и 4 ударными кольцами -> подъём и честный добор стрелы из полого колчана. 0 замечаний аудита, 0.0000-vox швы с IDLE_CLOSE.",
+                "strengths": [
+                  "Безупречная стойка на одном колене: правое колено касается камня, задняя стопа на носке (z=13.5), передняя голень строго вертикальна под 90° без проваливания и без контакта с нижним плечом лука",
+                  "Выразительный контраст темпа: плавный мощный вытяг до 45.5 vox, 4 кадра ледяной неподвижной фиксации со сходящимися воздушными лентами и металлическим бликом на острие наконечника, затем взрывной hitstop-выстрел на f28",
+                  "Сфокусированный средневековый VFX критического выстрела: вспышка на рукояти, пробивной серебристый стержень-шлейф, двойная спираль потока и 4 сверхзвуковых кольца вдоль 315-воксельной траектории",
+                  "Безупречный аудит (passed: True, 0 issues), боковой 3/4 пролёт Cine Cam, пауза в финале (550 мс) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "attack_ranged",
@@ -3185,28 +3207,31 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 35,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 15,
-                "hitstop_ms": 95,
-                "end_hold_ms": 260,
+                "hitstop_frame": 17,
+                "hitstop_ms": 85,
+                "end_hold_ms": 420,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4830170,
-                "avg_quads": 46518
+                "bytes": 6894469,
+                "avg_quads": 60613
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_sheet.png",
-              "critique": null,
-              "vfa_bytes": 6021786,
-              "frames": 31,
+              "vfa_bytes": 6894469,
+              "frames": 35,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09 23:28 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
+              "note": "Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms): tall proud +18.5-deg skyward warbow draw (39.5 vox), real gravity-curved parabolic 70-vox arrow pitching along live tangent to 428.6-vox battlefield range with sculpted silver-ash wind-arc ribbon & tilted release air-rings, honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "dodge_evade",
@@ -4235,7 +4260,29 @@
                   "updated_at": "2026-12-09 23:19 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
-                  "note": "Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms): decisive drop onto right knee with vertical 90-deg front shin (0.00 floor pen), ice-cold 45.5-vox warbow draw with converging silver wind-ribbons & bodkin glint, explosive 78-vox Execution Arrow + piercing lance & 4 supersonic shock-rings, rise + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
+                  "note": "Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms): decisive drop onto right knee with vertical 90-deg front shin (0.00 floor pen), ice-cold 45.5-vox warbow draw with converging silver wind-ribbons & bodkin glint, explosive 78-vox Execution Arrow + piercing lance & 4 supersonic shock-rings, rise + honest hollow-quiver reload (0 issues, 0.0000-vox seams).",
+                  "critique": {
+                    "clip": "crit",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (13/22 ✓): критическая казнь лучника Валариса с одного колена — Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms). Чёткий переход на правое колено с вертикальной передней голенью 90° (0.00 vox проваливания в пол, зазор 19 vox от нижнего плеча лука), вытяг тетивы до 45.5 vox с 4 кадрами ледяной фиксации, сходящимися воздушными потоками и стальным бликом на острие -> гиперскоростной выстрел 78-воксельной стрелой со вспышкой на рукояти, сквозным серебристым копьём-шлейфом и 4 ударными кольцами -> подъём и честный добор стрелы из полого колчана. 0 замечаний аудита, 0.0000-vox швы с IDLE_CLOSE.",
+                    "strengths": [
+                      "Безупречная стойка на одном колене: правое колено касается камня, задняя стопа на носке (z=13.5), передняя голень строго вертикальна под 90° без проваливания и без контакта с нижним плечом лука",
+                      "Выразительный контраст темпа: плавный мощный вытяг до 45.5 vox, 4 кадра ледяной неподвижной фиксации со сходящимися воздушными лентами и металлическим бликом на острие наконечника, затем взрывной hitstop-выстрел на f28",
+                      "Сфокусированный средневековый VFX критического выстрела: вспышка на рукояти, пробивной серебристый стержень-шлейф, двойная спираль потока и 4 сверхзвуковых кольца вдоль 315-воксельной траектории",
+                      "Безупречный аудит (passed: True, 0 issues), боковой 3/4 пролёт Cine Cam, пауза в финале (550 мс) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "attack_ranged",
@@ -4247,28 +4294,31 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 35,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 15,
-                    "hitstop_ms": 95,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 17,
+                    "hitstop_ms": 85,
+                    "end_hold_ms": 420,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4830170,
-                    "avg_quads": 46518
+                    "bytes": 6894469,
+                    "avg_quads": 60613
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_sheet.png",
-                  "critique": null,
-                  "vfa_bytes": 6021786,
-                  "frames": 31,
+                  "vfa_bytes": 6894469,
+                  "frames": 35,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09 23:28 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
+                  "note": "Tall English Longbow High-Arc Ballistic Volley (IDLE_FAR -> IDLE_FAR, 35f, hitstop=f17, end_hold=420ms): tall proud +18.5-deg skyward warbow draw (39.5 vox), real gravity-curved parabolic 70-vox arrow pitching along live tangent to 428.6-vox battlefield range with sculpted silver-ash wind-arc ribbon & tilted release air-rings, honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "dodge_evade",
@@ -4580,14 +4630,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 12,
+            "approved_clips": 13,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "11. skill APPROVED (12/22 ✓); 12. crit ready for review (Kneeling Dead-Eye Sniper Execution, 0 issues)",
-            "label": "12/22 ✓",
-            "clips_approved": 12
+            "latest_note": "12. crit APPROVED (13/22 ✓); 13. attack_ranged ready for review (Tall High-Arc Ballistic Volley, 0 issues)",
+            "label": "13/22 ✓",
+            "clips_approved": 13
           }
         }
       ]
