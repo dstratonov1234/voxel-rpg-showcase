@@ -2400,12 +2400,12 @@
           "turnaround": "assets/characters/03_valaris_archer/valaris_archer/turnaround.png",
           "rig_summary": {
             "dimensions_vox": [
-              74,
+              76,
               39,
               202
             ],
-            "total_voxels": 130486,
-            "palette_colors": 307,
+            "total_voxels": 130265,
+            "palette_colors": 308,
             "parts": [
               "pelvis",
               "torso",
@@ -2471,10 +2471,10 @@
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
               "critique": null,
-              "vfa_bytes": 5427180,
+              "vfa_bytes": 5445169,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "idle_close",
@@ -2504,10 +2504,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 4801239,
+              "vfa_bytes": 4821856,
               "frames": 24,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "idle_broken",
@@ -2537,10 +2537,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 5670578,
+              "vfa_bytes": 5683782,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "approach_run",
@@ -2570,10 +2570,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 4178955,
+              "vfa_bytes": 4182708,
               "frames": 20,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "approach_attack",
@@ -2603,10 +2603,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 5717541,
+              "vfa_bytes": 5723857,
               "frames": 29,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "reposition_step",
@@ -2636,10 +2636,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 3849902,
+              "vfa_bytes": 3862220,
               "frames": 19,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "retreat_backstep",
@@ -2669,10 +2669,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 4603914,
+              "vfa_bytes": 4626329,
               "frames": 23,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "attack_1",
@@ -2702,10 +2702,10 @@
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_sheet.png",
               "critique": null,
-              "vfa_bytes": 4917867,
+              "vfa_bytes": 4929480,
               "frames": 25,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "attack_2_followup",
@@ -2735,10 +2735,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 4967200,
+              "vfa_bytes": 4988192,
               "frames": 25,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "attack_3_combo",
@@ -2768,10 +2768,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 6952838,
+              "vfa_bytes": 6961445,
               "frames": 35,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "attack_heavy_smash",
@@ -2801,10 +2801,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 6357960,
+              "vfa_bytes": 6385163,
               "frames": 31,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "skill",
@@ -2834,10 +2834,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 6897165,
+              "vfa_bytes": 6926467,
               "frames": 35,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "crit",
@@ -2867,10 +2867,10 @@
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_sheet.png",
               "critique": null,
-              "vfa_bytes": 8336192,
+              "vfa_bytes": 8351395,
               "frames": 39,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "attack_ranged",
@@ -2900,10 +2900,10 @@
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_sheet.png",
               "critique": null,
-              "vfa_bytes": 5991025,
+              "vfa_bytes": 6021786,
               "frames": 31,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "dodge_evade",
@@ -2933,10 +2933,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 3954618,
+              "vfa_bytes": 3960735,
               "frames": 19,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "dodge_to_counter",
@@ -2966,10 +2966,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 5777810,
+              "vfa_bytes": 5816709,
               "frames": 29,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "guard_clang",
@@ -2999,10 +2999,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 3858823,
+              "vfa_bytes": 3861360,
               "frames": 19,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "parry_deflect",
@@ -3032,10 +3032,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 4184461,
+              "vfa_bytes": 4194903,
               "frames": 21,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "parry_counter",
@@ -3065,10 +3065,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 6098143,
+              "vfa_bytes": 6116119,
               "frames": 31,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "clash_recoil",
@@ -3098,10 +3098,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 4709700,
+              "vfa_bytes": 4726572,
               "frames": 23,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "hurt_light",
@@ -3131,10 +3131,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 3831461,
+              "vfa_bytes": 3849199,
               "frames": 19,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             },
             {
               "name": "hurt_heavy_break",
@@ -3164,10 +3164,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 5472301,
+              "vfa_bytes": 5485449,
               "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             }
           ],
           "transitions": {
@@ -3199,10 +3199,10 @@
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 2258446,
+              "vfa_bytes": 2263470,
               "frames": 11,
               "has_equip_slots": true,
-              "updated_at": "2026-12-08T23:09:02Z"
+              "updated_at": "2026-12-09T00:28:52Z"
             }
           },
           "weapon_styles": [
@@ -3248,10 +3248,10 @@
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5427180,
+                  "vfa_bytes": 5445169,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "idle_close",
@@ -3281,10 +3281,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 4801239,
+                  "vfa_bytes": 4821856,
                   "frames": 24,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "idle_broken",
@@ -3314,10 +3314,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 5670578,
+                  "vfa_bytes": 5683782,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "approach_run",
@@ -3347,10 +3347,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 4178955,
+                  "vfa_bytes": 4182708,
                   "frames": 20,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "approach_attack",
@@ -3380,10 +3380,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 5717541,
+                  "vfa_bytes": 5723857,
                   "frames": 29,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "reposition_step",
@@ -3413,10 +3413,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 3849902,
+                  "vfa_bytes": 3862220,
                   "frames": 19,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "retreat_backstep",
@@ -3446,10 +3446,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 4603914,
+                  "vfa_bytes": 4626329,
                   "frames": 23,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "attack_1",
@@ -3479,10 +3479,10 @@
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4917867,
+                  "vfa_bytes": 4929480,
                   "frames": 25,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "attack_2_followup",
@@ -3512,10 +3512,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 4967200,
+                  "vfa_bytes": 4988192,
                   "frames": 25,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "attack_3_combo",
@@ -3545,10 +3545,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 6952838,
+                  "vfa_bytes": 6961445,
                   "frames": 35,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "attack_heavy_smash",
@@ -3578,10 +3578,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 6357960,
+                  "vfa_bytes": 6385163,
                   "frames": 31,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "skill",
@@ -3611,10 +3611,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 6897165,
+                  "vfa_bytes": 6926467,
                   "frames": 35,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "crit",
@@ -3644,10 +3644,10 @@
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 8336192,
+                  "vfa_bytes": 8351395,
                   "frames": 39,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "attack_ranged",
@@ -3677,10 +3677,10 @@
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5991025,
+                  "vfa_bytes": 6021786,
                   "frames": 31,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "dodge_evade",
@@ -3710,10 +3710,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 3954618,
+                  "vfa_bytes": 3960735,
                   "frames": 19,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "dodge_to_counter",
@@ -3743,10 +3743,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 5777810,
+                  "vfa_bytes": 5816709,
                   "frames": 29,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "guard_clang",
@@ -3776,10 +3776,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 3858823,
+                  "vfa_bytes": 3861360,
                   "frames": 19,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "parry_deflect",
@@ -3809,10 +3809,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 4184461,
+                  "vfa_bytes": 4194903,
                   "frames": 21,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "parry_counter",
@@ -3842,10 +3842,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 6098143,
+                  "vfa_bytes": 6116119,
                   "frames": 31,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "clash_recoil",
@@ -3875,10 +3875,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 4709700,
+                  "vfa_bytes": 4726572,
                   "frames": 23,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "hurt_light",
@@ -3908,10 +3908,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 3831461,
+                  "vfa_bytes": 3849199,
                   "frames": 19,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 },
                 {
                   "name": "hurt_heavy_break",
@@ -3941,10 +3941,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 5472301,
+                  "vfa_bytes": 5485449,
                   "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 }
               ],
               "transitions": {
@@ -3976,10 +3976,10 @@
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 2258446,
+                  "vfa_bytes": 2263470,
                   "frames": 11,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-08T23:09:02Z"
+                  "updated_at": "2026-12-09T00:28:52Z"
                 }
               },
               "progress": {
@@ -36152,5 +36152,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-08T23:19:12Z"
+  "generated_at": "2026-12-09T00:28:52Z"
 }
