@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T16:02:56Z",
+  "updated_at": "2026-12-09T17:02:48Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2837,12 +2837,23 @@
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
               "critique": {
-                "clip": "retreat_backstep",
-                "character": "03_valaris_archer",
+                "approved": true,
                 "user_approved": true,
-                "approved_at": "2026-12-09T15:59:34Z",
-                "version": "v6",
-                "summary": "MH Wilds Low Hunter Back-Vault & Skid-Catch (41f, 2.65m) with natural open arm/elbow biomechanics (114-134 deg), longitudinal horizontal bow wing, dynamic air tuck -> reach, deep crouched skid-catch & smooth re-nock into IDLE_FAR."
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 06. retreat_backstep (v6: низкий охотничий отскок-прыжок по рефам MH Wilds / Hanzo, 41f, 2.65 м, с естественными открытыми локтями 114–134°, продольным горизонтальным уводом лука, динамичной группировкой в воздухе, глубоким торможением с пылью и плавным досылом стрелы в IDLE_FAR) принята пользователем.",
+                "strengths": [
+                  "Естественная открытая биомеханика рук и локтей (114–134°) с живым махом противовеса правой рукой",
+                  "Продольный горизонтальный увод лука вдоль левого бока без пересечений с грудью и землёй",
+                  "Точные 0.0000-vox стыки IDLE_CLOSE -> IDLE_FAR (dy=+252.38 vox / -2.65 м), 0.00 скольжения стоп, passed=True"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
               },
               "vfa_bytes": 8925874,
               "frames": 41,
@@ -3778,12 +3789,23 @@
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
                   "critique": {
-                    "clip": "retreat_backstep",
-                    "character": "03_valaris_archer",
+                    "approved": true,
                     "user_approved": true,
-                    "approved_at": "2026-12-09T15:59:34Z",
-                    "version": "v6",
-                    "summary": "MH Wilds Low Hunter Back-Vault & Skid-Catch (41f, 2.65m) with natural open arm/elbow biomechanics (114-134 deg), longitudinal horizontal bow wing, dynamic air tuck -> reach, deep crouched skid-catch & smooth re-nock into IDLE_FAR."
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 06. retreat_backstep (v6: низкий охотничий отскок-прыжок по рефам MH Wilds / Hanzo, 41f, 2.65 м, с естественными открытыми локтями 114–134°, продольным горизонтальным уводом лука, динамичной группировкой в воздухе, глубоким торможением с пылью и плавным досылом стрелы в IDLE_FAR) принята пользователем.",
+                    "strengths": [
+                      "Естественная открытая биомеханика рук и локтей (114–134°) с живым махом противовеса правой рукой",
+                      "Продольный горизонтальный увод лука вдоль левого бока без пересечений с грудью и землёй",
+                      "Точные 0.0000-vox стыки IDLE_CLOSE -> IDLE_FAR (dy=+252.38 vox / -2.65 м), 0.00 скольжения стоп, passed=True"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
                   },
                   "vfa_bytes": 8925874,
                   "frames": 41,
@@ -4344,7 +4366,8 @@
             "poses_approved": false,
             "portrait_approved": false,
             "latest_note": "6/22 ✓ (00. idle_far .. 05. reposition_step ОДОБРЕНЫ). Готов 06. retreat_backstep: 2-тактный асимметричный отход лучника на 2.65 м (41f) с низким отскоком, открытым вторым прыжком и плавным переходом в IDLE_FAR.",
-            "label": "6/22 ✓"
+            "label": "6/22 ✓",
+            "clips_approved": 7
           }
         }
       ]
