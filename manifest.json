@@ -2481,19 +2481,19 @@
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 254,
+                "palette_colors": 253,
                 "voxel_m": 0.0105,
-                "bytes": 5253490,
-                "avg_quads": 58116
+                "bytes": 5203713,
+                "avg_quads": 57369
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
               "critique": null,
-              "vfa_bytes": 5253490,
+              "vfa_bytes": 5203713,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:53:28Z"
+              "updated_at": "2026-12-09T01:03:06Z"
             },
             {
               "name": "idle_close",
@@ -3259,19 +3259,19 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 253,
                     "voxel_m": 0.0105,
-                    "bytes": 5253490,
-                    "avg_quads": 58116
+                    "bytes": 5203713,
+                    "avg_quads": 57369
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5253490,
+                  "vfa_bytes": 5203713,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:53:28Z"
+                  "updated_at": "2026-12-09T01:03:06Z"
                 },
                 {
                   "name": "idle_close",
@@ -4006,7 +4006,7 @@
                 "approved_clips": 0,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): пересобран 00. idle_far v4 по биомеханике реальных лучников — убран выворот локтей назад (pole_l_free +62Y), оба локтя естественно направлены вниз (141–151°), естественный low-ready хват длинного лука с зазором тетивы от наруча 4.9 vox и 0 пересечений (ждёт ревью)."
+                "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): 00. idle_far v5 — Nocked Low-Ready Sentinel Stance! Стрела наложена хвостовиком точно на тетиву в правой перчатке и лежит на полочке лука над левым кулаком (покадровая привязка 0.00 vox), оба локтя естественно направлены вниз (121–135°), 0 пересечений лука и стрелы с телом (ждёт ревью)."
               }
             }
           ],
@@ -4016,7 +4016,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): пересобран 00. idle_far v4 по биомеханике реальных лучников — убран выворот локтей назад (pole_l_free +62Y), оба локтя естественно направлены вниз (141–151°), естественный low-ready хват длинного лука с зазором тетивы от наруча 4.9 vox и 0 пересечений (ждёт ревью)."
+            "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): 00. idle_far v5 — Nocked Low-Ready Sentinel Stance! Стрела наложена хвостовиком точно на тетиву в правой перчатке и лежит на полочке лука над левым кулаком (покадровая привязка 0.00 vox), оба локтя естественно направлены вниз (121–135°), 0 пересечений лука и стрелы с телом (ждёт ревью)."
           }
         }
       ]
@@ -36174,5 +36174,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T00:53:28Z"
+  "generated_at": "2026-12-09T01:03:06Z"
 }
