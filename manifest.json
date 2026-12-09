@@ -3003,7 +3003,29 @@
               "frames": 35,
               "has_equip_slots": true,
               "updated_at": "2026-12-09T18:32:19Z",
-              "note": "iter 176 — 3-Arrow Valaris Rapid-Fire & Overdraw Lunge Finisher (35f, hitstop=24): upright snap-loose -> hip-quiver draw -> low 57° diagonal combat-cant shot -> second hip-quiver draw -> deep forward lunge 38-vox warbow overdraw finisher -> clean recovery reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+              "note": "iter 176 — 3-Arrow Valaris Rapid-Fire & Overdraw Lunge Finisher (35f, hitstop=24): upright snap-loose -> hip-quiver draw -> low 57° diagonal combat-cant shot -> second hip-quiver draw -> deep forward lunge 38-vox warbow overdraw finisher -> clean recovery reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues.",
+              "critique": {
+                "clip": "attack_3_combo",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (10/22 ✓): 3-выстрельное комбо лучника Валариса (35f, hitstop=f24) — быстрый вертикальный выстрел, честный добор из полого колчана с широким обводом без клиппинга, низкий диагональный выстрел с наклоном лука 57°, второй добор из колчана и финишер в глубоком выпаде с перенатягом 38.0 vox. 0 замечаний аудита и 0.0000-vox швы с IDLE_CLOSE.",
+                "strengths": [
+                  "Все 3 стрелы честно достаются вертикально из правого поясного колчана с чистым обводом вокруг рёбер (0 vox клиппинга)",
+                  "Три читаемые эскалирующие боевые стойки на жёстко зафиксированной задней стопе: вертикальный снап -> широкая низкая стойка с наклоном лука 57° -> глубокий выпад вперёд с перенатягом 38.0 vox",
+                  "Живой V-изгиб тетивы с точной фиксацией хвостовика (0.0000 vox), затухающий отскок тетивы после каждого из 3 выстрелов и полноразмерные летящие боевые стрелы Валариса",
+                  "Безупречный аудит (passed: True, 0 issues) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "attack_heavy_smash",
@@ -3019,24 +3041,25 @@
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 18,
-                "hitstop_ms": 85,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5230454,
-                "avg_quads": 51723
+                "bytes": 6539064,
+                "avg_quads": 64830
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 6385163,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_sheet.png",
+              "vfa_bytes": 6539064,
               "frames": 31,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T19:24:12Z",
+              "note": "iter 177 — Valaris Heavy Siege Armor-Piercer (31f, hitstop=18): heavy braced foot stamp, low counter-lean stance, deliberate 41.5-vox max warbow overdraw with 4-frame muscular strain hold & cold-steel aerodynamic tension filaments -> explosive 74-vox siege arrow release with twin silver sonic shock-rings, dual-boot dust shockburst & violent bowstring whip -> honest hip-quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
             },
             {
               "name": "skill",
@@ -3994,7 +4017,29 @@
                   "frames": 35,
                   "has_equip_slots": true,
                   "updated_at": "2026-12-09T18:32:19Z",
-                  "note": "iter 176 — 3-Arrow Valaris Rapid-Fire & Overdraw Lunge Finisher (35f, hitstop=24): upright snap-loose -> hip-quiver draw -> low 57° diagonal combat-cant shot -> second hip-quiver draw -> deep forward lunge 38-vox warbow overdraw finisher -> clean recovery reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+                  "note": "iter 176 — 3-Arrow Valaris Rapid-Fire & Overdraw Lunge Finisher (35f, hitstop=24): upright snap-loose -> hip-quiver draw -> low 57° diagonal combat-cant shot -> second hip-quiver draw -> deep forward lunge 38-vox warbow overdraw finisher -> clean recovery reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues.",
+                  "critique": {
+                    "clip": "attack_3_combo",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (10/22 ✓): 3-выстрельное комбо лучника Валариса (35f, hitstop=f24) — быстрый вертикальный выстрел, честный добор из полого колчана с широким обводом без клиппинга, низкий диагональный выстрел с наклоном лука 57°, второй добор из колчана и финишер в глубоком выпаде с перенатягом 38.0 vox. 0 замечаний аудита и 0.0000-vox швы с IDLE_CLOSE.",
+                    "strengths": [
+                      "Все 3 стрелы честно достаются вертикально из правого поясного колчана с чистым обводом вокруг рёбер (0 vox клиппинга)",
+                      "Три читаемые эскалирующие боевые стойки на жёстко зафиксированной задней стопе: вертикальный снап -> широкая низкая стойка с наклоном лука 57° -> глубокий выпад вперёд с перенатягом 38.0 vox",
+                      "Живой V-изгиб тетивы с точной фиксацией хвостовика (0.0000 vox), затухающий отскок тетивы после каждого из 3 выстрелов и полноразмерные летящие боевые стрелы Валариса",
+                      "Безупречный аудит (passed: True, 0 issues) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "attack_heavy_smash",
@@ -4010,24 +4055,25 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 18,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5230454,
-                    "avg_quads": 51723
+                    "bytes": 6539064,
+                    "avg_quads": 64830
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 6385163,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_sheet.png",
+                  "vfa_bytes": 6539064,
                   "frames": 31,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T19:24:12Z",
+                  "note": "iter 177 — Valaris Heavy Siege Armor-Piercer (31f, hitstop=18): heavy braced foot stamp, low counter-lean stance, deliberate 41.5-vox max warbow overdraw with 4-frame muscular strain hold & cold-steel aerodynamic tension filaments -> explosive 74-vox siege arrow release with twin silver sonic shock-rings, dual-boot dust shockburst & violent bowstring whip -> honest hip-quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
                 },
                 {
                   "name": "skill",
@@ -4438,14 +4484,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 9,
+            "approved_clips": 10,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "9/22 ✓ (00. idle_far .. 08. attack_2_followup ОДОБРЕНЫ). Готов 09. attack_3_combo: 3-выстрельное комбо с честным добором каждой стрелы из колчана — быстрый вертикальный выстрел -> низкий диагональный выстрел с наклоном лука 57° -> глубокий выпад с полным перенатягом 38 vox (hitstop f24) и спокойным возвратом в IDLE_CLOSE.",
-            "label": "9/22 ✓",
-            "clips_approved": 9
+            "latest_note": "10/22 ✓ (00. idle_far .. 09. attack_3_combo ОДОБРЕНЫ). Готов 10. attack_heavy_smash: тяжёлый бронебойный осадный выстрел (31f, hitstop f18) — широкий упор стопы с пылью, низкая стойка с лёгким контр-отклоном под 140-фунтовый лук, предельный перенатяг 41.5 vox с напряжённой паузой и потоками воздуха, мощный выпуск 74-vox стрелы с двойным звуковым кольцом ветра и взрывом пыли из-под обеих стоп.",
+            "label": "10/22 ✓",
+            "clips_approved": 10
           }
         }
       ]
