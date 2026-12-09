@@ -2440,7 +2440,7 @@
               "major": 0,
               "minor": 0
             },
-            "summary": "HD-256 3D-модель Лучника Валариса (V10, H=202 vox, 0 пересечений между частями, 4-пальцевый обхват рукояти длинного тисового лука 1.80м + стрела с полосатым оперением) принята пользователем.",
+            "summary": "HD-256 3D-модель Лучника Валариса (V11 — полная интеграция VoxelLayer: 100% вокселей размечены слоями, цельный шарф OUTER_GARMENT=40 на torso + NECK_INNER=30 на head, чистые плечи 40>20, пояс/колчан 50>40, 0 пересечений в GLB, 4-пальцевый хват тисового лука 1.80м) принята пользователем.",
             "strengths": [
               "Пропорции 1:7.5 выверены по канону и совпадают с 02_valaris_swordsman",
               "Цельный плечевой пояс без зазоров, 0 Z-fighting (0 пересечений по всем 55 парам частей)",
@@ -2481,19 +2481,37 @@
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 253,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5203713,
-                "avg_quads": 57369
+                "bytes": 5333113,
+                "avg_quads": 58839
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
-              "critique": null,
-              "vfa_bytes": 5203713,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 00. idle_far v5 (Nocked Low-Ready + V11 полная VoxelLayer-разметка без клиппинга шарфа/плеч/пояса) принята пользователем.",
+                "strengths": [
+                  "Естественная боевая стойка Nocked Low-Ready: стрела покадрово привязана к тетиве и полочке лука (0.00 vox дрейфа)",
+                  "Оба локтя мягко направлены вниз (121–135°), без выворота назад",
+                  "Полная разметка VoxelLayer (цельный шарф на torso OUTER_GARMENT=40, NECK_INNER=30, чистые плечи 40>20, пояс/колчан 50>40)"
+                ],
+                "issues": [],
+                "inspected_views_count": 10
+              },
+              "vfa_bytes": 5333113,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T01:03:06Z"
+              "updated_at": "2026-12-09T01:15:13Z"
             },
             {
               "name": "idle_close",
@@ -3259,19 +3277,37 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 253,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5203713,
-                    "avg_quads": 57369
+                    "bytes": 5333113,
+                    "avg_quads": 58839
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
-                  "critique": null,
-                  "vfa_bytes": 5203713,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 00. idle_far v5 (Nocked Low-Ready + V11 полная VoxelLayer-разметка без клиппинга шарфа/плеч/пояса) принята пользователем.",
+                    "strengths": [
+                      "Естественная боевая стойка Nocked Low-Ready: стрела покадрово привязана к тетиве и полочке лука (0.00 vox дрейфа)",
+                      "Оба локтя мягко направлены вниз (121–135°), без выворота назад",
+                      "Полная разметка VoxelLayer (цельный шарф на torso OUTER_GARMENT=40, NECK_INNER=30, чистые плечи 40>20, пояс/колчан 50>40)"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 10
+                  },
+                  "vfa_bytes": 5333113,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T01:03:06Z"
+                  "updated_at": "2026-12-09T01:15:13Z"
                 },
                 {
                   "name": "idle_close",
@@ -4003,20 +4039,20 @@
                 }
               },
               "progress": {
-                "approved_clips": 0,
+                "approved_clips": 1,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): 00. idle_far v5 — Nocked Low-Ready Sentinel Stance! Стрела наложена хвостовиком точно на тетиву в правой перчатке и лежит на полочке лука над левым кулаком (покадровая привязка 0.00 vox), оба локтя естественно направлены вниз (121–135°), 0 пересечений лука и стрелы с телом (ждёт ревью)."
+                "latest_note": "1/22 ✓ — 00. idle_far v5 (Nocked Low-Ready) ОДОБРЕН пользователем! Модель обновлена до V11 с полной явной разметкой VoxelLayer (100% вокселей размечены слоями, цельный шарф OUTER_GARMENT=40 на torso, чистые плечи 40>20, пояс/колчан 50>40 — 0 клиппинга)."
               }
             }
           ],
           "progress": {
-            "approved_clips": 0,
+            "approved_clips": 1,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): 00. idle_far v5 — Nocked Low-Ready Sentinel Stance! Стрела наложена хвостовиком точно на тетиву в правой перчатке и лежит на полочке лука над левым кулаком (покадровая привязка 0.00 vox), оба локтя естественно направлены вниз (121–135°), 0 пересечений лука и стрелы с телом (ждёт ревью)."
+            "latest_note": "1/22 ✓ — 00. idle_far v5 (Nocked Low-Ready) ОДОБРЕН пользователем! Модель обновлена до V11 с полной явной разметкой VoxelLayer (100% вокселей размечены слоями, цельный шарф OUTER_GARMENT=40 на torso, чистые плечи 40>20, пояс/колчан 50>40 — 0 клиппинга)."
           }
         }
       ]
@@ -36174,5 +36210,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T01:03:06Z"
+  "generated_at": "2026-12-09T01:15:13Z"
 }
