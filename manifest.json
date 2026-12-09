@@ -2430,7 +2430,25 @@
             "arrow",
             "bow"
           ],
-          "model_critique": null,
+          "model_critique": {
+            "approved": true,
+            "user_approved": true,
+            "average_score": 10.0,
+            "scores": {},
+            "issue_counts": {
+              "critical": 0,
+              "major": 0,
+              "minor": 0
+            },
+            "summary": "HD-256 3D-модель Лучника Валариса (V10, H=202 vox, 0 пересечений между частями, 4-пальцевый обхват рукояти длинного тисового лука 1.80м + стрела с полосатым оперением) принята пользователем.",
+            "strengths": [
+              "Пропорции 1:7.5 выверены по канону и совпадают с 02_valaris_swordsman",
+              "Цельный плечевой пояс без зазоров, 0 Z-fighting (0 пересечений по всем 55 парам частей)",
+              "Анатомичный 4-пальцевый + большой палец обхват рукояти тисового лука с открытым запястьем и чистым зазором от наруча"
+            ],
+            "issues": [],
+            "inspected_views_count": 10
+          },
           "poses": {
             "weapon_type": "bow",
             "sheet": "assets/characters/03_valaris_archer/valaris_archer/poses_sheet.png",
@@ -2462,19 +2480,20 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 4273210,
-                "avg_quads": 45799
+                "bytes": 5154466,
+                "avg_quads": 57171
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
               "critique": null,
-              "vfa_bytes": 5445169,
+              "vfa_bytes": 5154466,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T00:43:21Z"
             },
             {
               "name": "idle_close",
@@ -3239,19 +3258,20 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "has_equip_slots": true,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 4273210,
-                    "avg_quads": 45799
+                    "bytes": 5154466,
+                    "avg_quads": 57171
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5445169,
+                  "vfa_bytes": 5154466,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T00:43:21Z"
                 },
                 {
                   "name": "idle_close",
@@ -3985,16 +4005,18 @@
               "progress": {
                 "approved_clips": 0,
                 "total_clips": 22,
-                "poses_approved": false
+                "poses_approved": false,
+                "latest_note": "3D-модель (V10, H=202 vox, 0 пересечений, 4-пальцевый хват тисового лука 1.80м) одобрена пользователем! Запущена фаза боевых анимаций (0/22 ✓): готов клип 00. idle_far v3 (29f seamless loop, стык 0.0000 vox / 0.00°, 0 пересечений тетивы и стрелы с телом, поза по референсу — ждёт ревью пользователя)."
               }
             }
           ],
           "progress": {
             "approved_clips": 0,
             "total_clips": 22,
-            "model_approved": false,
+            "model_approved": true,
             "poses_approved": false,
-            "portrait_approved": false
+            "portrait_approved": false,
+            "latest_note": "3D-модель (V10, H=202 vox, 0 пересечений, 4-пальцевый хват тисового лука 1.80м) одобрена пользователем! Запущена фаза боевых анимаций (0/22 ✓): готов клип 00. idle_far v3 (29f seamless loop, стык 0.0000 vox / 0.00°, 0 пересечений тетивы и стрелы с телом, поза по референсу — ждёт ревью пользователя)."
           }
         }
       ]
@@ -36152,5 +36174,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T00:28:52Z"
+  "generated_at": "2026-12-09T00:43:21Z"
 }
