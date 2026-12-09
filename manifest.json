@@ -3289,7 +3289,29 @@
               "updated_at": "2026-12-09 23:41 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
-              "note": "Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms): explosive 0.78m diagonal back-right evade dropping head 28 vox & canting the 1.80m yew warbow -60 deg (bow top -56 vox clear of slashes) while keeping the arrow live-nocked (10-vox coiled tension) -> springy two-step glide back to combat line (0 issues, 0.0000-vox seams)."
+              "note": "Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms): explosive 0.78m diagonal back-right evade dropping head 28 vox & canting the 1.80m yew warbow -60 deg (bow top -56 vox clear of slashes) while keeping the arrow live-nocked (10-vox coiled tension) -> springy two-step glide back to combat line (0 issues, 0.0000-vox seams).",
+              "critique": {
+                "clip": "dodge_evade",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (15/22 ✓): фирменный лучницкий уход с подныром и наклоном лука — Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms). Взрывной уход на 0.78 м по диагонали назад-вправо ([-58, +46]), опускание головы на 28 vox и наклон 1.80-метрового лука на -60° (верхнее плечо опускается на 56 vox ниже встречного замаха) при непрерывном удержании стрелы на тетиве с преднатягом 10 vox -> чёткая фиксация с пылью торможения и воздушными полосами -> упругий двухшаговый возврат на боевую линию. 0 замечаний аудита, 0.0000-vox швы с IDLE_CLOSE.",
+                "strengths": [
+                  "Уникальный подвижный стиль лучника-застрельщика: уход в противоположную сторону от мечника с низким приседом, боковым наклоном корпуса и диагональным наклоном длинного лука на -60° под траекторию удара",
+                  "Стрела непрерывно остаётся на тетиве (0.0000-vox привязка во всех 27 кадрах) с боевым преднатягом 10 vox — идеальная база для мгновенной контратаки в dodge_to_counter",
+                  "Чистая заземлённая камера с чётким читаемым смещением по плитке пола, пылью отталкивания/торможения и тонкими воздушными следами рывка",
+                  "Безупречный аудит (passed: True, 0 issues), 0 клиппинга со всех ракурсов и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "dodge_to_counter",
@@ -3301,28 +3323,31 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 29,
+                "frames": 35,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 15,
+                "hitstop_frame": 17,
                 "hitstop_ms": 85,
-                "end_hold_ms": 260,
+                "end_hold_ms": 420,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4664974,
-                "avg_quads": 47867
+                "bytes": 7690266,
+                "avg_quads": 67546
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 5816709,
-              "frames": 29,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_sheet.png",
+              "vfa_bytes": 7690266,
+              "frames": 35,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09 23:50 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
+              "note": "Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms): identical 0.78m low-ducking -60-deg canted-bow evade opening (f00..f09) -> instant low-crouch -34-deg canted snap-draw (38.5 vox) aimed diagonally across center line into attacker chest -> point-blank 72-vox counter arrow with twin spiral slipstream & 2 shock-rings -> agile return + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "guard_clang",
@@ -4401,7 +4426,29 @@
                   "updated_at": "2026-12-09 23:41 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
-                  "note": "Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms): explosive 0.78m diagonal back-right evade dropping head 28 vox & canting the 1.80m yew warbow -60 deg (bow top -56 vox clear of slashes) while keeping the arrow live-nocked (10-vox coiled tension) -> springy two-step glide back to combat line (0 issues, 0.0000-vox seams)."
+                  "note": "Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms): explosive 0.78m diagonal back-right evade dropping head 28 vox & canting the 1.80m yew warbow -60 deg (bow top -56 vox clear of slashes) while keeping the arrow live-nocked (10-vox coiled tension) -> springy two-step glide back to combat line (0 issues, 0.0000-vox seams).",
+                  "critique": {
+                    "clip": "dodge_evade",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (15/22 ✓): фирменный лучницкий уход с подныром и наклоном лука — Agile Low-Ducking Canted-Bow Skirmisher Slip (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=320ms). Взрывной уход на 0.78 м по диагонали назад-вправо ([-58, +46]), опускание головы на 28 vox и наклон 1.80-метрового лука на -60° (верхнее плечо опускается на 56 vox ниже встречного замаха) при непрерывном удержании стрелы на тетиве с преднатягом 10 vox -> чёткая фиксация с пылью торможения и воздушными полосами -> упругий двухшаговый возврат на боевую линию. 0 замечаний аудита, 0.0000-vox швы с IDLE_CLOSE.",
+                    "strengths": [
+                      "Уникальный подвижный стиль лучника-застрельщика: уход в противоположную сторону от мечника с низким приседом, боковым наклоном корпуса и диагональным наклоном длинного лука на -60° под траекторию удара",
+                      "Стрела непрерывно остаётся на тетиве (0.0000-vox привязка во всех 27 кадрах) с боевым преднатягом 10 vox — идеальная база для мгновенной контратаки в dodge_to_counter",
+                      "Чистая заземлённая камера с чётким читаемым смещением по плитке пола, пылью отталкивания/торможения и тонкими воздушными следами рывка",
+                      "Безупречный аудит (passed: True, 0 issues), 0 клиппинга со всех ракурсов и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "dodge_to_counter",
@@ -4413,28 +4460,31 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 29,
+                    "frames": 35,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 15,
+                    "hitstop_frame": 17,
                     "hitstop_ms": 85,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 420,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4664974,
-                    "avg_quads": 47867
+                    "bytes": 7690266,
+                    "avg_quads": 67546
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 5816709,
-                  "frames": 29,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_sheet.png",
+                  "vfa_bytes": 7690266,
+                  "frames": 35,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09 23:50 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
+                  "note": "Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms): identical 0.78m low-ducking -60-deg canted-bow evade opening (f00..f09) -> instant low-crouch -34-deg canted snap-draw (38.5 vox) aimed diagonally across center line into attacker chest -> point-blank 72-vox counter arrow with twin spiral slipstream & 2 shock-rings -> agile return + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "guard_clang",
@@ -4680,14 +4730,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 14,
+            "approved_clips": 15,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "13. attack_ranged APPROVED (14/22 ✓); 14. dodge_evade ready for review (Agile Low-Ducking Canted-Bow Skirmisher Slip, 0 issues)",
-            "label": "14/22 ✓",
-            "clips_approved": 14
+            "latest_note": "14. dodge_evade APPROVED (15/22 ✓); 15. dodge_to_counter ready for review (Low-Slip Canted Snap-Counter Shot, 0 issues)",
+            "label": "15/22 ✓",
+            "clips_approved": 15
           }
         }
       ]
