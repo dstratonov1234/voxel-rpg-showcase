@@ -2532,19 +2532,20 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 253,
                 "voxel_m": 0.0105,
-                "bytes": 3744740,
-                "avg_quads": 46558
+                "bytes": 4670462,
+                "avg_quads": 59932
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_sheet.png",
               "critique": null,
-              "vfa_bytes": 4821856,
+              "vfa_bytes": 4670462,
               "frames": 24,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T02:30:11Z"
             },
             {
               "name": "idle_broken",
@@ -3328,19 +3329,20 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "has_equip_slots": true,
+                    "palette_colors": 253,
                     "voxel_m": 0.0105,
-                    "bytes": 3744740,
-                    "avg_quads": 46558
+                    "bytes": 4670462,
+                    "avg_quads": 59932
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4821856,
+                  "vfa_bytes": 4670462,
                   "frames": 24,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T02:30:11Z"
                 },
                 {
                   "name": "idle_broken",
@@ -4042,7 +4044,7 @@
                 "approved_clips": 1,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "1/22 ✓ — 00. idle_far v5 ОДОБРЕН! Модель V11 с полной разметкой VoxelLayer + исправлен разрез колчана/стрел в vfa.py (CAPE_MANTLE=50 пропсы — колчан, ремни, все 7 стрел, кинжал и мешочек — движутся единым жёстким монолитом с поясом, 0.005 vox дрейфа)."
+                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Готов клип 01. idle_close v1 (25f seamless loop) — низкая широкая пружинистая стойка ближнего боя с поднятым на уровень груди луком, горизонтальной стрелой на линии огня (0.00 vox привязка к тетиве, 0.0000 vox дрейф колчана, 0.00 vox скольжение стоп — ждёт ревью)."
               }
             }
           ],
@@ -4052,7 +4054,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "1/22 ✓ — 00. idle_far v5 ОДОБРЕН! Модель V11 с полной разметкой VoxelLayer + исправлен разрез колчана/стрел в vfa.py (CAPE_MANTLE=50 пропсы — колчан, ремни, все 7 стрел, кинжал и мешочек — движутся единым жёстким монолитом с поясом, 0.005 vox дрейфа)."
+            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Готов клип 01. idle_close v1 (25f seamless loop) — низкая широкая пружинистая стойка ближнего боя с поднятым на уровень груди луком, горизонтальной стрелой на линии огня (0.00 vox привязка к тетиве, 0.0000 vox дрейф колчана, 0.00 vox скольжение стоп — ждёт ревью)."
           }
         }
       ]
@@ -36210,5 +36212,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T01:27:02Z"
+  "generated_at": "2026-12-09T02:30:11Z"
 }
