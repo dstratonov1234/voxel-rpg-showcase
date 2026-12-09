@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T04:49:37Z",
-  "latest_note": "iter 155: full engine & solver audit fixes (mesher VoxelLayer priority, XPBD cylindrical cloth, palm shield_mount, Cine Cam loop seam) + recompiled 03_valaris_archer idle_far & idle_close",
+  "updated_at": "2026-12-09T05:02:27Z",
+  "latest_note": "iter 156: fix auto_shade/paint VoxelLayer preservation in sculpt.py + 03_valaris_archer V13 scarf outer envelope (0 tunic bleed-through on back/front/shoulders)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -2462,21 +2462,21 @@
             "vfa_meta": {
               "format": "VFA2",
               "frames": 5,
-              "fps": 2,
+              "fps": 24,
               "loop": false,
               "hitstop_frame": -1,
               "hitstop_ms": 0,
-              "end_hold_ms": 0,
+              "end_hold_ms": 260,
               "has_ao": true,
               "has_edge_convex": true,
               "has_equip_slots": true,
               "centered_xy": true,
               "palette_colors": 254,
               "voxel_m": 0.0105,
-              "bytes": 1147167,
-              "avg_quads": 70719
+              "bytes": 1042210,
+              "avg_quads": 64530
             },
-            "vfa_bytes": 1147167,
+            "vfa_bytes": 1042210,
             "frames": 5,
             "updated_at": "2026-12-09T02:57:23Z"
           },
@@ -2501,10 +2501,10 @@
                 "has_edge_convex": true,
                 "has_equip_slots": true,
                 "centered_xy": true,
-                "palette_colors": 254,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5683227,
-                "avg_quads": 62986
+                "bytes": 5265822,
+                "avg_quads": 58368
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -2555,8 +2555,8 @@
                 "centered_xy": true,
                 "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5352597,
-                "avg_quads": 69094
+                "bytes": 4887826,
+                "avg_quads": 63111
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
@@ -3279,21 +3279,21 @@
                 "vfa_meta": {
                   "format": "VFA2",
                   "frames": 5,
-                  "fps": 2,
+                  "fps": 24,
                   "loop": false,
                   "hitstop_frame": -1,
                   "hitstop_ms": 0,
-                  "end_hold_ms": 0,
+                  "end_hold_ms": 260,
                   "has_ao": true,
                   "has_edge_convex": true,
                   "has_equip_slots": true,
                   "centered_xy": true,
                   "palette_colors": 254,
                   "voxel_m": 0.0105,
-                  "bytes": 1147167,
-                  "avg_quads": 70719
+                  "bytes": 1042210,
+                  "avg_quads": 64530
                 },
-                "vfa_bytes": 1147167,
+                "vfa_bytes": 1042210,
                 "frames": 5,
                 "updated_at": "2026-12-09T02:57:23Z"
               },
@@ -3318,10 +3318,10 @@
                     "has_edge_convex": true,
                     "has_equip_slots": true,
                     "centered_xy": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5683227,
-                    "avg_quads": 62986
+                    "bytes": 5265822,
+                    "avg_quads": 58368
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -3372,8 +3372,8 @@
                     "centered_xy": true,
                     "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5352597,
-                    "avg_quads": 69094
+                    "bytes": 4887826,
+                    "avg_quads": 63111
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
