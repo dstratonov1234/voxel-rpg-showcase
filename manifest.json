@@ -2615,7 +2615,25 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 02. idle_broken (v4: глубокий наклон корпуса 51° и присед z=73.5, упор согнутой правой рукой 107°→122° на воткнутую в камень стрелу с 0.00000-vox фиксацией наконечника, свободное гравитационное свисание туники/юбки без обтягивания и 0 клиппинга) принята пользователем.",
+                "strengths": [
+                  "Глубокий уставший наклон (51°) и присед (колени 96°–105°), опорная правая рука на стреле остаётся согнутой на всём цикле (107°→122°)",
+                  "Стальной наконечник стрелы зафиксирован на камне с точностью 0.00000 вокс, левый лук свободно свисает с 0 клиппинга",
+                  "Физичное гравитационное свисание замкнутой туники/юбки с раскрытием складок ([rest_l, rest_hi]) и исправленное удержание бёдер без деформации колена"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 5982426,
               "frames": 28,
               "has_equip_slots": true,
@@ -2641,19 +2659,22 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 3230721,
-                "avg_quads": 48165
+                "bytes": 4003636,
+                "avg_quads": 61953,
+                "has_equip_slots": true
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_sheet.png",
               "critique": null,
-              "vfa_bytes": 4182708,
+              "vfa_bytes": 4003636,
               "frames": 20,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T06:34:11Z",
+              "glide_per_loop_z": 1.44,
+              "note": "v1: боевой бег лучника 21f (1.44 м/цикл, 0.00-vox скольжение стоп, диагональный хват 1.8м лука, свободный мах правой со стрелой мимо колчана, 0 клипинга)"
             },
             {
               "name": "approach_attack",
@@ -3454,7 +3475,25 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 02. idle_broken (v4: глубокий наклон корпуса 51° и присед z=73.5, упор согнутой правой рукой 107°→122° на воткнутую в камень стрелу с 0.00000-vox фиксацией наконечника, свободное гравитационное свисание туники/юбки без обтягивания и 0 клиппинга) принята пользователем.",
+                    "strengths": [
+                      "Глубокий уставший наклон (51°) и присед (колени 96°–105°), опорная правая рука на стреле остаётся согнутой на всём цикле (107°→122°)",
+                      "Стальной наконечник стрелы зафиксирован на камне с точностью 0.00000 вокс, левый лук свободно свисает с 0 клиппинга",
+                      "Физичное гравитационное свисание замкнутой туники/юбки с раскрытием складок ([rest_l, rest_hi]) и исправленное удержание бёдер без деформации колена"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 5982426,
                   "frames": 28,
                   "has_equip_slots": true,
@@ -3480,19 +3519,22 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 3230721,
-                    "avg_quads": 48165
+                    "bytes": 4003636,
+                    "avg_quads": 61953,
+                    "has_equip_slots": true
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4182708,
+                  "vfa_bytes": 4003636,
                   "frames": 20,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T06:34:11Z",
+                  "glide_per_loop_z": 1.44,
+                  "note": "v1: боевой бег лучника 21f (1.44 м/цикл, 0.00-vox скольжение стоп, диагональный хват 1.8м лука, свободный мах правой со стрелой мимо колчана, 0 клипинга)"
                 },
                 {
                   "name": "approach_attack",
