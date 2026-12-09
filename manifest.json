@@ -3093,29 +3093,29 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 35,
+                "frames": 37,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 24,
                 "hitstop_ms": 95,
-                "end_hold_ms": 260,
+                "end_hold_ms": 650,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7517935,
-                "avg_quads": 66014
+                "bytes": 7907708,
+                "avg_quads": 65775
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_sheet.png",
-              "vfa_bytes": 7517935,
-              "frames": 35,
+              "vfa_bytes": 7907708,
+              "frames": 37,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T21:59:21Z",
-              "note": "iter 179 — Valaris Horizontal Triple Fan-Volley (35f, hitstop=24): flat horizontal eagle-wing bow with Arrow #1 pinned on grip while right hand snatches 2 extra arrows from hollow hip quiver -> 3 full-scale war arrows fanned (-13°/0°/+13°) cleanly atop the horizontal bow to 35.5-vox draw -> simultaneous 3-arrow diverging fan-spread slicing through a wide horizontal crescent wind-gust arc & triple continuous slipstreams -> honest quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+              "updated_at": "2026-12-09T22:53:15Z",
+              "note": "iter 180 — Valaris Horizontal Triple Fan-Volley v5 (37f, hitstop=24, end_hold=650ms): zero-teleport Arrow #1 stays continuously pinned on rolling bow from f01 while empty right hand snatches 2 clearly fanned extra arrows from hip quiver (f04-f05) -> 1+2=3 horizontal fan draw (35.5 vox) -> simultaneous 3-arrow release + crescent wind-gust -> poised IDLE_CLOSE settle & clear end hold; 0.0000-vox seams, 0 audit issues."
             },
             {
               "name": "crit",
@@ -4130,29 +4130,29 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 35,
+                    "frames": 37,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 24,
                     "hitstop_ms": 95,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 650,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7517935,
-                    "avg_quads": 66014
+                    "bytes": 7907708,
+                    "avg_quads": 65775
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_sheet.png",
-                  "vfa_bytes": 7517935,
-                  "frames": 35,
+                  "vfa_bytes": 7907708,
+                  "frames": 37,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T21:59:21Z",
-                  "note": "iter 179 — Valaris Horizontal Triple Fan-Volley (35f, hitstop=24): flat horizontal eagle-wing bow with Arrow #1 pinned on grip while right hand snatches 2 extra arrows from hollow hip quiver -> 3 full-scale war arrows fanned (-13°/0°/+13°) cleanly atop the horizontal bow to 35.5-vox draw -> simultaneous 3-arrow diverging fan-spread slicing through a wide horizontal crescent wind-gust arc & triple continuous slipstreams -> honest quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+                  "updated_at": "2026-12-09T22:53:15Z",
+                  "note": "iter 180 — Valaris Horizontal Triple Fan-Volley v5 (37f, hitstop=24, end_hold=650ms): zero-teleport Arrow #1 stays continuously pinned on rolling bow from f01 while empty right hand snatches 2 clearly fanned extra arrows from hip quiver (f04-f05) -> 1+2=3 horizontal fan draw (35.5 vox) -> simultaneous 3-arrow release + crescent wind-gust -> poised IDLE_CLOSE settle & clear end hold; 0.0000-vox seams, 0 audit issues."
                 },
                 {
                   "name": "crit",
@@ -4535,7 +4535,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "11/22 ✓ (00. idle_far .. 10. attack_heavy_smash ОДОБРЕНЫ — ровно половина набора!). Готов 11. skill: фирменный горизонтальный тройной веерный залп (35f, hitstop f24) — переворот лука в горизонталь, честный добор 2 дополнительных стрел из колчана, натяг всех 3 стрел веером (-13°/0°/+13°) на горизонтальном луке и одновременный залп сквозь широкий серп ветра.",
+            "latest_note": "11/22 ✓ (00. idle_far .. 10. attack_heavy_smash ОДОБРЕНЫ). Обновлён 11. skill v5 (37f, hitstop f24, пауза 650 мс в финале): первая стрела с f01 остаётся непрерывно на рукояти лука без телепорта, пустая правая рука одним движением добирает 2 доп. стрелы из колчана (1+2=3) -> горизонтальный тройной веерный залп -> спокойный возврат и пауза в IDLE_CLOSE.",
             "label": "11/22 ✓",
             "clips_approved": 11
           }
