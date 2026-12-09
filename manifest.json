@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T07:30:29Z",
+  "updated_at": "2026-12-09T08:08:17Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2722,7 +2722,25 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 04. approach_attack (v1: торможение с разбега на левую ногу, разворот в боковую лучную стойку, живое V-натяжение тетивы с изгибом плеч лука bow_draw_vox=35, выпуск полноразмерной боевой стрелы на f12 с отскоком тетивы и дозарядка из поясного колчана в IDLE_CLOSE) принята пользователем.",
+                "strengths": [
+                  "Точные 0.0000-vox стыки с approach_run f00 и IDLE_CLOSE (dy=-60 vox) при 0 пересечений и passed=True",
+                  "Физическое V-натяжение тетивы и изгиб деревянных плеч лука с 0.00-vox фиксацией хвостовика на тетиве и полке лука",
+                  "Выпуск боевой стрелы Валариса с полосатым гусиным оперением и естественная дозарядка свежей стрелы строго по оси полого поясного колчана"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              },
               "vfa_bytes": 6037903,
               "frames": 29,
               "has_equip_slots": true,
@@ -2743,7 +2761,7 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -2752,19 +2770,25 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 3016090,
-                "avg_quads": 47235
+                "bytes": 5298181,
+                "avg_quads": 65404
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_sheet.png",
               "critique": null,
-              "vfa_bytes": 3862220,
-              "frames": 19,
+              "vfa_bytes": 5298181,
+              "frames": 25,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T08:08:17Z",
+              "root_delta": [
+                0.861,
+                0.168
+              ],
+              "note": "v1: 2-тактный фланговый обходной шаг лучника (25f, dx=+82 vox / 0.86м, dy=-16 vox) с удержанием цели взглядом и стрелой на тетиве, лёгким преднатягом тетивы bow_draw_vox=5.5, 0.00 скольжения стоп и 0.0000-vox стыками с IDLE_CLOSE (passed=True)"
             },
             {
               "name": "retreat_backstep",
@@ -3606,7 +3630,25 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 04. approach_attack (v1: торможение с разбега на левую ногу, разворот в боковую лучную стойку, живое V-натяжение тетивы с изгибом плеч лука bow_draw_vox=35, выпуск полноразмерной боевой стрелы на f12 с отскоком тетивы и дозарядка из поясного колчана в IDLE_CLOSE) принята пользователем.",
+                    "strengths": [
+                      "Точные 0.0000-vox стыки с approach_run f00 и IDLE_CLOSE (dy=-60 vox) при 0 пересечений и passed=True",
+                      "Физическое V-натяжение тетивы и изгиб деревянных плеч лука с 0.00-vox фиксацией хвостовика на тетиве и полке лука",
+                      "Выпуск боевой стрелы Валариса с полосатым гусиным оперением и естественная дозарядка свежей стрелы строго по оси полого поясного колчана"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  },
                   "vfa_bytes": 6037903,
                   "frames": 29,
                   "has_equip_slots": true,
@@ -3627,7 +3669,7 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -3636,19 +3678,25 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "has_equip_slots": true,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 3016090,
-                    "avg_quads": 47235
+                    "bytes": 5298181,
+                    "avg_quads": 65404
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 3862220,
-                  "frames": 19,
+                  "vfa_bytes": 5298181,
+                  "frames": 25,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T08:08:17Z",
+                  "root_delta": [
+                    0.861,
+                    0.168
+                  ],
+                  "note": "v1: 2-тактный фланговый обходной шаг лучника (25f, dx=+82 vox / 0.86м, dy=-16 vox) с удержанием цели взглядом и стрелой на тетиве, лёгким преднатягом тетивы bow_draw_vox=5.5, 0.00 скольжения стоп и 0.0000-vox стыками с IDLE_CLOSE (passed=True)"
                 },
                 {
                   "name": "retreat_backstep",
@@ -4224,13 +4272,13 @@
             }
           ],
           "progress": {
-            "approved_clips": 4,
+            "approved_clips": 5,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "4/22 ✓ (00. idle_far, 01. idle_close, 02. idle_broken, 03. approach_run ОДОБРЕНЫ). Готов 04. approach_attack: торможение с разбега, живое V-натяжение тетивы с изгибом лука, выпуск боевой стрелы на f12 с отскоком тетивы и дозарядка из поясного колчана в IDLE_CLOSE.",
-            "label": "4/22 ✓"
+            "latest_note": "5/22 ✓ (00. idle_far, 01. idle_close, 02. idle_broken, 03. approach_run, 04. approach_attack ОДОБРЕНЫ). Готов 05. reposition_step: 2-тактный фланговый шаг лучника (0.86м вбок, 25f) с удержанием прицела, лёгким преднатягом тетивы и 0.00 скольжения стоп.",
+            "label": "5/22 ✓"
           }
         }
       ]
