@@ -2609,18 +2609,18 @@
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6000586,
-                "avg_quads": 65900
+                "bytes": 5982426,
+                "avg_quads": 65701
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_sheet.png",
               "critique": null,
-              "vfa_bytes": 6000586,
+              "vfa_bytes": 5982426,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T06:01:15Z",
-              "note": "v3: глубокий наклон (51°) и присед (z=73.5), опорная рука на стреле согнута 107°→122° на всём цикле, 0.00000-vox фиксация наконечника, 0 клипинга"
+              "updated_at": "2026-12-09T06:12:56Z",
+              "note": "v4: глубокий наклон (51°) и присед (z=73.5), согнутая рука на стреле (107°→122°), свободное гравитационное свисание юбки без обтягивания, 0 клипинга"
             },
             {
               "name": "approach_run",
@@ -3448,18 +3448,18 @@
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6000586,
-                    "avg_quads": 65900
+                    "bytes": 5982426,
+                    "avg_quads": 65701
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 6000586,
+                  "vfa_bytes": 5982426,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T06:01:15Z",
-                  "note": "v3: глубокий наклон (51°) и присед (z=73.5), опорная рука на стреле согнута 107°→122° на всём цикле, 0.00000-vox фиксация наконечника, 0 клипинга"
+                  "updated_at": "2026-12-09T06:12:56Z",
+                  "note": "v4: глубокий наклон (51°) и присед (z=73.5), согнутая рука на стреле (107°→122°), свободное гравитационное свисание юбки без обтягивания, 0 клипинга"
                 },
                 {
                   "name": "approach_run",
