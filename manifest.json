@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T15:48:55Z",
+  "updated_at": "2026-12-09T15:56:43Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2830,22 +2830,22 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 8933391,
-                "avg_quads": 67545
+                "bytes": 8925874,
+                "avg_quads": 67393
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
               "critique": null,
-              "vfa_bytes": 8933391,
+              "vfa_bytes": 8925874,
               "frames": 41,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T15:48:55Z",
+              "updated_at": "2026-12-09T15:56:43Z",
               "root_delta": [
                 0.0,
                 -2.65
               ],
-              "note": "v5 Monster Hunter Wilds Low Hunter Back-Vault & Skid-Catch (41f, 2.65m): researched AAA archer disengage references (MH Wilds Bow Discerning Dodge / Charging Sidestep + Hanzo Lunge). Single flat low-skimming backward vault facing the threat (0 goofy turn-away, 0 Swordsman double-hop), forward-pitched predatory torso, longbow swept into a sleek longitudinal low-horizontal wing, dynamic air tuck -> landing reach, deep crouched skid-catch with forward dust plume & smooth upright re-nock into IDLE_FAR (0.0000-vox seams, 0 audit issues)."
+              "note": "v6 MH Wilds Low Hunter Back-Vault & Natural Open Arm Biomechanics (41f, 2.65m): fixed pinched ~80 deg elbows caused by +38 deg forward shoulder translation — both arms now hold natural open athletic angles (114-134 deg across all 41f) with tucked non-flared elbows: long extended left bow arm slicing the horizontal longbow wing downrange + true counterweight right-arm swing (back behind hip in launch/flight -> down-forward past thigh on crouched landing catch -> smooth re-nock into IDLE_FAR; 0.0000-vox seams, 0 audit issues)."
             },
             {
               "name": "attack_1",
@@ -3762,22 +3762,22 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 8933391,
-                    "avg_quads": 67545
+                    "bytes": 8925874,
+                    "avg_quads": 67393
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 8933391,
+                  "vfa_bytes": 8925874,
                   "frames": 41,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T15:48:55Z",
+                  "updated_at": "2026-12-09T15:56:43Z",
                   "root_delta": [
                     0.0,
                     -2.65
                   ],
-                  "note": "v5 Monster Hunter Wilds Low Hunter Back-Vault & Skid-Catch (41f, 2.65m): researched AAA archer disengage references (MH Wilds Bow Discerning Dodge / Charging Sidestep + Hanzo Lunge). Single flat low-skimming backward vault facing the threat (0 goofy turn-away, 0 Swordsman double-hop), forward-pitched predatory torso, longbow swept into a sleek longitudinal low-horizontal wing, dynamic air tuck -> landing reach, deep crouched skid-catch with forward dust plume & smooth upright re-nock into IDLE_FAR (0.0000-vox seams, 0 audit issues)."
+                  "note": "v6 MH Wilds Low Hunter Back-Vault & Natural Open Arm Biomechanics (41f, 2.65m): fixed pinched ~80 deg elbows caused by +38 deg forward shoulder translation — both arms now hold natural open athletic angles (114-134 deg across all 41f) with tucked non-flared elbows: long extended left bow arm slicing the horizontal longbow wing downrange + true counterweight right-arm swing (back behind hip in launch/flight -> down-forward past thigh on crouched landing catch -> smooth re-nock into IDLE_FAR; 0.0000-vox seams, 0 audit issues)."
                 },
                 {
                   "name": "attack_1",
