@@ -3059,7 +3059,29 @@
               "frames": 43,
               "has_equip_slots": true,
               "updated_at": "2026-12-09T21:46:25Z",
-              "note": "iter 178 — Valaris Heavy Siege Armor-Piercer v4 (43f, hitstop=28): extended 1.17s two-stage muscular overdraw haul to absolute maximum 46.5-vox D-flex with trembling strain hold & converging air drafts -> explosive 74-vox siege war arrow slicing through sculpted continuous 3D Mach bow-shock cone, twisting double-helix airflow vortex & 3 pierced supersonic pressure rings; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+              "note": "iter 178 — Valaris Heavy Siege Armor-Piercer v4 (43f, hitstop=28): extended 1.17s two-stage muscular overdraw haul to absolute maximum 46.5-vox D-flex with trembling strain hold & converging air drafts -> explosive 74-vox siege war arrow slicing through sculpted continuous 3D Mach bow-shock cone, twisting double-helix airflow vortex & 3 pierced supersonic pressure rings; 0.0000-vox IDLE_CLOSE seams, 0 audit issues.",
+              "critique": {
+                "clip": "attack_heavy_smash",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (11/22 ✓): тяжёлый бронебойный осадный выстрел лучника Валариса (43f, hitstop=f28) — долгий двухэтапный силовой перенатяг 1.17 с до абсолютного максимума 46.5 vox с контр-отклоном корпуса, дрожью напряжения и стягивающимся воздухом -> мощный выпуск тяжёлой 74-vox стрелы сквозь сплошной 3D-конус потока воздуха, двойную спираль вихря и 3 пробиваемых кольца давления -> честный добор из колчана. 0 замечаний аудита и 0.0000-vox швы с IDLE_CLOSE.",
+                "strengths": [
+                  "Долгий выразительный 28-кадровый силовой натяг (1.17 с) с вколачиванием передней стопы, глубокой стойкой, контр-отклоном корпуса и предельным перенатягом 46.5 vox с мышечной дрожью",
+                  "Выразительный сплошной 3D-поток воздуха вокруг летящей тяжёлой стрелы: ударный конус от наконечника, двойная спираль воздушного вихря и 3 пробиваемых кольца давления в суровой средневековой палитре",
+                  "Мощная отдача с резким ходом тетивы (-7.0/+4.2/-2.2/+1.0), подбросом руки с луком, пылевым выбросом из-под обеих стоп и честным добором следующей стрелы из полого колчана",
+                  "Безупречный аудит (passed: True, 0 issues) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "skill",
@@ -3075,24 +3097,25 @@
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 24,
-                "hitstop_ms": 85,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 254,
+                "has_equip_slots": true,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5539118,
-                "avg_quads": 47225
+                "bytes": 7517935,
+                "avg_quads": 66014
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 6926467,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_sheet.png",
+              "vfa_bytes": 7517935,
               "frames": 35,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T21:59:21Z",
+              "note": "iter 179 — Valaris Horizontal Triple Fan-Volley (35f, hitstop=24): flat horizontal eagle-wing bow with Arrow #1 pinned on grip while right hand snatches 2 extra arrows from hollow hip quiver -> 3 full-scale war arrows fanned (-13°/0°/+13°) cleanly atop the horizontal bow to 35.5-vox draw -> simultaneous 3-arrow diverging fan-spread slicing through a wide horizontal crescent wind-gust arc & triple continuous slipstreams -> honest quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
             },
             {
               "name": "crit",
@@ -4073,7 +4096,29 @@
                   "frames": 43,
                   "has_equip_slots": true,
                   "updated_at": "2026-12-09T21:46:25Z",
-                  "note": "iter 178 — Valaris Heavy Siege Armor-Piercer v4 (43f, hitstop=28): extended 1.17s two-stage muscular overdraw haul to absolute maximum 46.5-vox D-flex with trembling strain hold & converging air drafts -> explosive 74-vox siege war arrow slicing through sculpted continuous 3D Mach bow-shock cone, twisting double-helix airflow vortex & 3 pierced supersonic pressure rings; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
+                  "note": "iter 178 — Valaris Heavy Siege Armor-Piercer v4 (43f, hitstop=28): extended 1.17s two-stage muscular overdraw haul to absolute maximum 46.5-vox D-flex with trembling strain hold & converging air drafts -> explosive 74-vox siege war arrow slicing through sculpted continuous 3D Mach bow-shock cone, twisting double-helix airflow vortex & 3 pierced supersonic pressure rings; 0.0000-vox IDLE_CLOSE seams, 0 audit issues.",
+                  "critique": {
+                    "clip": "attack_heavy_smash",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (11/22 ✓): тяжёлый бронебойный осадный выстрел лучника Валариса (43f, hitstop=f28) — долгий двухэтапный силовой перенатяг 1.17 с до абсолютного максимума 46.5 vox с контр-отклоном корпуса, дрожью напряжения и стягивающимся воздухом -> мощный выпуск тяжёлой 74-vox стрелы сквозь сплошной 3D-конус потока воздуха, двойную спираль вихря и 3 пробиваемых кольца давления -> честный добор из колчана. 0 замечаний аудита и 0.0000-vox швы с IDLE_CLOSE.",
+                    "strengths": [
+                      "Долгий выразительный 28-кадровый силовой натяг (1.17 с) с вколачиванием передней стопы, глубокой стойкой, контр-отклоном корпуса и предельным перенатягом 46.5 vox с мышечной дрожью",
+                      "Выразительный сплошной 3D-поток воздуха вокруг летящей тяжёлой стрелы: ударный конус от наконечника, двойная спираль воздушного вихря и 3 пробиваемых кольца давления в суровой средневековой палитре",
+                      "Мощная отдача с резким ходом тетивы (-7.0/+4.2/-2.2/+1.0), подбросом руки с луком, пылевым выбросом из-под обеих стоп и честным добором следующей стрелы из полого колчана",
+                      "Безупречный аудит (passed: True, 0 issues) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "skill",
@@ -4089,24 +4134,25 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 24,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 254,
+                    "has_equip_slots": true,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5539118,
-                    "avg_quads": 47225
+                    "bytes": 7517935,
+                    "avg_quads": 66014
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 6926467,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_sheet.png",
+                  "vfa_bytes": 7517935,
                   "frames": 35,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T21:59:21Z",
+                  "note": "iter 179 — Valaris Horizontal Triple Fan-Volley (35f, hitstop=24): flat horizontal eagle-wing bow with Arrow #1 pinned on grip while right hand snatches 2 extra arrows from hollow hip quiver -> 3 full-scale war arrows fanned (-13°/0°/+13°) cleanly atop the horizontal bow to 35.5-vox draw -> simultaneous 3-arrow diverging fan-spread slicing through a wide horizontal crescent wind-gust arc & triple continuous slipstreams -> honest quiver reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
                 },
                 {
                   "name": "crit",
@@ -4484,14 +4530,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 10,
+            "approved_clips": 11,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "10/22 ✓ (00. idle_far .. 09. attack_3_combo ОДОБРЕНЫ). Обновлён 10. attack_heavy_smash v4 (43f, hitstop f28): долгий силовой перенатяг 1.17 с до абсолютного максимума 46.5 vox с дрожью напряжения и стягивающимся потоком воздуха -> мощный выпуск тяжёлой 74-vox стрелы сквозь сплошной 3D-конус потока воздуха, двойную спираль вихря и 3 пробиваемых кольца давления.",
-            "label": "10/22 ✓",
-            "clips_approved": 10
+            "latest_note": "11/22 ✓ (00. idle_far .. 10. attack_heavy_smash ОДОБРЕНЫ — ровно половина набора!). Готов 11. skill: фирменный горизонтальный тройной веерный залп (35f, hitstop f24) — переворот лука в горизонталь, честный добор 2 дополнительных стрел из колчана, натяг всех 3 стрел веером (-13°/0°/+13°) на горизонтальном луке и одновременный залп сквозь широкий серп ветра.",
+            "label": "11/22 ✓",
+            "clips_approved": 11
           }
         }
       ]
