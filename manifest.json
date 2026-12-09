@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T05:16:08Z",
-  "latest_note": "iter 157: universal VFA physical over-shoulder mantle draping (drape_mantle_over_arms) + 03_valaris_archer V14 gravity-draped charcoal shoulder cowl (0 arm cutting, 0 overlap)",
+  "updated_at": "2026-12-09T05:23:41Z",
+  "latest_note": "iter 158: 03_valaris_archer V15 physically grounded 2-strap right-hip quiver (plumb gravity hang, snug against skirt, 0 air gap, 0 inverted-pendulum tilt)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -2473,10 +2473,10 @@
               "centered_xy": true,
               "palette_colors": 254,
               "voxel_m": 0.0105,
-              "bytes": 1038760,
-              "avg_quads": 64040
+              "bytes": 1004184,
+              "avg_quads": 62142
             },
-            "vfa_bytes": 1038760,
+            "vfa_bytes": 1004184,
             "frames": 5,
             "updated_at": "2026-12-09T02:57:23Z"
           },
@@ -2501,10 +2501,10 @@
                 "has_edge_convex": true,
                 "has_equip_slots": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5230692,
-                "avg_quads": 57920
+                "bytes": 5069462,
+                "avg_quads": 56215
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -2553,10 +2553,10 @@
                 "has_edge_convex": true,
                 "has_equip_slots": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 4841077,
-                "avg_quads": 62453
+                "bytes": 4700086,
+                "avg_quads": 60830
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
@@ -3290,10 +3290,10 @@
                   "centered_xy": true,
                   "palette_colors": 254,
                   "voxel_m": 0.0105,
-                  "bytes": 1038760,
-                  "avg_quads": 64040
+                  "bytes": 1004184,
+                  "avg_quads": 62142
                 },
-                "vfa_bytes": 1038760,
+                "vfa_bytes": 1004184,
                 "frames": 5,
                 "updated_at": "2026-12-09T02:57:23Z"
               },
@@ -3318,10 +3318,10 @@
                     "has_edge_convex": true,
                     "has_equip_slots": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5230692,
-                    "avg_quads": 57920
+                    "bytes": 5069462,
+                    "avg_quads": 56215
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -3370,10 +3370,10 @@
                     "has_edge_convex": true,
                     "has_equip_slots": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 4841077,
-                    "avg_quads": 62453
+                    "bytes": 4700086,
+                    "avg_quads": 60830
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
