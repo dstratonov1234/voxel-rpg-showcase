@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T15:56:43Z",
+  "updated_at": "2026-12-09T16:02:56Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2836,7 +2836,14 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
-              "critique": null,
+              "critique": {
+                "clip": "retreat_backstep",
+                "character": "03_valaris_archer",
+                "user_approved": true,
+                "approved_at": "2026-12-09T15:59:34Z",
+                "version": "v6",
+                "summary": "MH Wilds Low Hunter Back-Vault & Skid-Catch (41f, 2.65m) with natural open arm/elbow biomechanics (114-134 deg), longitudinal horizontal bow wing, dynamic air tuck -> reach, deep crouched skid-catch & smooth re-nock into IDLE_FAR."
+              },
               "vfa_bytes": 8925874,
               "frames": 41,
               "has_equip_slots": true,
@@ -2860,25 +2867,27 @@
                 "frames": 25,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 11,
+                "hitstop_frame": 10,
                 "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3983800,
-                "avg_quads": 47564
+                "bytes": 5126018,
+                "avg_quads": 62998
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_sheet.png",
               "critique": null,
-              "vfa_bytes": 4929480,
+              "vfa_bytes": 5126018,
               "frames": 25,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T16:02:56Z",
+              "note": "v1 Valaris Warbow Point-Blank Snap-Draw & Loose (25f, hitstop=10): authentic close-combat warbow shot — bolted rear anchor + crisp front-boot brace step, side-on -57 deg torso coil with live 36.5-vox bowstring V-draw & flexed yew limbs (0.0000-vox nock lock), hitstop release with full-scale flying Valaris war arrow, damped elastic bowstring twang (-4.2/+2.3/-1.1/+0.4/0) & back-tension recoil, fast hollow-quiver reload & smooth re-nock into IDLE_CLOSE (0.0000-vox seams, 0 audit issues)."
             },
             {
               "name": "attack_2_followup",
@@ -3768,7 +3777,14 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "clip": "retreat_backstep",
+                    "character": "03_valaris_archer",
+                    "user_approved": true,
+                    "approved_at": "2026-12-09T15:59:34Z",
+                    "version": "v6",
+                    "summary": "MH Wilds Low Hunter Back-Vault & Skid-Catch (41f, 2.65m) with natural open arm/elbow biomechanics (114-134 deg), longitudinal horizontal bow wing, dynamic air tuck -> reach, deep crouched skid-catch & smooth re-nock into IDLE_FAR."
+                  },
                   "vfa_bytes": 8925874,
                   "frames": 41,
                   "has_equip_slots": true,
@@ -3792,25 +3808,27 @@
                     "frames": 25,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 11,
+                    "hitstop_frame": 10,
                     "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3983800,
-                    "avg_quads": 47564
+                    "bytes": 5126018,
+                    "avg_quads": 62998
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4929480,
+                  "vfa_bytes": 5126018,
                   "frames": 25,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T16:02:56Z",
+                  "note": "v1 Valaris Warbow Point-Blank Snap-Draw & Loose (25f, hitstop=10): authentic close-combat warbow shot — bolted rear anchor + crisp front-boot brace step, side-on -57 deg torso coil with live 36.5-vox bowstring V-draw & flexed yew limbs (0.0000-vox nock lock), hitstop release with full-scale flying Valaris war arrow, damped elastic bowstring twang (-4.2/+2.3/-1.1/+0.4/0) & back-tension recoil, fast hollow-quiver reload & smooth re-nock into IDLE_CLOSE (0.0000-vox seams, 0 audit issues)."
                 },
                 {
                   "name": "attack_2_followup",
