@@ -3115,7 +3115,29 @@
               "frames": 39,
               "has_equip_slots": true,
               "updated_at": "2026-12-09T23:04:41Z",
-              "note": "iter 181 — Valaris Horizontal Triple Fan-Volley v6 (39f, hitstop=26, end_hold=650ms): zero-teleport 1+2 arrow load -> deep wide crouch (pel_z=67.5), hips shifted back (+1.5) & dramatic backward torso lean (-5.5° pitch / -11° roll) hauling 3 fanned war arrows to massive 43.0-vox horizontal D-curve with strain tremor -> explosive upward spring & simultaneous (-14.5°/0°/+14.5°) triple release through crescent wind-gust; 0.0000-vox seams, 0 audit issues."
+              "note": "iter 181 — Valaris Horizontal Triple Fan-Volley v6 (39f, hitstop=26, end_hold=650ms): zero-teleport 1+2 arrow load -> deep wide crouch (pel_z=67.5), hips shifted back (+1.5) & dramatic backward torso lean (-5.5° pitch / -11° roll) hauling 3 fanned war arrows to massive 43.0-vox horizontal D-curve with strain tremor -> explosive upward spring & simultaneous (-14.5°/0°/+14.5°) triple release through crescent wind-gust; 0.0000-vox seams, 0 audit issues.",
+              "critique": {
+                "clip": "skill",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (12/22 ✓): фирменный скилл лучника Валариса — горизонтальный тройной веерный залп (39f, hitstop=f26, end_hold=650ms). Первая стрела без телепорта остаётся на луке пока правая рука добирает 2 доп. стрелы из полого колчана (1+2=3), глубокий силовой присед (pel_z=67.5) с выраженной оттяжкой таза и корпуса назад под нагрузкой 3 стрел до перенатяга 43.0 vox с дрожью напряжения -> пружинный залп 3 стрелами веером сквозь широкий воздушный серп -> честная перезарядка. 0 замечаний аудита и 0.0000-vox швы с IDLE_CLOSE.",
+                "strengths": [
+                  "Честная механика добора 1+2=3: первая стрела непрерывно остаётся на рукояти лука с f01 (без телепорта), пустая правая рука вытягивает из полого колчана 2 веерно раскрытые дополнительные стрелы и добавляет их на горизонтальный лук",
+                  "Выразительная силовая биомеханика тройного натяга: глубокий широкий присед (pel_z=67.5), смещение центра тяжести на заднюю опорную ногу, сильный отклон корпуса назад и глубокий D-изгиб горизонтального лука до 43.0 vox с мышечной дрожью",
+                  "Одновременный разлёт всех 3 полноразмерных боевых стрел Валариса веером (-14.5°/0°/+14.5°) сквозь широкий горизонтальный воздушный серп и тройные спиральные шлейфы",
+                  "Безупречный аудит (passed: True, 0 issues), чёткая пауза в финале (650 мс) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "crit",
@@ -3127,28 +3149,31 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 39,
+                "frames": 43,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 24,
-                "hitstop_ms": 95,
-                "end_hold_ms": 260,
+                "hitstop_frame": 28,
+                "hitstop_ms": 85,
+                "end_hold_ms": 550,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6855719,
-                "avg_quads": 54914
+                "bytes": 9118896,
+                "avg_quads": 65548
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_sheet.png",
-              "critique": null,
-              "vfa_bytes": 8351395,
-              "frames": 39,
+              "vfa_bytes": 9118896,
+              "frames": 43,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09 23:19 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
+              "note": "Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms): decisive drop onto right knee with vertical 90-deg front shin (0.00 floor pen), ice-cold 45.5-vox warbow draw with converging silver wind-ribbons & bodkin glint, explosive 78-vox Execution Arrow + piercing lance & 4 supersonic shock-rings, rise + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "attack_ranged",
@@ -4152,7 +4177,29 @@
                   "frames": 39,
                   "has_equip_slots": true,
                   "updated_at": "2026-12-09T23:04:41Z",
-                  "note": "iter 181 — Valaris Horizontal Triple Fan-Volley v6 (39f, hitstop=26, end_hold=650ms): zero-teleport 1+2 arrow load -> deep wide crouch (pel_z=67.5), hips shifted back (+1.5) & dramatic backward torso lean (-5.5° pitch / -11° roll) hauling 3 fanned war arrows to massive 43.0-vox horizontal D-curve with strain tremor -> explosive upward spring & simultaneous (-14.5°/0°/+14.5°) triple release through crescent wind-gust; 0.0000-vox seams, 0 audit issues."
+                  "note": "iter 181 — Valaris Horizontal Triple Fan-Volley v6 (39f, hitstop=26, end_hold=650ms): zero-teleport 1+2 arrow load -> deep wide crouch (pel_z=67.5), hips shifted back (+1.5) & dramatic backward torso lean (-5.5° pitch / -11° roll) hauling 3 fanned war arrows to massive 43.0-vox horizontal D-curve with strain tremor -> explosive upward spring & simultaneous (-14.5°/0°/+14.5°) triple release through crescent wind-gust; 0.0000-vox seams, 0 audit issues.",
+                  "critique": {
+                    "clip": "skill",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (12/22 ✓): фирменный скилл лучника Валариса — горизонтальный тройной веерный залп (39f, hitstop=f26, end_hold=650ms). Первая стрела без телепорта остаётся на луке пока правая рука добирает 2 доп. стрелы из полого колчана (1+2=3), глубокий силовой присед (pel_z=67.5) с выраженной оттяжкой таза и корпуса назад под нагрузкой 3 стрел до перенатяга 43.0 vox с дрожью напряжения -> пружинный залп 3 стрелами веером сквозь широкий воздушный серп -> честная перезарядка. 0 замечаний аудита и 0.0000-vox швы с IDLE_CLOSE.",
+                    "strengths": [
+                      "Честная механика добора 1+2=3: первая стрела непрерывно остаётся на рукояти лука с f01 (без телепорта), пустая правая рука вытягивает из полого колчана 2 веерно раскрытые дополнительные стрелы и добавляет их на горизонтальный лук",
+                      "Выразительная силовая биомеханика тройного натяга: глубокий широкий присед (pel_z=67.5), смещение центра тяжести на заднюю опорную ногу, сильный отклон корпуса назад и глубокий D-изгиб горизонтального лука до 43.0 vox с мышечной дрожью",
+                      "Одновременный разлёт всех 3 полноразмерных боевых стрел Валариса веером (-14.5°/0°/+14.5°) сквозь широкий горизонтальный воздушный серп и тройные спиральные шлейфы",
+                      "Безупречный аудит (passed: True, 0 issues), чёткая пауза в финале (650 мс) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "crit",
@@ -4164,28 +4211,31 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 39,
+                    "frames": 43,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 24,
-                    "hitstop_ms": 95,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 28,
+                    "hitstop_ms": 85,
+                    "end_hold_ms": 550,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6855719,
-                    "avg_quads": 54914
+                    "bytes": 9118896,
+                    "avg_quads": 65548
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_sheet.png",
-                  "critique": null,
-                  "vfa_bytes": 8351395,
-                  "frames": 39,
+                  "vfa_bytes": 9118896,
+                  "frames": 43,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09 23:19 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
+                  "note": "Kneeling Dead-Eye Sniper Execution (43f, hitstop=f28, end_hold=550ms): decisive drop onto right knee with vertical 90-deg front shin (0.00 floor pen), ice-cold 45.5-vox warbow draw with converging silver wind-ribbons & bodkin glint, explosive 78-vox Execution Arrow + piercing lance & 4 supersonic shock-rings, rise + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "attack_ranged",
@@ -4530,14 +4580,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 11,
+            "approved_clips": 12,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "11/22 ✓ (00. idle_far .. 10. attack_heavy_smash ОДОБРЕНЫ). Обновлён 11. skill v6 (39f, hitstop f26): глубокий присед (pel_z=67.5), выраженная оттяжка таза и корпуса назад против усилия сразу 3 стрел до перенатяга 43.0 vox с дрожью напряжения -> пружинный выброс корпуса на залпе и широкий веерный разлёт 3 стрел.",
-            "label": "11/22 ✓",
-            "clips_approved": 11
+            "latest_note": "11. skill APPROVED (12/22 ✓); 12. crit ready for review (Kneeling Dead-Eye Sniper Execution, 0 issues)",
+            "label": "12/22 ✓",
+            "clips_approved": 12
           }
         }
       ]
