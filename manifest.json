@@ -2483,8 +2483,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5333113,
-                "avg_quads": 58839
+                "bytes": 5210989,
+                "avg_quads": 57538
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -2508,10 +2508,10 @@
                 "issues": [],
                 "inspected_views_count": 10
               },
-              "vfa_bytes": 5333113,
+              "vfa_bytes": 5210989,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T01:15:13Z"
+              "updated_at": "2026-12-09T01:27:02Z"
             },
             {
               "name": "idle_close",
@@ -3279,8 +3279,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5333113,
-                    "avg_quads": 58839
+                    "bytes": 5210989,
+                    "avg_quads": 57538
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -3304,10 +3304,10 @@
                     "issues": [],
                     "inspected_views_count": 10
                   },
-                  "vfa_bytes": 5333113,
+                  "vfa_bytes": 5210989,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T01:15:13Z"
+                  "updated_at": "2026-12-09T01:27:02Z"
                 },
                 {
                   "name": "idle_close",
@@ -4042,7 +4042,7 @@
                 "approved_clips": 1,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "1/22 ✓ — 00. idle_far v5 (Nocked Low-Ready) ОДОБРЕН пользователем! Модель обновлена до V11 с полной явной разметкой VoxelLayer (100% вокселей размечены слоями, цельный шарф OUTER_GARMENT=40 на torso, чистые плечи 40>20, пояс/колчан 50>40 — 0 клиппинга)."
+                "latest_note": "1/22 ✓ — 00. idle_far v5 ОДОБРЕН! Модель V11 с полной разметкой VoxelLayer + исправлен разрез колчана/стрел в vfa.py (CAPE_MANTLE=50 пропсы — колчан, ремни, все 7 стрел, кинжал и мешочек — движутся единым жёстким монолитом с поясом, 0.005 vox дрейфа)."
               }
             }
           ],
@@ -4052,7 +4052,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "1/22 ✓ — 00. idle_far v5 (Nocked Low-Ready) ОДОБРЕН пользователем! Модель обновлена до V11 с полной явной разметкой VoxelLayer (100% вокселей размечены слоями, цельный шарф OUTER_GARMENT=40 на torso, чистые плечи 40>20, пояс/колчан 50>40 — 0 клиппинга)."
+            "latest_note": "1/22 ✓ — 00. idle_far v5 ОДОБРЕН! Модель V11 с полной разметкой VoxelLayer + исправлен разрез колчана/стрел в vfa.py (CAPE_MANTLE=50 пропсы — колчан, ремни, все 7 стрел, кинжал и мешочек — движутся единым жёстким монолитом с поясом, 0.005 vox дрейфа)."
           }
         }
       ]
@@ -36210,5 +36210,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T01:15:13Z"
+  "generated_at": "2026-12-09T01:27:02Z"
 }
