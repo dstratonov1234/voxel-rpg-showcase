@@ -2946,7 +2946,25 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
               "gif": null,
               "sheet": null,
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Анимация 08. attack_2_followup (v2: быстрый низкий диагональный выстрел с фланговым подшагом, 25f, hitstop=7, ускоренный 6-кадровый натяг 0.25 с — на треть быстрее attack_1, боевой наклон лука 57°, живой V-натяг 33.5 vox, выпуск полноразмерной стрелы с дребезгом тетивы и чистый добор из колчана в IDLE_CLOSE) принята пользователем.",
+                "strengths": [
+                  "Быстрый 6-кадровый хлёсткий натяг и выпуск на f07 — заметно быстрее базовой attack_1",
+                  "Узнаваемый низкий силуэт с широким фланговым упором и 57° диагональным наклоном лука",
+                  "Чистый добор стрелы строго по оси колчана и точные 0.0000-vox стыки с IDLE_CLOSE, passed=True"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              },
               "vfa_bytes": 5208438,
               "frames": 25,
               "has_equip_slots": true,
@@ -2967,24 +2985,25 @@
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 24,
-                "hitstop_ms": 85,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5652791,
-                "avg_quads": 48033
+                "bytes": 7449675,
+                "avg_quads": 64766
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 6961445,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_sheet.png",
+              "vfa_bytes": 7449675,
               "frames": 35,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-09T18:32:19Z",
+              "note": "iter 176 — 3-Arrow Valaris Rapid-Fire & Overdraw Lunge Finisher (35f, hitstop=24): upright snap-loose -> hip-quiver draw -> low 57° diagonal combat-cant shot -> second hip-quiver draw -> deep forward lunge 38-vox warbow overdraw finisher -> clean recovery reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
             },
             {
               "name": "attack_heavy_smash",
@@ -3918,7 +3937,25 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
                   "gif": null,
                   "sheet": null,
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Анимация 08. attack_2_followup (v2: быстрый низкий диагональный выстрел с фланговым подшагом, 25f, hitstop=7, ускоренный 6-кадровый натяг 0.25 с — на треть быстрее attack_1, боевой наклон лука 57°, живой V-натяг 33.5 vox, выпуск полноразмерной стрелы с дребезгом тетивы и чистый добор из колчана в IDLE_CLOSE) принята пользователем.",
+                    "strengths": [
+                      "Быстрый 6-кадровый хлёсткий натяг и выпуск на f07 — заметно быстрее базовой attack_1",
+                      "Узнаваемый низкий силуэт с широким фланговым упором и 57° диагональным наклоном лука",
+                      "Чистый добор стрелы строго по оси колчана и точные 0.0000-vox стыки с IDLE_CLOSE, passed=True"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  },
                   "vfa_bytes": 5208438,
                   "frames": 25,
                   "has_equip_slots": true,
@@ -3939,24 +3976,25 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 24,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5652791,
-                    "avg_quads": 48033
+                    "bytes": 7449675,
+                    "avg_quads": 64766
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 6961445,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_sheet.png",
+                  "vfa_bytes": 7449675,
                   "frames": 35,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-09T18:32:19Z",
+                  "note": "iter 176 — 3-Arrow Valaris Rapid-Fire & Overdraw Lunge Finisher (35f, hitstop=24): upright snap-loose -> hip-quiver draw -> low 57° diagonal combat-cant shot -> second hip-quiver draw -> deep forward lunge 38-vox warbow overdraw finisher -> clean recovery reload; 0.0000-vox IDLE_CLOSE seams, 0 audit issues."
                 },
                 {
                   "name": "attack_heavy_smash",
@@ -4400,14 +4438,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 6,
+            "approved_clips": 9,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "6/22 ✓ (00. idle_far .. 05. reposition_step ОДОБРЕНЫ). Готов 06. retreat_backstep: 2-тактный асимметричный отход лучника на 2.65 м (41f) с низким отскоком, открытым вторым прыжком и плавным переходом в IDLE_FAR.",
-            "label": "6/22 ✓",
-            "clips_approved": 8
+            "latest_note": "9/22 ✓ (00. idle_far .. 08. attack_2_followup ОДОБРЕНЫ). Готов 09. attack_3_combo: 3-выстрельное комбо с честным добором каждой стрелы из колчана — быстрый вертикальный выстрел -> низкий диагональный выстрел с наклоном лука 57° -> глубокий выпад с полным перенатягом 38 vox (hitstop f24) и спокойным возвратом в IDLE_CLOSE.",
+            "label": "9/22 ✓",
+            "clips_approved": 9
           }
         }
       ]
