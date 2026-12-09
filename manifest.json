@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T17:07:43Z",
+  "updated_at": "2026-12-09T17:13:58Z",
   "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
   "characters": [
     {
@@ -2931,27 +2931,27 @@
                 "frames": 25,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 12,
+                "hitstop_frame": 7,
                 "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 255,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5199036,
-                "avg_quads": 63973
+                "bytes": 5208438,
+                "avg_quads": 64048
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
               "gif": null,
               "sheet": null,
               "critique": null,
-              "vfa_bytes": 5199036,
+              "vfa_bytes": 5208438,
               "frames": 25,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T17:07:43Z",
-              "note": "v1 Low Canted Skirmisher Snap-Loose (25f, hitstop=12): distinct follow-up silhouette from upright attack_1 — aggressive low flanking crouch (pel_z=77.5, wide left-boot brace), 57 deg diagonal combat bow cant with live 34.5-vox V-bowstring draw & flexed yew limbs aiming dead-straight slightly rising (0.0000-vox nock lock), hitstop release with full-scale flying Valaris war arrow & damped bowstring twang, fast hollow-quiver reload & crisp re-nock into IDLE_CLOSE (0.0000-vox seams, 0 audit issues)."
+              "updated_at": "2026-12-09T17:13:58Z",
+              "note": "v2 Fast Low Canted Skirmisher Snap-Loose (25f, hitstop=7): snappy 6-frame (0.25s) whip-draw — 33% faster than attack_1 — dropping fast into wide flanking crouch with 57 deg diagonal combat bow cant & live 33.5-vox V-draw, hitstop release at f07 with flying Valaris war arrow & damped bowstring twang, poised hollow-quiver reload & re-nock into IDLE_CLOSE (0.0000-vox seams, 0 audit issues)."
             },
             {
               "name": "attack_3_combo",
@@ -3903,27 +3903,27 @@
                     "frames": 25,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 12,
+                    "hitstop_frame": 7,
                     "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 255,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5199036,
-                    "avg_quads": 63973
+                    "bytes": 5208438,
+                    "avg_quads": 64048
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
                   "gif": null,
                   "sheet": null,
                   "critique": null,
-                  "vfa_bytes": 5199036,
+                  "vfa_bytes": 5208438,
                   "frames": 25,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T17:07:43Z",
-                  "note": "v1 Low Canted Skirmisher Snap-Loose (25f, hitstop=12): distinct follow-up silhouette from upright attack_1 — aggressive low flanking crouch (pel_z=77.5, wide left-boot brace), 57 deg diagonal combat bow cant with live 34.5-vox V-bowstring draw & flexed yew limbs aiming dead-straight slightly rising (0.0000-vox nock lock), hitstop release with full-scale flying Valaris war arrow & damped bowstring twang, fast hollow-quiver reload & crisp re-nock into IDLE_CLOSE (0.0000-vox seams, 0 audit issues)."
+                  "updated_at": "2026-12-09T17:13:58Z",
+                  "note": "v2 Fast Low Canted Skirmisher Snap-Loose (25f, hitstop=7): snappy 6-frame (0.25s) whip-draw — 33% faster than attack_1 — dropping fast into wide flanking crouch with 57 deg diagonal combat bow cant & live 33.5-vox V-draw, hitstop release at f07 with flying Valaris war arrow & damped bowstring twang, poised hollow-quiver reload & re-nock into IDLE_CLOSE (0.0000-vox seams, 0 audit issues)."
                 },
                 {
                   "name": "attack_3_combo",
