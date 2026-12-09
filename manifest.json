@@ -3093,10 +3093,10 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 37,
+                "frames": 39,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 24,
+                "hitstop_frame": 26,
                 "hitstop_ms": 95,
                 "end_hold_ms": 650,
                 "has_ao": true,
@@ -3105,17 +3105,17 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7907708,
-                "avg_quads": 65775
+                "bytes": 8393592,
+                "avg_quads": 66383
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_sheet.png",
-              "vfa_bytes": 7907708,
-              "frames": 37,
+              "vfa_bytes": 8393592,
+              "frames": 39,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T22:53:15Z",
-              "note": "iter 180 — Valaris Horizontal Triple Fan-Volley v5 (37f, hitstop=24, end_hold=650ms): zero-teleport Arrow #1 stays continuously pinned on rolling bow from f01 while empty right hand snatches 2 clearly fanned extra arrows from hip quiver (f04-f05) -> 1+2=3 horizontal fan draw (35.5 vox) -> simultaneous 3-arrow release + crescent wind-gust -> poised IDLE_CLOSE settle & clear end hold; 0.0000-vox seams, 0 audit issues."
+              "updated_at": "2026-12-09T23:04:41Z",
+              "note": "iter 181 — Valaris Horizontal Triple Fan-Volley v6 (39f, hitstop=26, end_hold=650ms): zero-teleport 1+2 arrow load -> deep wide crouch (pel_z=67.5), hips shifted back (+1.5) & dramatic backward torso lean (-5.5° pitch / -11° roll) hauling 3 fanned war arrows to massive 43.0-vox horizontal D-curve with strain tremor -> explosive upward spring & simultaneous (-14.5°/0°/+14.5°) triple release through crescent wind-gust; 0.0000-vox seams, 0 audit issues."
             },
             {
               "name": "crit",
@@ -4130,10 +4130,10 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 37,
+                    "frames": 39,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 24,
+                    "hitstop_frame": 26,
                     "hitstop_ms": 95,
                     "end_hold_ms": 650,
                     "has_ao": true,
@@ -4142,17 +4142,17 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7907708,
-                    "avg_quads": 65775
+                    "bytes": 8393592,
+                    "avg_quads": 66383
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_sheet.png",
-                  "vfa_bytes": 7907708,
-                  "frames": 37,
+                  "vfa_bytes": 8393592,
+                  "frames": 39,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T22:53:15Z",
-                  "note": "iter 180 — Valaris Horizontal Triple Fan-Volley v5 (37f, hitstop=24, end_hold=650ms): zero-teleport Arrow #1 stays continuously pinned on rolling bow from f01 while empty right hand snatches 2 clearly fanned extra arrows from hip quiver (f04-f05) -> 1+2=3 horizontal fan draw (35.5 vox) -> simultaneous 3-arrow release + crescent wind-gust -> poised IDLE_CLOSE settle & clear end hold; 0.0000-vox seams, 0 audit issues."
+                  "updated_at": "2026-12-09T23:04:41Z",
+                  "note": "iter 181 — Valaris Horizontal Triple Fan-Volley v6 (39f, hitstop=26, end_hold=650ms): zero-teleport 1+2 arrow load -> deep wide crouch (pel_z=67.5), hips shifted back (+1.5) & dramatic backward torso lean (-5.5° pitch / -11° roll) hauling 3 fanned war arrows to massive 43.0-vox horizontal D-curve with strain tremor -> explosive upward spring & simultaneous (-14.5°/0°/+14.5°) triple release through crescent wind-gust; 0.0000-vox seams, 0 audit issues."
                 },
                 {
                   "name": "crit",
@@ -4535,7 +4535,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "11/22 ✓ (00. idle_far .. 10. attack_heavy_smash ОДОБРЕНЫ). Обновлён 11. skill v5 (37f, hitstop f24, пауза 650 мс в финале): первая стрела с f01 остаётся непрерывно на рукояти лука без телепорта, пустая правая рука одним движением добирает 2 доп. стрелы из колчана (1+2=3) -> горизонтальный тройной веерный залп -> спокойный возврат и пауза в IDLE_CLOSE.",
+            "latest_note": "11/22 ✓ (00. idle_far .. 10. attack_heavy_smash ОДОБРЕНЫ). Обновлён 11. skill v6 (39f, hitstop f26): глубокий присед (pel_z=67.5), выраженная оттяжка таза и корпуса назад против усилия сразу 3 стрел до перенатяга 43.0 vox с дрожью напряжения -> пружинный выброс корпуса на залпе и широкий веерный разлёт 3 стрел.",
             "label": "11/22 ✓",
             "clips_approved": 11
           }
