@@ -2483,17 +2483,17 @@
                 "has_equip_slots": true,
                 "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5154466,
-                "avg_quads": 57171
+                "bytes": 5253490,
+                "avg_quads": 58116
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
               "critique": null,
-              "vfa_bytes": 5154466,
+              "vfa_bytes": 5253490,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:43:21Z"
+              "updated_at": "2026-12-09T00:53:28Z"
             },
             {
               "name": "idle_close",
@@ -3261,17 +3261,17 @@
                     "has_equip_slots": true,
                     "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5154466,
-                    "avg_quads": 57171
+                    "bytes": 5253490,
+                    "avg_quads": 58116
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5154466,
+                  "vfa_bytes": 5253490,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:43:21Z"
+                  "updated_at": "2026-12-09T00:53:28Z"
                 },
                 {
                   "name": "idle_close",
@@ -4006,7 +4006,7 @@
                 "approved_clips": 0,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "3D-модель (V10, H=202 vox, 0 пересечений, 4-пальцевый хват тисового лука 1.80м) одобрена пользователем! Запущена фаза боевых анимаций (0/22 ✓): готов клип 00. idle_far v3 (29f seamless loop, стык 0.0000 vox / 0.00°, 0 пересечений тетивы и стрелы с телом, поза по референсу — ждёт ревью пользователя)."
+                "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): пересобран 00. idle_far v4 по биомеханике реальных лучников — убран выворот локтей назад (pole_l_free +62Y), оба локтя естественно направлены вниз (141–151°), естественный low-ready хват длинного лука с зазором тетивы от наруча 4.9 vox и 0 пересечений (ждёт ревью)."
               }
             }
           ],
@@ -4016,7 +4016,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "3D-модель (V10, H=202 vox, 0 пересечений, 4-пальцевый хват тисового лука 1.80м) одобрена пользователем! Запущена фаза боевых анимаций (0/22 ✓): готов клип 00. idle_far v3 (29f seamless loop, стык 0.0000 vox / 0.00°, 0 пересечений тетивы и стрелы с телом, поза по референсу — ждёт ревью пользователя)."
+            "latest_note": "3D-модель V10 одобрена! Боевые анимации (0/22 ✓): пересобран 00. idle_far v4 по биомеханике реальных лучников — убран выворот локтей назад (pole_l_free +62Y), оба локтя естественно направлены вниз (141–151°), естественный low-ready хват длинного лука с зазором тетивы от наруча 4.9 vox и 0 пересечений (ждёт ревью)."
           }
         }
       ]
@@ -36174,5 +36174,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T00:43:21Z"
+  "generated_at": "2026-12-09T00:53:28Z"
 }
