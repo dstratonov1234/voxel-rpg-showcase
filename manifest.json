@@ -2458,7 +2458,27 @@
               "IDLE_CLOSE",
               "IDLE_BROKEN"
             ],
-            "critique": null
+            "critique": null,
+            "vfa_meta": {
+              "format": "VFA2",
+              "frames": 5,
+              "fps": 2,
+              "loop": false,
+              "hitstop_frame": -1,
+              "hitstop_ms": 0,
+              "end_hold_ms": 260,
+              "has_ao": true,
+              "has_edge_convex": true,
+              "centered_xy": true,
+              "has_equip_slots": false,
+              "palette_colors": 254,
+              "voxel_m": 0.0105,
+              "bytes": 1168728,
+              "avg_quads": 71547
+            },
+            "vfa_bytes": 1168728,
+            "frames": 5,
+            "updated_at": "2026-12-09T02:57:23Z"
           },
           "clips": [
             {
@@ -2483,8 +2503,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5210989,
-                "avg_quads": 57538
+                "bytes": 5942864,
+                "avg_quads": 66034
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -2508,10 +2528,10 @@
                 "issues": [],
                 "inspected_views_count": 10
               },
-              "vfa_bytes": 5210989,
+              "vfa_bytes": 5942864,
               "frames": 28,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T01:27:02Z"
+              "updated_at": "2026-12-09T02:57:23Z"
             },
             {
               "name": "idle_close",
@@ -2535,17 +2555,17 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4670492,
-                "avg_quads": 60109
+                "bytes": 5507190,
+                "avg_quads": 71421
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_sheet.png",
               "critique": null,
-              "vfa_bytes": 4670492,
+              "vfa_bytes": 5507190,
               "frames": 24,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T02:36:22Z"
+              "updated_at": "2026-12-09T02:57:23Z"
             },
             {
               "name": "idle_broken",
@@ -3255,7 +3275,27 @@
                   "IDLE_CLOSE",
                   "IDLE_BROKEN"
                 ],
-                "critique": null
+                "critique": null,
+                "vfa_meta": {
+                  "format": "VFA2",
+                  "frames": 5,
+                  "fps": 2,
+                  "loop": false,
+                  "hitstop_frame": -1,
+                  "hitstop_ms": 0,
+                  "end_hold_ms": 260,
+                  "has_ao": true,
+                  "has_edge_convex": true,
+                  "centered_xy": true,
+                  "has_equip_slots": false,
+                  "palette_colors": 254,
+                  "voxel_m": 0.0105,
+                  "bytes": 1168728,
+                  "avg_quads": 71547
+                },
+                "vfa_bytes": 1168728,
+                "frames": 5,
+                "updated_at": "2026-12-09T02:57:23Z"
               },
               "clips": [
                 {
@@ -3280,8 +3320,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5210989,
-                    "avg_quads": 57538
+                    "bytes": 5942864,
+                    "avg_quads": 66034
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -3305,10 +3345,10 @@
                     "issues": [],
                     "inspected_views_count": 10
                   },
-                  "vfa_bytes": 5210989,
+                  "vfa_bytes": 5942864,
                   "frames": 28,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T01:27:02Z"
+                  "updated_at": "2026-12-09T02:57:23Z"
                 },
                 {
                   "name": "idle_close",
@@ -3332,17 +3372,17 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4670492,
-                    "avg_quads": 60109
+                    "bytes": 5507190,
+                    "avg_quads": 71421
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4670492,
+                  "vfa_bytes": 5507190,
                   "frames": 24,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T02:36:22Z"
+                  "updated_at": "2026-12-09T02:57:23Z"
                 },
                 {
                   "name": "idle_broken",
@@ -4044,7 +4084,7 @@
                 "approved_clips": 1,
                 "total_clips": 22,
                 "poses_approved": false,
-                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v2 (25f seamless loop) — лук центрирован перед грудью (X=+4.0, ближе на 7.5 vox), обе руки сбалансированы (L: 111–122°, R: 107–115°, правая кисть ровно у грудины без перетягивания влево, 0 vox пересечений — ждёт ревью)."
+                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью)."
               }
             }
           ],
@@ -4054,7 +4094,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v2 (25f seamless loop) — лук центрирован перед грудью (X=+4.0, ближе на 7.5 vox), обе руки сбалансированы (L: 111–122°, R: 107–115°, правая кисть ровно у грудины без перетягивания влево, 0 vox пересечений — ждёт ревью)."
+            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Обновлён клип 01. idle_close v3 на V12 + едином движке VFA2: исправлена физика замкнутой юбки (wrap_v=True) и слоевой бриджинг (убрана инверсия юбки за переднее бедро и 19-vox растяжки, чистый белый/чёрный зубчатый край без проступания жёлтой подкладки, 0 vox клиппинга на колене — ждёт ревью)."
           }
         }
       ]
@@ -36212,5 +36252,5 @@
     }
   ],
   "iteration_count": 140,
-  "generated_at": "2026-12-09T02:36:22Z"
+  "generated_at": "2026-12-09T02:57:23Z"
 }
