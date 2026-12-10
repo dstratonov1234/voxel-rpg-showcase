@@ -5663,7 +5663,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "07. attack_1 V1 (27f @ 24fps, hitstop f11/95ms, идеальный 0.0000 аудит) одобрен пользователем: ближний кавалерийский выпад копьём по Фиоре — глубокий замах за правое бедро с приседом коня на задних ногах, взрывной шаг передней правой (-32 vox) и прямой пробивной укол (+122 vox, чисто правее уха коня) с воздушным потоком и искрами, чёткая отдача и возврат в idle_close + полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Выразительный глубокий замах за бедро и взрывной 5-кадровый прямой укол на +122 vox со строгим зазором от уха коня",
+                  "Живая совместная работа коня и всадника (присед на зад -> выпад передней правой с пылью -> собранный возврат)",
+                  "Идеальный 0.0000 аудит (шов, скольжение копыт, пол, max_ang 22.8°/f) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 12370788,
               "frames": 27,
               "has_equip_slots": true,
@@ -5682,24 +5700,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 25,
+                "frames": 23,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 12,
+                "hitstop_frame": 9,
                 "hitstop_ms": 85,
-                "end_hold_ms": 260,
+                "end_hold_ms": 240,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7985432,
-                "avg_quads": 98800
+                "bytes": 10599187,
+                "avg_quads": 145915
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_sheet.png",
+              "critique": null,
+              "vfa_bytes": 10599187,
+              "frames": 23,
+              "has_equip_slots": true,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_cam.json",
+              "updated_at": "2026-12-10T22:00:20Z",
+              "note": "Fast Rising Diagonal Leaf-Spearhead Sweep-Cut Follow-Up V1 (23f @ 24fps, hitstop=9/85ms, 0.0000-vox seam/slide/z_err): visibly faster & snappier than attack_1 with a completely distinct martial vector (low-right -> high-forward rising slash): compact 4f low-right dip outside flank (z=69, elev=-30 deg) while fl lifts -> explosive 5f upward diagonal slash carving a 270-vox metallic crescent (z=69 -> z=321, elev=+48.7 deg, clearing horse head/ear by >=23.4 vox on every frame!) with razor-crisp steel_slash_arc strictly along the 46-vox leaf spearhead & steel_clash_sparks on f09 as fl plants -24 vox ahead (fr/br/bl bolted 0.0000 all 23f) -> snappy settle into exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "attack_3_combo",
@@ -6563,7 +6589,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "07. attack_1 V1 (27f @ 24fps, hitstop f11/95ms, идеальный 0.0000 аудит) одобрен пользователем: ближний кавалерийский выпад копьём по Фиоре — глубокий замах за правое бедро с приседом коня на задних ногах, взрывной шаг передней правой (-32 vox) и прямой пробивной укол (+122 vox, чисто правее уха коня) с воздушным потоком и искрами, чёткая отдача и возврат в idle_close + полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Выразительный глубокий замах за бедро и взрывной 5-кадровый прямой укол на +122 vox со строгим зазором от уха коня",
+                      "Живая совместная работа коня и всадника (присед на зад -> выпад передней правой с пылью -> собранный возврат)",
+                      "Идеальный 0.0000 аудит (шов, скольжение копыт, пол, max_ang 22.8°/f) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 12370788,
                   "frames": 27,
                   "has_equip_slots": true,
@@ -6582,24 +6626,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 25,
+                    "frames": 23,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 12,
+                    "hitstop_frame": 9,
                     "hitstop_ms": 85,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 240,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7985432,
-                    "avg_quads": 98800
+                    "bytes": 10599187,
+                    "avg_quads": 145915
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_sheet.png",
+                  "critique": null,
+                  "vfa_bytes": 10599187,
+                  "frames": 23,
+                  "has_equip_slots": true,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_cam.json",
+                  "updated_at": "2026-12-10T22:00:20Z",
+                  "note": "Fast Rising Diagonal Leaf-Spearhead Sweep-Cut Follow-Up V1 (23f @ 24fps, hitstop=9/85ms, 0.0000-vox seam/slide/z_err): visibly faster & snappier than attack_1 with a completely distinct martial vector (low-right -> high-forward rising slash): compact 4f low-right dip outside flank (z=69, elev=-30 deg) while fl lifts -> explosive 5f upward diagonal slash carving a 270-vox metallic crescent (z=69 -> z=321, elev=+48.7 deg, clearing horse head/ear by >=23.4 vox on every frame!) with razor-crisp steel_slash_arc strictly along the 46-vox leaf spearhead & steel_clash_sparks on f09 as fl plants -24 vox ahead (fr/br/bl bolted 0.0000 all 23f) -> snappy settle into exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "attack_3_combo",
@@ -7016,36 +7068,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 7,
+                "approved_clips": 8,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "7/22 ✓ (ОДОБРЕНЫ все стойки и весь блок перемещений: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step, retreat_backstep). Собран 07. attack_1 V1 (27f ближний кавалерийский выпад копьём по Фиоре: глубокий замах за бедро с приседом коня на зад -> взрывной выпад передней ногой на -32 vox и прямой пробивной укол +122 vox на hitstop f11 с воздушным потоком и искрами, идеальный 0.0000 аудит) — ждёт ревью.",
-                "label": "7/22 ✓",
-                "clips_approved": 7
+                "latest_note": "8/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и 07. attack_1). Собран 08. attack_2_followup V1 (23f быстрая добивающая атака, hitstop f09 — заметно быстрее attack_1 и по другому вектору: резкий восходящий диагональный срез снизу-справа вверх по дуге в 270 vox с металлическим серпом строго от лезвия наконечника и искрами, чистым проходом над головой коня и идеальным 0.0000 аудитом) — ждёт ревью.",
+                "label": "8/22 ✓",
+                "clips_approved": 8
               }
             }
           ],
           "progress": {
-            "approved_clips": 7,
+            "approved_clips": 8,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "7/22 ✓ (ОДОБРЕНЫ все стойки и весь блок перемещений: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step, retreat_backstep). Собран 07. attack_1 V1 (27f ближний кавалерийский выпад копьём по Фиоре: глубокий замах за бедро с приседом коня на зад -> взрывной выпад передней ногой на -32 vox и прямой пробивной укол +122 vox на hitstop f11 с воздушным потоком и искрами, идеальный 0.0000 аудит) — ждёт ревью.",
-            "label": "7/22 ✓",
-            "clips_approved": 7
+            "latest_note": "8/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и 07. attack_1). Собран 08. attack_2_followup V1 (23f быстрая добивающая атака, hitstop f09 — заметно быстрее attack_1 и по другому вектору: резкий восходящий диагональный срез снизу-справа вверх по дуге в 270 vox с металлическим серпом строго от лезвия наконечника и искрами, чистым проходом над головой коня и идеальным 0.0000 аудитом) — ждёт ревью.",
+            "label": "8/22 ✓",
+            "clips_approved": 8
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "7/22 ✓ (ОДОБРЕНЫ все стойки и весь блок перемещений: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step, retreat_backstep). Собран 07. attack_1 V1 (27f ближний кавалерийский выпад копьём по Фиоре: глубокий замах за бедро с приседом коня на зад -> взрывной выпад передней ногой на -32 vox и прямой пробивной укол +122 vox на hitstop f11 с воздушным потоком и искрами, идеальный 0.0000 аудит) — ждёт ревью.",
-        "approved_clips": 7,
-        "clips_approved": 7,
+        "latest_note": "8/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и 07. attack_1). Собран 08. attack_2_followup V1 (23f быстрая добивающая атака, hitstop f09 — заметно быстрее attack_1 и по другому вектору: резкий восходящий диагональный срез снизу-справа вверх по дуге в 270 vox с металлическим серпом строго от лезвия наконечника и искрами, чистым проходом над головой коня и идеальным 0.0000 аудитом) — ждёт ревью.",
+        "approved_clips": 8,
+        "clips_approved": 8,
         "total_clips": 22,
-        "label": "7/22 ✓"
+        "label": "8/22 ✓"
       }
     },
     {
