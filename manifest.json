@@ -5828,7 +5828,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms, audit=OK 0.0000 шов/скольжение/пол) одобрен пользователем: креативный боевой пируэт коня на 360° с активным перемещением по арене, жёстким упором передних копыт и взрывным ударом обеими задними ногами в грудь противника (y=-171, z=98..106) + выпад подтоком копья, тройные искры, щепки, потоки воздуха от копыт и полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Нестандартная кавалерийская хореография — полноценный 360° боевой пируэт с живым движением по арене и двойной удар задними ногами коня (Croupade)",
+                  "Тройная вспышка искр, щепки, парные воздушные потоки от подкованных копыт и пыль опоры/приземления без единого артефакта",
+                  "Чистый audit=OK (0.0000 шов, скольжение копыт и пол, max_ang 38.6°/f) + полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
               "vfa_bytes": 20970488,
               "frames": 41,
@@ -5847,24 +5865,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 35,
+                "frames": 37,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 18,
-                "hitstop_ms": 85,
+                "hitstop_frame": 16,
+                "hitstop_ms": 105,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 11253451,
-                "avg_quads": 100043
+                "bytes": 19057445,
+                "avg_quads": 164036
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.vfanim",
+              "vfa_bytes": 19057445,
+              "frames": 37,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_cam.json",
+              "updated_at": "2026-12-10T22:48:26Z",
+              "note": "Flanking Warhorse Surge + Trained Head-Duck + 180-deg Horizontal Front-Rank Harvest Sweep V1 (37f @ 24fps, hitstop=16/105ms, audit=OK 0.0000 seam/slide/z_err): signature AOE cavalry skill — warhorse physically surges along a sweeping right-to-left flanking pass across the battlefield (dx=-18 -> +14, dy=-32) and DUCKS ITS HEAD & NECK LOW (+34 deg, poll_z=132) on cue so the lancer whips the 2.55m war-lance horizontally across a colossal 420-vox front arc (x=-233 -> +36 -> +195, +45..+90 vox cleanly over the ducked ears!), carving a bold forged-steel horizontal sickle crescent with sequential multi-target steel sparks & wood splinters (f14 + f16) -> proud high overhead return flourish & athletic diagonal step-back into exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "crit",
@@ -6806,7 +6832,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms, audit=OK 0.0000 шов/скольжение/пол) одобрен пользователем: креативный боевой пируэт коня на 360° с активным перемещением по арене, жёстким упором передних копыт и взрывным ударом обеими задними ногами в грудь противника (y=-171, z=98..106) + выпад подтоком копья, тройные искры, щепки, потоки воздуха от копыт и полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Нестандартная кавалерийская хореография — полноценный 360° боевой пируэт с живым движением по арене и двойной удар задними ногами коня (Croupade)",
+                      "Тройная вспышка искр, щепки, парные воздушные потоки от подкованных копыт и пыль опоры/приземления без единого артефакта",
+                      "Чистый audit=OK (0.0000 шов, скольжение копыт и пол, max_ang 38.6°/f) + полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
                   "vfa_bytes": 20970488,
                   "frames": 41,
@@ -6825,24 +6869,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 35,
+                    "frames": 37,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 18,
-                    "hitstop_ms": 85,
+                    "hitstop_frame": 16,
+                    "hitstop_ms": 105,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 11253451,
-                    "avg_quads": 100043
+                    "bytes": 19057445,
+                    "avg_quads": 164036
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.vfanim",
+                  "vfa_bytes": 19057445,
+                  "frames": 37,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_cam.json",
+                  "updated_at": "2026-12-10T22:48:26Z",
+                  "note": "Flanking Warhorse Surge + Trained Head-Duck + 180-deg Horizontal Front-Rank Harvest Sweep V1 (37f @ 24fps, hitstop=16/105ms, audit=OK 0.0000 seam/slide/z_err): signature AOE cavalry skill — warhorse physically surges along a sweeping right-to-left flanking pass across the battlefield (dx=-18 -> +14, dy=-32) and DUCKS ITS HEAD & NECK LOW (+34 deg, poll_z=132) on cue so the lancer whips the 2.55m war-lance horizontally across a colossal 420-vox front arc (x=-233 -> +36 -> +195, +45..+90 vox cleanly over the ducked ears!), carving a bold forged-steel horizontal sickle crescent with sequential multi-target steel sparks & wood splinters (f14 + f16) -> proud high overhead return flourish & athletic diagonal step-back into exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "crit",
@@ -7172,36 +7224,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 10,
+                "approved_clips": 11,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Полностью переработан 10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms — боевой пируэт коня на 360° с перемещением по арене и сокрушительный удар обеими подкованными задними ногами в грудь противника + выпад обратной стороной копья, тройные искры, щепки, потоки ветра от копыт и 0.0000 аудит без скольжения) — ждёт ревью.",
-                "label": "10/22 ✓",
-                "clips_approved": 10
+                "latest_note": "11/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup, 09. attack_3_combo и 10. attack_heavy_smash V2). Собран 11. skill V1 (37f @ 24fps, hitstop f16/105ms — фирменный AOE-навык кавалериста: фланговый бросок коня по дуге вправо→влево с дрессированным пригибанием головы коня вниз под удар и гигантский 180° горизонтальный косящий серп копьём на 420 vox по всей передовой с последовательными вспышками искр по двум целям и чистым 0.0000 аудитом) — ждёт ревью.",
+                "label": "11/22 ✓",
+                "clips_approved": 11
               }
             }
           ],
           "progress": {
-            "approved_clips": 10,
+            "approved_clips": 11,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Полностью переработан 10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms — боевой пируэт коня на 360° с перемещением по арене и сокрушительный удар обеими подкованными задними ногами в грудь противника + выпад обратной стороной копья, тройные искры, щепки, потоки ветра от копыт и 0.0000 аудит без скольжения) — ждёт ревью.",
-            "label": "10/22 ✓",
-            "clips_approved": 10
+            "latest_note": "11/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup, 09. attack_3_combo и 10. attack_heavy_smash V2). Собран 11. skill V1 (37f @ 24fps, hitstop f16/105ms — фирменный AOE-навык кавалериста: фланговый бросок коня по дуге вправо→влево с дрессированным пригибанием головы коня вниз под удар и гигантский 180° горизонтальный косящий серп копьём на 420 vox по всей передовой с последовательными вспышками искр по двум целям и чистым 0.0000 аудитом) — ждёт ревью.",
+            "label": "11/22 ✓",
+            "clips_approved": 11
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Полностью переработан 10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms — боевой пируэт коня на 360° с перемещением по арене и сокрушительный удар обеими подкованными задними ногами в грудь противника + выпад обратной стороной копья, тройные искры, щепки, потоки ветра от копыт и 0.0000 аудит без скольжения) — ждёт ревью.",
-        "approved_clips": 10,
-        "clips_approved": 10,
+        "latest_note": "11/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup, 09. attack_3_combo и 10. attack_heavy_smash V2). Собран 11. skill V1 (37f @ 24fps, hitstop f16/105ms — фирменный AOE-навык кавалериста: фланговый бросок коня по дуге вправо→влево с дрессированным пригибанием головы коня вниз под удар и гигантский 180° горизонтальный косящий серп копьём на 420 vox по всей передовой с последовательными вспышками искр по двум целям и чистым 0.0000 аудитом) — ждёт ревью.",
+        "approved_clips": 11,
+        "clips_approved": 11,
         "total_clips": 22,
-        "label": "10/22 ✓"
+        "label": "11/22 ✓"
       }
     },
     {
