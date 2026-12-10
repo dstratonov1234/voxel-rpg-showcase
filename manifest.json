@@ -3347,7 +3347,29 @@
               "updated_at": "2026-12-09 23:50 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
-              "note": "Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms): identical 0.78m low-ducking -60-deg canted-bow evade opening (f00..f09) -> instant low-crouch -34-deg canted snap-draw (38.5 vox) aimed diagonally across center line into attacker chest -> point-blank 72-vox counter arrow with twin spiral slipstream & 2 shock-rings -> agile return + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
+              "note": "Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms): identical 0.78m low-ducking -60-deg canted-bow evade opening (f00..f09) -> instant low-crouch -34-deg canted snap-draw (38.5 vox) aimed diagonally across center line into attacker chest -> point-blank 72-vox counter arrow with twin spiral slipstream & 2 shock-rings -> agile return + honest hollow-quiver reload (0 issues, 0.0000-vox seams).",
+              "critique": {
+                "clip": "dodge_to_counter",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (16/22 ✓): фирменная контратака лучника прямо из подныра — Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms). Идентичный с dodge_evade взрывной уход на 0.78 м назад-вправо с наклоном лука -60° (f00..f09) -> мгновенный контр-натяг 38.5 vox прямо из низкого приседа с наклоном лука -34° по диагонали в грудь врага (f09..f16) -> выстрел впритык 72-воксельной стрелой со спиральным следом и 2 ударными кольцами (f17) -> пружинистый возврат с честным добором стрелы из полого колчана. 0 замечаний аудита, 0.0000-vox швы с IDLE_CLOSE.",
+                "strengths": [
+                  "Единый боевой почерк с dodge_evade: идентичная фаза низкого диагонального ухода (f00..f09) органично переходит в мгновенный контр-выстрел без лишнего выпрямления",
+                  "Выразительный диагональный выстрел впритык с наклона лука -34° (38.5 vox) точно через центральную ось боя в грудь провалившегося противника",
+                  "Чистый hitstop-выпуск на f17 с упругим колебанием тетивы (-6.0/+3.6/-1.8/+0.8), двойным выбросом пыли, воздушной спиралью и 2 ударными кольцами",
+                  "Безупречный аудит (passed: True, 0 issues), честный добор стрелы из полого колчана и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "guard_clang",
@@ -3359,28 +3381,31 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 340,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 3023653,
-                "avg_quads": 47590
+                "bytes": 5256068,
+                "avg_quads": 65659
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 3861360,
-              "frames": 19,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_sheet.png",
+              "vfa_bytes": 5256068,
+              "frames": 25,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-10 00:39 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
+              "note": "Flush Two-Handed Cross-Bow Stave Brace & Piston Shove-Off (IDLE_CLOSE -> IDLE_CLOSE, 25f, root_delta=[0,0], end_hold=340ms): diagonal -42 deg stave-brace ward with right gloved palm locked millimeter-flush against the upper yew belly (0 vox through wood, 0 floating gap), 56-vox rear power-prop absorbing clang impact sparks & bowstring shudder (-4.2/+2.8/-1.6/+0.8), two-hand piston shove-off (f12) & smooth re-nock (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "parry_deflect",
@@ -4484,7 +4509,29 @@
                   "updated_at": "2026-12-09 23:50 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
-                  "note": "Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms): identical 0.78m low-ducking -60-deg canted-bow evade opening (f00..f09) -> instant low-crouch -34-deg canted snap-draw (38.5 vox) aimed diagonally across center line into attacker chest -> point-blank 72-vox counter arrow with twin spiral slipstream & 2 shock-rings -> agile return + honest hollow-quiver reload (0 issues, 0.0000-vox seams)."
+                  "note": "Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms): identical 0.78m low-ducking -60-deg canted-bow evade opening (f00..f09) -> instant low-crouch -34-deg canted snap-draw (38.5 vox) aimed diagonally across center line into attacker chest -> point-blank 72-vox counter arrow with twin spiral slipstream & 2 shock-rings -> agile return + honest hollow-quiver reload (0 issues, 0.0000-vox seams).",
+                  "critique": {
+                    "clip": "dodge_to_counter",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (16/22 ✓): фирменная контратака лучника прямо из подныра — Low-Slip Canted Snap-Counter Shot (IDLE_CLOSE -> IDLE_CLOSE, 35f, hitstop=f17, root_delta=[0,0], end_hold=420ms). Идентичный с dodge_evade взрывной уход на 0.78 м назад-вправо с наклоном лука -60° (f00..f09) -> мгновенный контр-натяг 38.5 vox прямо из низкого приседа с наклоном лука -34° по диагонали в грудь врага (f09..f16) -> выстрел впритык 72-воксельной стрелой со спиральным следом и 2 ударными кольцами (f17) -> пружинистый возврат с честным добором стрелы из полого колчана. 0 замечаний аудита, 0.0000-vox швы с IDLE_CLOSE.",
+                    "strengths": [
+                      "Единый боевой почерк с dodge_evade: идентичная фаза низкого диагонального ухода (f00..f09) органично переходит в мгновенный контр-выстрел без лишнего выпрямления",
+                      "Выразительный диагональный выстрел впритык с наклона лука -34° (38.5 vox) точно через центральную ось боя в грудь провалившегося противника",
+                      "Чистый hitstop-выпуск на f17 с упругим колебанием тетивы (-6.0/+3.6/-1.8/+0.8), двойным выбросом пыли, воздушной спиралью и 2 ударными кольцами",
+                      "Безупречный аудит (passed: True, 0 issues), честный добор стрелы из полого колчана и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "guard_clang",
@@ -4496,28 +4543,31 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 340,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "has_equip_slots": true,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 3023653,
-                    "avg_quads": 47590
+                    "bytes": 5256068,
+                    "avg_quads": 65659
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 3861360,
-                  "frames": 19,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_sheet.png",
+                  "vfa_bytes": 5256068,
+                  "frames": 25,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-10 00:39 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
+                  "note": "Flush Two-Handed Cross-Bow Stave Brace & Piston Shove-Off (IDLE_CLOSE -> IDLE_CLOSE, 25f, root_delta=[0,0], end_hold=340ms): diagonal -42 deg stave-brace ward with right gloved palm locked millimeter-flush against the upper yew belly (0 vox through wood, 0 floating gap), 56-vox rear power-prop absorbing clang impact sparks & bowstring shudder (-4.2/+2.8/-1.6/+0.8), two-hand piston shove-off (f12) & smooth re-nock (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "parry_deflect",
@@ -4730,14 +4780,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 15,
+            "approved_clips": 16,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "14. dodge_evade APPROVED (15/22 ✓); 15. dodge_to_counter ready for review (Low-Slip Canted Snap-Counter Shot, 0 issues)",
-            "label": "15/22 ✓",
-            "clips_approved": 15
+            "latest_note": "15. dodge_to_counter APPROVED (16/22 ✓); 16. guard_clang ready for review (Flush Two-Hand Cross-Bow Stave Brace, 0 issues)",
+            "label": "16/22 ✓",
+            "clips_approved": 16
           }
         }
       ]
