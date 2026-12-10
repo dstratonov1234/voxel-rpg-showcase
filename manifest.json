@@ -5498,7 +5498,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "04. approach_attack V2 (29f @ 24fps, hitstop f12/95ms, root_delta 0.798 м, аудит OK) одобрен пользователем: бесшовный вход из approach_run f00, зарядка копья под плечо и взрывной горизонтальный таранный выпад (+54 vox) с воздушным потоком и искрами на f12, правдоподобная отдача в высокую заднюю луку седла, торможение коня на заду с осаживанием повода и 0.0000-vox выход в idle_close + полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Мощный кавалерийский таранный выпад копьём на f12 с чистым зазором правее уха коня и сочными искрами/потоком воздуха",
+                  "Достоверная физика отдачи в заднюю луку седла и собранное торможение боевого коня на заду с минимальным скольжением копыт (0.001 vox)",
+                  "Бесшовная связка approach_run -> approach_attack -> idle_close и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 13370254,
               "frames": 29,
               "has_equip_slots": true,
@@ -5517,24 +5535,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 220,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6110185,
-                "avg_quads": 102026
+                "bytes": 12255198,
+                "avg_quads": 154888
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_sheet.png",
+              "critique": null,
+              "vfa_bytes": 12255198,
+              "frames": 25,
+              "has_equip_slots": true,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_cam.json",
+              "updated_at": "2026-12-10T21:05:56Z",
+              "note": "Classical Warhorse Half-Pass Flanking Step V1 (25f @ 24fps, root_delta=[+0.861m, +0.168m], 0.0000-vox seam/slide/z_err): authentic 2-beat diagonal lateral half-pass from exact IDLE_CLOSE -> shift(IDLE_CLOSE, dx=+82, dy=-16) with zero leg collision (fksep >= 28.7 vox, max_ang = 19.3 deg/f); inside foreleg opens lateral space cleanly while outside diagonal sweeps gracefully across with elevated dressage knee action, proud arched neck flexed into direction of travel, rider outside-leg aid behind girth & opening left rein hand, torso/eyes/2.55m war-lance counter-tracking the enemy dead-on, lateral dust puffs & full slot=1 swap."
             },
             {
               "name": "retreat_backstep",
@@ -6320,7 +6346,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "04. approach_attack V2 (29f @ 24fps, hitstop f12/95ms, root_delta 0.798 м, аудит OK) одобрен пользователем: бесшовный вход из approach_run f00, зарядка копья под плечо и взрывной горизонтальный таранный выпад (+54 vox) с воздушным потоком и искрами на f12, правдоподобная отдача в высокую заднюю луку седла, торможение коня на заду с осаживанием повода и 0.0000-vox выход в idle_close + полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Мощный кавалерийский таранный выпад копьём на f12 с чистым зазором правее уха коня и сочными искрами/потоком воздуха",
+                      "Достоверная физика отдачи в заднюю луку седла и собранное торможение боевого коня на заду с минимальным скольжением копыт (0.001 vox)",
+                      "Бесшовная связка approach_run -> approach_attack -> idle_close и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 13370254,
                   "frames": 29,
                   "has_equip_slots": true,
@@ -6339,24 +6383,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 220,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6110185,
-                    "avg_quads": 102026
+                    "bytes": 12255198,
+                    "avg_quads": 154888
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_sheet.png",
+                  "critique": null,
+                  "vfa_bytes": 12255198,
+                  "frames": 25,
+                  "has_equip_slots": true,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_cam.json",
+                  "updated_at": "2026-12-10T21:05:56Z",
+                  "note": "Classical Warhorse Half-Pass Flanking Step V1 (25f @ 24fps, root_delta=[+0.861m, +0.168m], 0.0000-vox seam/slide/z_err): authentic 2-beat diagonal lateral half-pass from exact IDLE_CLOSE -> shift(IDLE_CLOSE, dx=+82, dy=-16) with zero leg collision (fksep >= 28.7 vox, max_ang = 19.3 deg/f); inside foreleg opens lateral space cleanly while outside diagonal sweeps gracefully across with elevated dressage knee action, proud arched neck flexed into direction of travel, rider outside-leg aid behind girth & opening left rein hand, torso/eyes/2.55m war-lance counter-tracking the enemy dead-on, lateral dust puffs & full slot=1 swap."
                 },
                 {
                   "name": "retreat_backstep",
@@ -6860,36 +6912,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 4,
+                "approved_clips": 5,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "4/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run + approach_run_start). Собран 04. approach_attack V2 (29f таранный удар кавалерийским копьём с галопа: бесшовный вход из approach_run f00, замах под плечо и взрывной выпад на hitstop f12 с искрами и потоком воздуха, отдача всадника в высокую заднюю луку седла и торможение коня на заду с осаживанием повода, 0.001 скольжение копыт, бесшовный выход в idle_close) — ждёт ревью.",
-                "label": "4/22 ✓",
-                "clips_approved": 4
+                "latest_note": "5/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack). Собран 05. reposition_step V1 (25f классическое боковое принимание боевого коня — 2-тактный диагональный half-pass на 0.86м влево-вперёд с высоким выносом коленей, чистым разведением ног без клиппинга, шенкелем и ведущей рукой повода всадника, удержанием копья на враге и идеальным 0.0000 аудитом) — ждёт ревью.",
+                "label": "5/22 ✓",
+                "clips_approved": 5
               }
             }
           ],
           "progress": {
-            "approved_clips": 4,
+            "approved_clips": 5,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "4/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run + approach_run_start). Собран 04. approach_attack V2 (29f таранный удар кавалерийским копьём с галопа: бесшовный вход из approach_run f00, замах под плечо и взрывной выпад на hitstop f12 с искрами и потоком воздуха, отдача всадника в высокую заднюю луку седла и торможение коня на заду с осаживанием повода, 0.001 скольжение копыт, бесшовный выход в idle_close) — ждёт ревью.",
-            "label": "4/22 ✓",
-            "clips_approved": 4
+            "latest_note": "5/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack). Собран 05. reposition_step V1 (25f классическое боковое принимание боевого коня — 2-тактный диагональный half-pass на 0.86м влево-вперёд с высоким выносом коленей, чистым разведением ног без клиппинга, шенкелем и ведущей рукой повода всадника, удержанием копья на враге и идеальным 0.0000 аудитом) — ждёт ревью.",
+            "label": "5/22 ✓",
+            "clips_approved": 5
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "4/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run + approach_run_start). Собран 04. approach_attack V2 (29f таранный удар кавалерийским копьём с галопа: бесшовный вход из approach_run f00, замах под плечо и взрывной выпад на hitstop f12 с искрами и потоком воздуха, отдача всадника в высокую заднюю луку седла и торможение коня на заду с осаживанием повода, 0.001 скольжение копыт, бесшовный выход в idle_close) — ждёт ревью.",
-        "approved_clips": 4,
-        "clips_approved": 4,
+        "latest_note": "5/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack). Собран 05. reposition_step V1 (25f классическое боковое принимание боевого коня — 2-тактный диагональный half-pass на 0.86м влево-вперёд с высоким выносом коленей, чистым разведением ног без клиппинга, шенкелем и ведущей рукой повода всадника, удержанием копья на враге и идеальным 0.0000 аудитом) — ждёт ревью.",
+        "approved_clips": 5,
+        "clips_approved": 5,
         "total_clips": 22,
-        "label": "4/22 ✓"
+        "label": "5/22 ✓"
       }
     },
     {
