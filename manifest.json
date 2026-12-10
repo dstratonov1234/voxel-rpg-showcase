@@ -5388,7 +5388,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "02. idle_broken V2 (36f loop @ 24fps, 0.0000 по всем метрикам аудита) одобрен пользователем: обессиленный боевой конь на широко расставленных ногах с опущенной шеей (+25.5°), вытянутой дышащей мордой и провисшими живыми поводьями; сгорбившийся над лукой седла всадник с рваным дыханием и тяжело опущенным к земле копьём (-28.5°, чистые зазоры от морды, ног и спальника, slot=1).",
+                "strengths": [
+                  "Мгновенно читаемый силуэт пробитой стойки: широко расставленные ноги коня, опущенная шея и провисшие кубические поводья",
+                  "Асимметричное тяжёлое дыхание всадника и коня, опущенное -28.5° копьё без перекрытия морды и без клиппинга с 360°",
+                  "Идеальный аудит 0.0000 (шов цикла, скольжение копыт, высота пола) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.vfanim",
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
               "vfa_bytes": 16097398,
@@ -5407,7 +5425,7 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 20,
+                "frames": 16,
                 "fps": 24,
                 "loop": true,
                 "hitstop_frame": -1,
@@ -5416,15 +5434,23 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6234536,
-                "avg_quads": 98493
+                "bytes": 7180580,
+                "avg_quads": 142783
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
+              "vfa_bytes": 7180580,
+              "frames": 16,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-10T17:42:53Z",
+              "note": "Authentic Muybridge 4-Beat Right-Lead Warhorse Gallop V1 (16f loop @ 24fps, glide_per_loop_z=2.10m, 0.0000-vox seam/slide/z_err): true 4-beat footfall sequence (bl -> br -> fl -> fr -> gathered airborne suspension with all 4 hooves tucked beneath belly!), exact 12.50 vox/frame treadmill ground lock, Muybridge counterbalancing neck nod on taut cubic reins, streaming tail S-wave, two-point forward cavalry charge seat with gyroscopically leveled +6.8 deg couched war-lance, gritty hoofbeat dirt puffs & slot=1 swap."
             },
             {
               "name": "approach_attack",
@@ -5969,15 +5995,20 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3286667,
-                "avg_quads": 96081
+                "bytes": 4815606,
+                "avg_quads": 139847
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_sheet.png",
+              "critique": null,
+              "vfa_bytes": 4815606,
+              "frames": 11,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-10T17:42:53Z"
             }
           },
           "weapon_styles": [
@@ -6153,7 +6184,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "02. idle_broken V2 (36f loop @ 24fps, 0.0000 по всем метрикам аудита) одобрен пользователем: обессиленный боевой конь на широко расставленных ногах с опущенной шеей (+25.5°), вытянутой дышащей мордой и провисшими живыми поводьями; сгорбившийся над лукой седла всадник с рваным дыханием и тяжело опущенным к земле копьём (-28.5°, чистые зазоры от морды, ног и спальника, slot=1).",
+                    "strengths": [
+                      "Мгновенно читаемый силуэт пробитой стойки: широко расставленные ноги коня, опущенная шея и провисшие кубические поводья",
+                      "Асимметричное тяжёлое дыхание всадника и коня, опущенное -28.5° копьё без перекрытия морды и без клиппинга с 360°",
+                      "Идеальный аудит 0.0000 (шов цикла, скольжение копыт, высота пола) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.vfanim",
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
                   "vfa_bytes": 16097398,
@@ -6172,7 +6221,7 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 20,
+                    "frames": 16,
                     "fps": 24,
                     "loop": true,
                     "hitstop_frame": -1,
@@ -6181,15 +6230,23 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6234536,
-                    "avg_quads": 98493
+                    "bytes": 7180580,
+                    "avg_quads": 142783
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
+                  "vfa_bytes": 7180580,
+                  "frames": 16,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-10T17:42:53Z",
+                  "note": "Authentic Muybridge 4-Beat Right-Lead Warhorse Gallop V1 (16f loop @ 24fps, glide_per_loop_z=2.10m, 0.0000-vox seam/slide/z_err): true 4-beat footfall sequence (bl -> br -> fl -> fr -> gathered airborne suspension with all 4 hooves tucked beneath belly!), exact 12.50 vox/frame treadmill ground lock, Muybridge counterbalancing neck nod on taut cubic reins, streaming tail S-wave, two-point forward cavalry charge seat with gyroscopically leveled +6.8 deg couched war-lance, gritty hoofbeat dirt puffs & slot=1 swap."
                 },
                 {
                   "name": "approach_attack",
@@ -6734,48 +6791,53 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3286667,
-                    "avg_quads": 96081
+                    "bytes": 4815606,
+                    "avg_quads": 139847
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_sheet.png",
+                  "critique": null,
+                  "vfa_bytes": 4815606,
+                  "frames": 11,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-10T17:42:53Z"
                 }
               },
               "progress": {
-                "approved_clips": 2,
+                "approved_clips": 3,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Собран 02. idle_broken V2 (36f loop, утомлённый конь на широко расставленных ногах с опущенной шеей и провисшими поводьями, сгорбившийся всадник с тяжело опущенным -28.5° копьём, аудит 0.0000) — ждёт ревью.",
-                "label": "2/22 ✓",
-                "clips_approved": 2
+                "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Собран 03. approach_run V1 (16f 4-тактный правосторонний галоп по Мейбриджу с фазой сгруппированного полёта, 0.0000 скольжение под glide 2.10м, гироскопическое копьё +6.8° и пыль из-под копыт) + approach_run_start (11f, аудит 0.0000) — ждёт ревью.",
+                "label": "3/22 ✓",
+                "clips_approved": 3
               }
             }
           ],
           "progress": {
-            "approved_clips": 2,
+            "approved_clips": 3,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Собран 02. idle_broken V2 (36f loop, утомлённый конь на широко расставленных ногах с опущенной шеей и провисшими поводьями, сгорбившийся всадник с тяжело опущенным -28.5° копьём, аудит 0.0000) — ждёт ревью.",
-            "label": "2/22 ✓",
-            "clips_approved": 2
+            "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Собран 03. approach_run V1 (16f 4-тактный правосторонний галоп по Мейбриджу с фазой сгруппированного полёта, 0.0000 скольжение под glide 2.10м, гироскопическое копьё +6.8° и пыль из-под копыт) + approach_run_start (11f, аудит 0.0000) — ждёт ревью.",
+            "label": "3/22 ✓",
+            "clips_approved": 3
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Собран 02. idle_broken V2 (36f loop, утомлённый конь на широко расставленных ногах с опущенной шеей и провисшими поводьями, сгорбившийся всадник с тяжело опущенным -28.5° копьём, аудит 0.0000) — ждёт ревью.",
-        "approved_clips": 2,
-        "clips_approved": 2,
+        "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Собран 03. approach_run V1 (16f 4-тактный правосторонний галоп по Мейбриджу с фазой сгруппированного полёта, 0.0000 скольжение под glide 2.10м, гироскопическое копьё +6.8° и пыль из-под копыт) + approach_run_start (11f, аудит 0.0000) — ждёт ревью.",
+        "approved_clips": 3,
+        "clips_approved": 3,
         "total_clips": 22,
-        "label": "2/22 ✓"
+        "label": "3/22 ✓"
       }
     },
     {
