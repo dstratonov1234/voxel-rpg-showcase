@@ -5242,12 +5242,12 @@
               "has_equip_slots": true,
               "palette_colors": 255,
               "voxel_m": 0.0105,
-              "bytes": 2208626,
-              "avg_quads": 141087
+              "bytes": 2173820,
+              "avg_quads": 139136
             },
-            "vfa_bytes": 2208626,
+            "vfa_bytes": 2173820,
             "frames": 5,
-            "updated_at": "2026-12-10T08:07:07Z"
+            "updated_at": "2026-12-10T17:32:59Z"
           },
           "clips": [
             {
@@ -5333,7 +5333,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "01. idle_close V2 (28f loop @ 24fps, 0.0000 по всем метрикам аудита) одобрен пользователем: боевой сбор коня «на заду», натянутые живые кубические поводья, боевой наклон всадника и опущенное на +12.9° копьё с чистыми зазорами от спальника (+17 vox) и головы коня, полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Классический боевой сбор коня на заду с заряженными скакательными суставами и статными передними ногами (0.0000 скольжение/высота)",
+                  "Нацеленное боевое копьё (+12.9°) с чистым зазором от спальника и незакрытой головой коня с 360°",
+                  "Туго натянутые живые кубические поводья, энергичная S-волна хвоста, трепет флажка и slot=1 свап оружия"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.vfanim",
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_cam.json",
               "vfa_bytes": 12271802,
@@ -5352,7 +5370,7 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 28,
+                "frames": 36,
                 "fps": 24,
                 "loop": true,
                 "hitstop_frame": -1,
@@ -5361,15 +5379,23 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9825344,
-                "avg_quads": 108781
+                "bytes": 16097398,
+                "avg_quads": 142409
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
+              "vfa_bytes": 16097398,
+              "frames": 36,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-10T17:32:59Z",
+              "note": "Valaris Guard-Broken Exhausted Mounted Stance V2 (36f loop @ 24fps, 0.0000-vox seam/slide/z_err): winded warhorse braced on wide camped-out splayed legs with drooped neck (+25.5 deg), outstretched gasping muzzle, and loose sagging cubic leather reins; slumped wounded rider bowed over pommel with ragged breathing heave and heavily drooping -28.5 deg war-lance clear of muzzle, foreleg & bedroll (+ full slot=1 live weapon swap)."
             },
             {
               "name": "approach_run",
@@ -5981,12 +6007,12 @@
                   "has_equip_slots": true,
                   "palette_colors": 255,
                   "voxel_m": 0.0105,
-                  "bytes": 2208626,
-                  "avg_quads": 141087
+                  "bytes": 2173820,
+                  "avg_quads": 139136
                 },
-                "vfa_bytes": 2208626,
+                "vfa_bytes": 2173820,
                 "frames": 5,
-                "updated_at": "2026-12-10T08:07:07Z"
+                "updated_at": "2026-12-10T17:32:59Z"
               },
               "clips": [
                 {
@@ -6072,7 +6098,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "01. idle_close V2 (28f loop @ 24fps, 0.0000 по всем метрикам аудита) одобрен пользователем: боевой сбор коня «на заду», натянутые живые кубические поводья, боевой наклон всадника и опущенное на +12.9° копьё с чистыми зазорами от спальника (+17 vox) и головы коня, полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Классический боевой сбор коня на заду с заряженными скакательными суставами и статными передними ногами (0.0000 скольжение/высота)",
+                      "Нацеленное боевое копьё (+12.9°) с чистым зазором от спальника и незакрытой головой коня с 360°",
+                      "Туго натянутые живые кубические поводья, энергичная S-волна хвоста, трепет флажка и slot=1 свап оружия"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.vfanim",
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_cam.json",
                   "vfa_bytes": 12271802,
@@ -6091,7 +6135,7 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 28,
+                    "frames": 36,
                     "fps": 24,
                     "loop": true,
                     "hitstop_frame": -1,
@@ -6100,15 +6144,23 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9825344,
-                    "avg_quads": 108781
+                    "bytes": 16097398,
+                    "avg_quads": 142409
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_broken_cam.json",
+                  "vfa_bytes": 16097398,
+                  "frames": 36,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-10T17:32:59Z",
+                  "note": "Valaris Guard-Broken Exhausted Mounted Stance V2 (36f loop @ 24fps, 0.0000-vox seam/slide/z_err): winded warhorse braced on wide camped-out splayed legs with drooped neck (+25.5 deg), outstretched gasping muzzle, and loose sagging cubic leather reins; slumped wounded rider bowed over pommel with ragged breathing heave and heavily drooping -28.5 deg war-lance clear of muzzle, foreleg & bedroll (+ full slot=1 live weapon swap)."
                 },
                 {
                   "name": "approach_run",
@@ -6694,36 +6746,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 1,
+                "approved_clips": 2,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Собран 01. idle_close V2 (28f loop, боевой сбор коня на заду, натянутые поводья, опущенное на +12.9° боевое копьё с чистыми зазорами, аудит 0.0000 по всем метрикам) — ждёт ревью.",
-                "label": "1/22 ✓",
-                "clips_approved": 1
+                "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Собран 02. idle_broken V2 (36f loop, утомлённый конь на широко расставленных ногах с опущенной шеей и провисшими поводьями, сгорбившийся всадник с тяжело опущенным -28.5° копьём, аудит 0.0000) — ждёт ревью.",
+                "label": "2/22 ✓",
+                "clips_approved": 2
               }
             }
           ],
           "progress": {
-            "approved_clips": 1,
+            "approved_clips": 2,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Собран 01. idle_close V2 (28f loop, боевой сбор коня на заду, натянутые поводья, опущенное на +12.9° боевое копьё с чистыми зазорами, аудит 0.0000 по всем метрикам) — ждёт ревью.",
-            "label": "1/22 ✓",
-            "clips_approved": 1
+            "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Собран 02. idle_broken V2 (36f loop, утомлённый конь на широко расставленных ногах с опущенной шеей и провисшими поводьями, сгорбившийся всадник с тяжело опущенным -28.5° копьём, аудит 0.0000) — ждёт ревью.",
+            "label": "2/22 ✓",
+            "clips_approved": 2
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Собран 01. idle_close V2 (28f loop, боевой сбор коня на заду, натянутые поводья, опущенное на +12.9° боевое копьё с чистыми зазорами, аудит 0.0000 по всем метрикам) — ждёт ревью.",
-        "approved_clips": 1,
-        "clips_approved": 1,
+        "latest_note": "2/22 ✓ (00. idle_far и 01. idle_close ОДОБРЕНЫ). Собран 02. idle_broken V2 (36f loop, утомлённый конь на широко расставленных ногах с опущенной шеей и провисшими поводьями, сгорбившийся всадник с тяжело опущенным -28.5° копьём, аудит 0.0000) — ждёт ревью.",
+        "approved_clips": 2,
+        "clips_approved": 2,
         "total_clips": 22,
-        "label": "1/22 ✓"
+        "label": "2/22 ✓"
       }
     },
     {
