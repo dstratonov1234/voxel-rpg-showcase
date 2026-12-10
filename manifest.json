@@ -3631,7 +3631,28 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_sheet.png",
-              "critique": null,
+              "critique": {
+                "clip": "hurt_light",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (21/22 ✓): Grounded Skirmisher Shoulder-Graze Flinch & Protective Bow-Keep (IDLE_CLOSE -> IDLE_CLOSE, 21f, root_delta=[0,0], end_hold=300ms). Обе ноги намертво держат позицию (0.000 скольжения на всех 21 кадрах), мгновенный удар по левому плечу/груди ровно на f01 со скользящими стальными искрами, тряской камеры и затухающей вибрацией тетивы (-3.4/+2.2/-1.2/+0.6) -> хлёсткий откид корпуса и головы назад-вправо (f03) с чистым выносом лука и стрелы -> глубокая сжатая группировка в коленях (f08) -> быстрый дисциплинированный возврат и точная посадка той же самой стрелы (weapon_hide=0.0 все 21 кадр) обратно на тетиву. 0 замечаний аудита, 0.0000-vox швы.",
+                "strengths": [
+                  "Чёткая посадка ног без потери позиции (0.000 скольжения), создающая яркий контраст между лёгким попаданием, отбросом clash_recoil и пробитием hurt_heavy_break",
+                  "Мгновенный читаемый отклик на удар ровно с f01: искры на груди, вибрация тетивы, откид головы/корпуса и защитная группировка на f08",
+                  "Непрерывная работа одной и той же стрелой на всех 21 кадрах без клиппинга лука и переразгиба рук",
+                  "Безупречный аудит (passed: True, 0 issues), проверенные 8-ракурсные крупные планы и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              },
               "vfa_bytes": 4366248,
               "frames": 21,
               "has_equip_slots": true,
@@ -3650,7 +3671,7 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 27,
+                "frames": 29,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -3658,20 +3679,24 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
+                "has_equip_slots": true,
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4270963,
-                "avg_quads": 47630
+                "bytes": 6270348,
+                "avg_quads": 66857
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_sheet.png",
               "critique": null,
-              "vfa_bytes": 5485449,
-              "frames": 27,
+              "vfa_bytes": 6270348,
+              "frames": 29,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-10 05:40 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
+              "note": "Guard-Shattering Knockback Collapse into Planted-Arrow Prop (IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, 29f, root_delta=[0.0, -0.168], end_hold=260ms): massive guard-breaking chest impact RIGHT at f01 (steel shatter burst, heavy camera shake, violent bowstring shudder -4.5/+3.2/-2.0/+1.2) -> rips both arms wide open knocking chest/helm far back with heavy over-stumbled rear boot catch (f07) & front boot slam onto exact IB_end.foot_l (f12) -> knees buckle low dropping tall yew bow slack-diagonal beside left knee while right hand flips the SAME war arrow (weapon_hide=0.0 all 29f) point-down and stabs the steel bodkin arrowhead straight into the stone floor at [-27.5, -12.5, 0.5] (f16 stone-grit puff) -> tired rear boot drags home onto IB_end.foot_r (f22) leaning on the 0.0000-vox pinned arrow directly into exact approved 02. idle_broken (0 issues, 0.0000-vox seams)."
             }
           ],
           "transitions": {
@@ -4894,7 +4919,28 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "clip": "hurt_light",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (21/22 ✓): Grounded Skirmisher Shoulder-Graze Flinch & Protective Bow-Keep (IDLE_CLOSE -> IDLE_CLOSE, 21f, root_delta=[0,0], end_hold=300ms). Обе ноги намертво держат позицию (0.000 скольжения на всех 21 кадрах), мгновенный удар по левому плечу/груди ровно на f01 со скользящими стальными искрами, тряской камеры и затухающей вибрацией тетивы (-3.4/+2.2/-1.2/+0.6) -> хлёсткий откид корпуса и головы назад-вправо (f03) с чистым выносом лука и стрелы -> глубокая сжатая группировка в коленях (f08) -> быстрый дисциплинированный возврат и точная посадка той же самой стрелы (weapon_hide=0.0 все 21 кадр) обратно на тетиву. 0 замечаний аудита, 0.0000-vox швы.",
+                    "strengths": [
+                      "Чёткая посадка ног без потери позиции (0.000 скольжения), создающая яркий контраст между лёгким попаданием, отбросом clash_recoil и пробитием hurt_heavy_break",
+                      "Мгновенный читаемый отклик на удар ровно с f01: искры на груди, вибрация тетивы, откид головы/корпуса и защитная группировка на f08",
+                      "Непрерывная работа одной и той же стрелой на всех 21 кадрах без клиппинга лука и переразгиба рук",
+                      "Безупречный аудит (passed: True, 0 issues), проверенные 8-ракурсные крупные планы и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  },
                   "vfa_bytes": 4366248,
                   "frames": 21,
                   "has_equip_slots": true,
@@ -4913,7 +4959,7 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 27,
+                    "frames": 29,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -4921,20 +4967,24 @@
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
+                    "has_equip_slots": true,
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4270963,
-                    "avg_quads": 47630
+                    "bytes": 6270348,
+                    "avg_quads": 66857
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 5485449,
-                  "frames": 27,
+                  "vfa_bytes": 6270348,
+                  "frames": 29,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-10 05:40 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
+                  "note": "Guard-Shattering Knockback Collapse into Planted-Arrow Prop (IDLE_CLOSE -> IDLE_BROKEN + dy=16.0, 29f, root_delta=[0.0, -0.168], end_hold=260ms): massive guard-breaking chest impact RIGHT at f01 (steel shatter burst, heavy camera shake, violent bowstring shudder -4.5/+3.2/-2.0/+1.2) -> rips both arms wide open knocking chest/helm far back with heavy over-stumbled rear boot catch (f07) & front boot slam onto exact IB_end.foot_l (f12) -> knees buckle low dropping tall yew bow slack-diagonal beside left knee while right hand flips the SAME war arrow (weapon_hide=0.0 all 29f) point-down and stabs the steel bodkin arrowhead straight into the stone floor at [-27.5, -12.5, 0.5] (f16 stone-grit puff) -> tired rear boot drags home onto IB_end.foot_r (f22) leaning on the 0.0000-vox pinned arrow directly into exact approved 02. idle_broken (0 issues, 0.0000-vox seams)."
                 }
               ],
               "transitions": {
@@ -4982,14 +5032,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 20,
+            "approved_clips": 21,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "19. clash_recoil APPROVED (20/22 ✓); 20. hurt_light ready for review (Grounded Skirmisher Shoulder-Graze Flinch, 21f, 0 issues)",
-            "label": "20/22 ✓",
-            "clips_approved": 20
+            "latest_note": "20. hurt_light APPROVED (21/22 ✓); final 22nd clip 21. hurt_heavy_break ready for review (Guard-Break Collapse into Planted-Arrow IDLE_BROKEN, 29f, 0 issues)",
+            "label": "21/22 ✓",
+            "clips_approved": 21
           }
         }
       ]
