@@ -3463,7 +3463,29 @@
               "updated_at": "2026-12-10 03:56 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-              "note": "Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): rebuilt from real Juttejutsu, Sai Jodan-Uke & Capo Ferro Main-Gauche martial biomechanics — archer steps off-line into a wide 52-vox bladed Tai Sabaki lunge, catches strike low dead-center in the barbed broadhead shoulder (z=+49, flipped +X, mid-shaft w_slide=-14), then explodes off-line (-50 deg bladed profile) driving his right arm into a wide, shoulder-level Jodan-Uke overhead deflecting roof far ahead of his face (0 chicken-wing cramping!) with a curved rising cold-steel crescent & skyward sparks before smoothly re-nocking the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
+              "note": "Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): rebuilt from real Juttejutsu, Sai Jodan-Uke & Capo Ferro Main-Gauche martial biomechanics — archer steps off-line into a wide 52-vox bladed Tai Sabaki lunge, catches strike low dead-center in the barbed broadhead shoulder (z=+49, flipped +X, mid-shaft w_slide=-14), then explodes off-line (-50 deg bladed profile) driving his right arm into a wide, shoulder-level Jodan-Uke overhead deflecting roof far ahead of his face (0 chicken-wing cramping!) with a curved rising cold-steel crescent & skyward sparks before smoothly re-nocking the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams).",
+              "critique": {
+                "clip": "parry_deflect",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (18/22 ✓): Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms). Построен по реальным боевым референсам (Ikkaku-ryu Juttejutsu, Sai Jodan-Uke, Capo Ferro Main-Gauche): широкий 52-воксельный выход с линии атаки (Tai Sabaki) с разворотом корпуса -50° в профиль, длинный тисовый лук уходит в левый противовес, а перевёрнутая стрела (+X, надёжный хват по середине древка w_slide=-14.0) подцепляет клинок ровно углом основания бодкина (z=+49, f05 вспышка контакта) и силовым высоким выносом руки Jodan-Uke (локоть на уровне плеча, без «куриного крыла» у лица) уводит удар вверх над головой с восходящим стальным серпом и искрами (f05..f12), затем плавно возвращает ту же стрелу обратно на тетиву (0 issues, 0.0000-vox швы).",
+                "strengths": [
+                  "Боевой выход с линии атаки (Tai Sabaki, 52-воксельный выпад, -50° профиль корпуса) и естественный противовес длинным луком в левой руке",
+                  "Уверенный хват по середине древка перевёрнутой стрелы (+X, w_slide=-14.0) с точным зацепом клинка основанием наконечника (z=+49) и мощным высоким блоком Jodan-Uke с выносом руки вперёд-вверх",
+                  "Непрерывная работа одной и той же стрелой на всех 27 кадрах (weapon_hide=0.0) с плавным перехватом обратно к хвостовику и посадкой на тетиву без колчана",
+                  "Безупречный аудит (passed: True, 0 issues), 8-ракурсный макро-QA и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "parry_counter",
@@ -3475,28 +3497,32 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 33,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 17,
                 "hitstop_ms": 85,
-                "end_hold_ms": 260,
+                "end_hold_ms": 360,
                 "has_ao": true,
                 "has_edge_convex": true,
+                "has_equip_slots": true,
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4948033,
-                "avg_quads": 47604
+                "bytes": 6846815,
+                "avg_quads": 64332
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_sheet.png",
               "critique": null,
-              "vfa_bytes": 6116119,
-              "frames": 31,
+              "vfa_bytes": 6846815,
+              "frames": 33,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-10 05:09 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
+              "note": "Juttejutsu Upward Hook-Parry into Point-Blank Legolas Arrow-Riposte Thrust (IDLE_CLOSE -> IDLE_CLOSE, 33f, hitstop=17, root_delta=[0,0], end_hold=360ms): opens identically to approved 17. parry_deflect (wide 52-vox Tai Sabaki lunge, flipped +X mid-shaft war arrow hooking incoming blade dead-center in barbed broadhead shoulder z=+49 on f05 and driving up into shoulder-level Jodan-Uke deflecting roof on f09), seamlessly channels torque into a tight right-flank spear chamber (f11..f13, inline grip slide w_slide=+11, zero forearm impalement), then lunges aggressively forward whipping hips & chest +56 deg to blast the barbed broadhead 1.52m straight forward into enemy chest on f17 HITSTOP with razor needle-core spiral lance & golden-steel impact starburst, followed by crisp barbed yank-back (f20) and grounded two-step SAME-arrow re-nock onto V-bowstring (weapon_hide=0.0 all 33f, 0 issues, 0.0000-vox seams)."
             },
             {
               "name": "clash_recoil",
@@ -4650,7 +4676,29 @@
                   "updated_at": "2026-12-10 03:56 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-                  "note": "Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): rebuilt from real Juttejutsu, Sai Jodan-Uke & Capo Ferro Main-Gauche martial biomechanics — archer steps off-line into a wide 52-vox bladed Tai Sabaki lunge, catches strike low dead-center in the barbed broadhead shoulder (z=+49, flipped +X, mid-shaft w_slide=-14), then explodes off-line (-50 deg bladed profile) driving his right arm into a wide, shoulder-level Jodan-Uke overhead deflecting roof far ahead of his face (0 chicken-wing cramping!) with a curved rising cold-steel crescent & skyward sparks before smoothly re-nocking the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
+                  "note": "Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): rebuilt from real Juttejutsu, Sai Jodan-Uke & Capo Ferro Main-Gauche martial biomechanics — archer steps off-line into a wide 52-vox bladed Tai Sabaki lunge, catches strike low dead-center in the barbed broadhead shoulder (z=+49, flipped +X, mid-shaft w_slide=-14), then explodes off-line (-50 deg bladed profile) driving his right arm into a wide, shoulder-level Jodan-Uke overhead deflecting roof far ahead of his face (0 chicken-wing cramping!) with a curved rising cold-steel crescent & skyward sparks before smoothly re-nocking the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams).",
+                  "critique": {
+                    "clip": "parry_deflect",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (18/22 ✓): Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms). Построен по реальным боевым референсам (Ikkaku-ryu Juttejutsu, Sai Jodan-Uke, Capo Ferro Main-Gauche): широкий 52-воксельный выход с линии атаки (Tai Sabaki) с разворотом корпуса -50° в профиль, длинный тисовый лук уходит в левый противовес, а перевёрнутая стрела (+X, надёжный хват по середине древка w_slide=-14.0) подцепляет клинок ровно углом основания бодкина (z=+49, f05 вспышка контакта) и силовым высоким выносом руки Jodan-Uke (локоть на уровне плеча, без «куриного крыла» у лица) уводит удар вверх над головой с восходящим стальным серпом и искрами (f05..f12), затем плавно возвращает ту же стрелу обратно на тетиву (0 issues, 0.0000-vox швы).",
+                    "strengths": [
+                      "Боевой выход с линии атаки (Tai Sabaki, 52-воксельный выпад, -50° профиль корпуса) и естественный противовес длинным луком в левой руке",
+                      "Уверенный хват по середине древка перевёрнутой стрелы (+X, w_slide=-14.0) с точным зацепом клинка основанием наконечника (z=+49) и мощным высоким блоком Jodan-Uke с выносом руки вперёд-вверх",
+                      "Непрерывная работа одной и той же стрелой на всех 27 кадрах (weapon_hide=0.0) с плавным перехватом обратно к хвостовику и посадкой на тетиву без колчана",
+                      "Безупречный аудит (passed: True, 0 issues), 8-ракурсный макро-QA и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "parry_counter",
@@ -4662,28 +4710,32 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 33,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 17,
                     "hitstop_ms": 85,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 360,
                     "has_ao": true,
                     "has_edge_convex": true,
+                    "has_equip_slots": true,
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4948033,
-                    "avg_quads": 47604
+                    "bytes": 6846815,
+                    "avg_quads": 64332
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 6116119,
-                  "frames": 31,
+                  "vfa_bytes": 6846815,
+                  "frames": 33,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-10 05:09 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
+                  "note": "Juttejutsu Upward Hook-Parry into Point-Blank Legolas Arrow-Riposte Thrust (IDLE_CLOSE -> IDLE_CLOSE, 33f, hitstop=17, root_delta=[0,0], end_hold=360ms): opens identically to approved 17. parry_deflect (wide 52-vox Tai Sabaki lunge, flipped +X mid-shaft war arrow hooking incoming blade dead-center in barbed broadhead shoulder z=+49 on f05 and driving up into shoulder-level Jodan-Uke deflecting roof on f09), seamlessly channels torque into a tight right-flank spear chamber (f11..f13, inline grip slide w_slide=+11, zero forearm impalement), then lunges aggressively forward whipping hips & chest +56 deg to blast the barbed broadhead 1.52m straight forward into enemy chest on f17 HITSTOP with razor needle-core spiral lance & golden-steel impact starburst, followed by crisp barbed yank-back (f20) and grounded two-step SAME-arrow re-nock onto V-bowstring (weapon_hide=0.0 all 33f, 0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "clash_recoil",
@@ -4830,14 +4882,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 17,
+            "approved_clips": 18,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect v6 ready for review (Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect, 0 issues)",
-            "label": "17/22 ✓",
-            "clips_approved": 17
+            "latest_note": "17. parry_deflect APPROVED (18/22 ✓); 18. parry_counter ready for review (Juttejutsu Upward Hook-Parry into Point-Blank Legolas Arrow-Riposte Thrust, 33f, hitstop=17, 0 issues)",
+            "label": "18/22 ✓",
+            "clips_approved": 18
           }
         }
       ]
