@@ -3515,7 +3515,28 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_sheet.png",
-              "critique": null,
+              "critique": {
+                "clip": "parry_counter",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (19/22 ✓): Juttejutsu Upward Hook-Parry into Point-Blank Legolas Arrow-Riposte Thrust (IDLE_CLOSE -> IDLE_CLOSE, 33f, hitstop=17, root_delta=[0,0], end_hold=360ms). Открывается идентично одобренному 17. parry_deflect (широкий 52-воксельный выход Tai Sabaki, подцеп клинка основанием наконечника z=+49 на f05 и силовой верхний отвод Jodan-Uke на f09), плавно переводит энергию отвода в плотный колющий замах у правого бедра с перехватом на линейный хват (w_slide=+11, f11..f13), затем делает агрессивный шаг вперёд с разворотом корпуса +56° и пробивает врага стрелой в упор (вынос 1.52 м на f17 HITSTOP с острой спиральной струёй, ударными кольцами и стально-золотой вспышкой), после чего резко выдёргивает ту же стрелу (weapon_hide=0.0 на всех 33 кадрах) и возвращает её на тетиву. 0 замечаний аудита, 0.0000-vox швы.",
+                "strengths": [
+                  "Бесшовное продолжение одобренного 17. parry_deflect: тот же боевой отвод Jodan-Uke (f05..f09) органично перетекает в колющий замах у бедра без лишних движений",
+                  "Хлёсткий выпад стрелой в упор в стиле Леголаса (f15..f17 HITSTOP) с мощным шагом вперёд, вложением корпуса (+56°) и чётким линейным хватом без протыкания предплечья",
+                  "Острый, читаемый VFX прокола (центральное лезвие потока, 3 воздушных спирали, парные ударные кольца и вспышка) + плавный двухшаговый отход и возврат той же самой стрелы на тетиву",
+                  "Чистый аудит (passed: True, 0 issues), проверенные 8-ракурсные крупные планы (f05/f09/f13/f15/f17/f24) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              },
               "vfa_bytes": 6846815,
               "frames": 33,
               "has_equip_slots": true,
@@ -3534,28 +3555,32 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 23,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 340,
                 "has_ao": true,
                 "has_edge_convex": true,
+                "has_equip_slots": true,
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3675328,
-                "avg_quads": 47792
+                "bytes": 5643345,
+                "avg_quads": 64412
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_sheet.png",
               "critique": null,
-              "vfa_bytes": 4726572,
-              "frames": 23,
+              "vfa_bytes": 5643345,
+              "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-10 05:17 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
+              "note": "Head-On Point-Blank Arrow & Bow-Stave Shock-Clash Recoil (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): aggressive forward clash step-in driving barbed war arrow (w_slide=+11, zero forearm impalement) and braced yew bow dead-center into enemy weapon at f05 (symmetric steel-clash starburst, expanding cold-steel shock-ring, camera jolt, and damped bowstring shudder -4.2/+3.0/-1.8/+1.2), followed by violent full-body shock recoil blowing both arms wide open with chest/head backward whiplash and a heavy two-step braking stagger (rear boot f09 + front catch f13 with grit dust, 23-vox total travel), then agile two-step skirmisher recovery gliding the SAME war arrow (weapon_hide=0.0 all 27f) back onto V-bowstring (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "hurt_light",
@@ -4728,7 +4753,28 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "clip": "parry_counter",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (19/22 ✓): Juttejutsu Upward Hook-Parry into Point-Blank Legolas Arrow-Riposte Thrust (IDLE_CLOSE -> IDLE_CLOSE, 33f, hitstop=17, root_delta=[0,0], end_hold=360ms). Открывается идентично одобренному 17. parry_deflect (широкий 52-воксельный выход Tai Sabaki, подцеп клинка основанием наконечника z=+49 на f05 и силовой верхний отвод Jodan-Uke на f09), плавно переводит энергию отвода в плотный колющий замах у правого бедра с перехватом на линейный хват (w_slide=+11, f11..f13), затем делает агрессивный шаг вперёд с разворотом корпуса +56° и пробивает врага стрелой в упор (вынос 1.52 м на f17 HITSTOP с острой спиральной струёй, ударными кольцами и стально-золотой вспышкой), после чего резко выдёргивает ту же стрелу (weapon_hide=0.0 на всех 33 кадрах) и возвращает её на тетиву. 0 замечаний аудита, 0.0000-vox швы.",
+                    "strengths": [
+                      "Бесшовное продолжение одобренного 17. parry_deflect: тот же боевой отвод Jodan-Uke (f05..f09) органично перетекает в колющий замах у бедра без лишних движений",
+                      "Хлёсткий выпад стрелой в упор в стиле Леголаса (f15..f17 HITSTOP) с мощным шагом вперёд, вложением корпуса (+56°) и чётким линейным хватом без протыкания предплечья",
+                      "Острый, читаемый VFX прокола (центральное лезвие потока, 3 воздушных спирали, парные ударные кольца и вспышка) + плавный двухшаговый отход и возврат той же самой стрелы на тетиву",
+                      "Чистый аудит (passed: True, 0 issues), проверенные 8-ракурсные крупные планы (f05/f09/f13/f15/f17/f24) и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  },
                   "vfa_bytes": 6846815,
                   "frames": 33,
                   "has_equip_slots": true,
@@ -4747,28 +4793,32 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 23,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 340,
                     "has_ao": true,
                     "has_edge_convex": true,
+                    "has_equip_slots": true,
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3675328,
-                    "avg_quads": 47792
+                    "bytes": 5643345,
+                    "avg_quads": 64412
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4726572,
-                  "frames": 23,
+                  "vfa_bytes": 5643345,
+                  "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-10 05:17 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
+                  "note": "Head-On Point-Blank Arrow & Bow-Stave Shock-Clash Recoil (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): aggressive forward clash step-in driving barbed war arrow (w_slide=+11, zero forearm impalement) and braced yew bow dead-center into enemy weapon at f05 (symmetric steel-clash starburst, expanding cold-steel shock-ring, camera jolt, and damped bowstring shudder -4.2/+3.0/-1.8/+1.2), followed by violent full-body shock recoil blowing both arms wide open with chest/head backward whiplash and a heavy two-step braking stagger (rear boot f09 + front catch f13 with grit dust, 23-vox total travel), then agile two-step skirmisher recovery gliding the SAME war arrow (weapon_hide=0.0 all 27f) back onto V-bowstring (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "hurt_light",
@@ -4882,14 +4932,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 18,
+            "approved_clips": 19,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "17. parry_deflect APPROVED (18/22 ✓); 18. parry_counter ready for review (Juttejutsu Upward Hook-Parry into Point-Blank Legolas Arrow-Riposte Thrust, 33f, hitstop=17, 0 issues)",
-            "label": "18/22 ✓",
-            "clips_approved": 18
+            "latest_note": "18. parry_counter APPROVED (19/22 ✓); 19. clash_recoil ready for review (Head-On Arrow & Bow Shock-Clash Recoil, 27f, 0 issues)",
+            "label": "19/22 ✓",
+            "clips_approved": 19
           }
         }
       ]
