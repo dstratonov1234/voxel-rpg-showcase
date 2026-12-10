@@ -5443,7 +5443,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "03. approach_run V3 (16f loop @ 24fps, glide 3.024 м, аудит 0.0000) и переход approach_run_start V3 (11f) одобрены пользователем: точный 16-кадровый галоп по Мейбриджу (duty factor 3/16, фаза сгруппированного полёта с поджатыми коленями и задними ногами под стременами, полное вытяжение передней ноги под морду и прямой вынос задних ног, раскрытый ганаш и горизонтальный хвост) + полуполевая посадка всадника с гашением 50% подброса и slot=1 свапом оружия.",
+                "strengths": [
+                  "1-в-1 совпадение силуэтов с 16-кадровым референсом Эдварда Мейбриджа (собранный полёт, толчок, полное вытяжение, мах)",
+                  "Настоящая полуполевая посадка всадника (part_offsets гасит 50% вертикального подброса, колени-амортизаторы, рука повода следует за ртом коня)",
+                  "Идеальный аудит 0.0000 (шов цикла, скольжение копыт, пол) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
               "vfa_bytes": 7368424,
@@ -5465,21 +5483,29 @@
                 "frames": 29,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 13,
-                "hitstop_ms": 85,
+                "hitstop_frame": 12,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9295753,
-                "avg_quads": 100330
+                "bytes": 13370254,
+                "avg_quads": 146195
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_sheet.png",
+              "critique": null,
+              "vfa_bytes": 13370254,
+              "frames": 29,
+              "has_equip_slots": true,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_cam.json",
+              "updated_at": "2026-12-10T19:21:38Z",
+              "note": "Valaris Couched-Lance Charge Impale + Cantle Recoil + Collected Warhorse Halt V2 (29f @ 24fps, hitstop=12/95ms, root_delta=0.798m, audit=OK slide=0.001/z_err=0.013): seamless 0.0000-vox entry from exact 03. approach_run f00 -> final bounding hind-drive stride & coiled armpit load (f00..f06) -> explosive razor-level couched war-lance thrust (+54 vox past stretched muzzle, strictly right of horse's right ear) with kinetic spear_pierce_streak, steel/wood impact sparks & front braking slam at f12 -> authentic Newton's 3rd Law cantle recoil & equine collected-halt 'sit on haunches' (all 4 hooves bolted flat on exact IDLE_CLOSE coords by f17, chin tucked against pulled left rein) -> exact 0.0000-vox settle into 01. idle_close + slot=1 live weapon swap."
             },
             {
               "name": "reposition_step",
@@ -6239,7 +6265,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "03. approach_run V3 (16f loop @ 24fps, glide 3.024 м, аудит 0.0000) и переход approach_run_start V3 (11f) одобрены пользователем: точный 16-кадровый галоп по Мейбриджу (duty factor 3/16, фаза сгруппированного полёта с поджатыми коленями и задними ногами под стременами, полное вытяжение передней ноги под морду и прямой вынос задних ног, раскрытый ганаш и горизонтальный хвост) + полуполевая посадка всадника с гашением 50% подброса и slot=1 свапом оружия.",
+                    "strengths": [
+                      "1-в-1 совпадение силуэтов с 16-кадровым референсом Эдварда Мейбриджа (собранный полёт, толчок, полное вытяжение, мах)",
+                      "Настоящая полуполевая посадка всадника (part_offsets гасит 50% вертикального подброса, колени-амортизаторы, рука повода следует за ртом коня)",
+                      "Идеальный аудит 0.0000 (шов цикла, скольжение копыт, пол) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
                   "vfa_bytes": 7368424,
@@ -6261,21 +6305,29 @@
                     "frames": 29,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 13,
-                    "hitstop_ms": 85,
+                    "hitstop_frame": 12,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9295753,
-                    "avg_quads": 100330
+                    "bytes": 13370254,
+                    "avg_quads": 146195
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_sheet.png",
+                  "critique": null,
+                  "vfa_bytes": 13370254,
+                  "frames": 29,
+                  "has_equip_slots": true,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_attack_cam.json",
+                  "updated_at": "2026-12-10T19:21:38Z",
+                  "note": "Valaris Couched-Lance Charge Impale + Cantle Recoil + Collected Warhorse Halt V2 (29f @ 24fps, hitstop=12/95ms, root_delta=0.798m, audit=OK slide=0.001/z_err=0.013): seamless 0.0000-vox entry from exact 03. approach_run f00 -> final bounding hind-drive stride & coiled armpit load (f00..f06) -> explosive razor-level couched war-lance thrust (+54 vox past stretched muzzle, strictly right of horse's right ear) with kinetic spear_pierce_streak, steel/wood impact sparks & front braking slam at f12 -> authentic Newton's 3rd Law cantle recoil & equine collected-halt 'sit on haunches' (all 4 hooves bolted flat on exact IDLE_CLOSE coords by f17, chin tucked against pulled left rein) -> exact 0.0000-vox settle into 01. idle_close + slot=1 live weapon swap."
                 },
                 {
                   "name": "reposition_step",
@@ -6808,36 +6860,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 3,
+                "approved_clips": 4,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Пересобран 03. approach_run V3 по рефам Мейбриджа и посадке кавалериста (16f полный 4-тактный галоп с duty factor 3/16, полным выносом передней ноги под вытянутую морду и прямым вылетом задних ног, собранным подвисанием под стременами, полуполевой посадкой всадника с гашением 50% подброса, вытянутой рукой повода, glide 3.024м и 0.0000 аудитом) + approach_run_start V3 (11f, аудит 0.0000) — ждёт ревью.",
-                "label": "3/22 ✓",
-                "clips_approved": 3
+                "latest_note": "4/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run + approach_run_start). Собран 04. approach_attack V2 (29f таранный удар кавалерийским копьём с галопа: бесшовный вход из approach_run f00, замах под плечо и взрывной выпад на hitstop f12 с искрами и потоком воздуха, отдача всадника в высокую заднюю луку седла и торможение коня на заду с осаживанием повода, 0.001 скольжение копыт, бесшовный выход в idle_close) — ждёт ревью.",
+                "label": "4/22 ✓",
+                "clips_approved": 4
               }
             }
           ],
           "progress": {
-            "approved_clips": 3,
+            "approved_clips": 4,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Пересобран 03. approach_run V3 по рефам Мейбриджа и посадке кавалериста (16f полный 4-тактный галоп с duty factor 3/16, полным выносом передней ноги под вытянутую морду и прямым вылетом задних ног, собранным подвисанием под стременами, полуполевой посадкой всадника с гашением 50% подброса, вытянутой рукой повода, glide 3.024м и 0.0000 аудитом) + approach_run_start V3 (11f, аудит 0.0000) — ждёт ревью.",
-            "label": "3/22 ✓",
-            "clips_approved": 3
+            "latest_note": "4/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run + approach_run_start). Собран 04. approach_attack V2 (29f таранный удар кавалерийским копьём с галопа: бесшовный вход из approach_run f00, замах под плечо и взрывной выпад на hitstop f12 с искрами и потоком воздуха, отдача всадника в высокую заднюю луку седла и торможение коня на заду с осаживанием повода, 0.001 скольжение копыт, бесшовный выход в idle_close) — ждёт ревью.",
+            "label": "4/22 ✓",
+            "clips_approved": 4
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Пересобран 03. approach_run V3 по рефам Мейбриджа и посадке кавалериста (16f полный 4-тактный галоп с duty factor 3/16, полным выносом передней ноги под вытянутую морду и прямым вылетом задних ног, собранным подвисанием под стременами, полуполевой посадкой всадника с гашением 50% подброса, вытянутой рукой повода, glide 3.024м и 0.0000 аудитом) + approach_run_start V3 (11f, аудит 0.0000) — ждёт ревью.",
-        "approved_clips": 3,
-        "clips_approved": 3,
+        "latest_note": "4/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run + approach_run_start). Собран 04. approach_attack V2 (29f таранный удар кавалерийским копьём с галопа: бесшовный вход из approach_run f00, замах под плечо и взрывной выпад на hitstop f12 с искрами и потоком воздуха, отдача всадника в высокую заднюю луку седла и торможение коня на заду с осаживанием повода, 0.001 скольжение копыт, бесшовный выход в idle_close) — ждёт ревью.",
+        "approved_clips": 4,
+        "clips_approved": 4,
         "total_clips": 22,
-        "label": "3/22 ✓"
+        "label": "4/22 ✓"
       }
     },
     {
