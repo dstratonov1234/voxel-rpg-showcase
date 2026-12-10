@@ -3449,21 +3449,21 @@
                 "has_edge_convex": true,
                 "centered_xy": true,
                 "has_equip_slots": true,
-                "palette_colors": 254,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5451044,
-                "avg_quads": 62651
+                "bytes": 5537994,
+                "avg_quads": 63578
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
-              "vfa_bytes": 5451044,
+              "vfa_bytes": 5537994,
               "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-10 01:09 UTC",
+              "updated_at": "2026-12-10 02:45 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-              "note": "Aggressive Cross-Stave Whip-Deflect Sweep (No Arrow) & Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): proactive forward step catching strike cleanly on two-handed diagonal bow stave (f04 starburst flash), violent +60-deg torso-twist sweeping bow stave wide left with sculpted silver-steel crescent ribbons & outward sparks (f04..f08) -> honest hollow-quiver reload (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams)."
+              "note": "Arrow-Dirk Fencing Whip-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left out of harm's way while right hand draws the nocked war arrow like a steel-tipped parrying dirk across front-left (f05 clang starburst), explosively whips it wide right with an unbroken razor cold-steel slash crescent & outward golden sparks into an open duelist stance (f09..f12), then seamlessly returns the SAME arrow straight onto the bowstring (weapon_hide=0 all 27f, 0 issues, 0.0000-vox seams)."
             },
             {
               "name": "parry_counter",
@@ -4636,21 +4636,21 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5451044,
-                    "avg_quads": 62651
+                    "bytes": 5537994,
+                    "avg_quads": 63578
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
-                  "vfa_bytes": 5451044,
+                  "vfa_bytes": 5537994,
                   "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-10 01:09 UTC",
+                  "updated_at": "2026-12-10 02:45 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-                  "note": "Aggressive Cross-Stave Whip-Deflect Sweep (No Arrow) & Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): proactive forward step catching strike cleanly on two-handed diagonal bow stave (f04 starburst flash), violent +60-deg torso-twist sweeping bow stave wide left with sculpted silver-steel crescent ribbons & outward sparks (f04..f08) -> honest hollow-quiver reload (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams)."
+                  "note": "Arrow-Dirk Fencing Whip-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left out of harm's way while right hand draws the nocked war arrow like a steel-tipped parrying dirk across front-left (f05 clang starburst), explosively whips it wide right with an unbroken razor cold-steel slash crescent & outward golden sparks into an open duelist stance (f09..f12), then seamlessly returns the SAME arrow straight onto the bowstring (weapon_hide=0 all 27f, 0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "parry_counter",
@@ -4835,7 +4835,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect ready for review (Aggressive Cross-Stave Whip-Deflect Sweep, 0 issues)",
+            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect v2 ready for review (Arrow-Dirk Fencing Whip-Deflect & Same-Arrow Re-Nock, 0 issues)",
             "label": "17/22 ✓",
             "clips_approved": 17
           }
