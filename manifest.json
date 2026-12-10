@@ -3451,19 +3451,19 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5456576,
-                "avg_quads": 62740
+                "bytes": 5535478,
+                "avg_quads": 63573
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
-              "vfa_bytes": 5456576,
+              "vfa_bytes": 5535478,
               "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-10 03:34 UTC",
+              "updated_at": "2026-12-10 03:56 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-              "note": "Flipped Crosswise Arrowhead-Shoulder Upward Hook-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left while archer coils low gripping the flipped arrow crosswise (+X, mid-shaft w_slide=-15, barbed steel broadhead pointing front-left across center, fletching outward-right), hooks the incoming strike directly in the barbed broadhead shoulder angle (z=+49, f05 clang flash), then drives explosively skyward flicking the blow +80 vox overhead (z=88->168, f09..f12) with a rising cold-steel crescent & skyward sparks before smoothly returning the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
+              "note": "Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): rebuilt from real Juttejutsu, Sai Jodan-Uke & Capo Ferro Main-Gauche martial biomechanics — archer steps off-line into a wide 52-vox bladed Tai Sabaki lunge, catches strike low dead-center in the barbed broadhead shoulder (z=+49, flipped +X, mid-shaft w_slide=-14), then explodes off-line (-50 deg bladed profile) driving his right arm into a wide, shoulder-level Jodan-Uke overhead deflecting roof far ahead of his face (0 chicken-wing cramping!) with a curved rising cold-steel crescent & skyward sparks before smoothly re-nocking the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "parry_counter",
@@ -4638,19 +4638,19 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5456576,
-                    "avg_quads": 62740
+                    "bytes": 5535478,
+                    "avg_quads": 63573
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
-                  "vfa_bytes": 5456576,
+                  "vfa_bytes": 5535478,
                   "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-10 03:34 UTC",
+                  "updated_at": "2026-12-10 03:56 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-                  "note": "Flipped Crosswise Arrowhead-Shoulder Upward Hook-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left while archer coils low gripping the flipped arrow crosswise (+X, mid-shaft w_slide=-15, barbed steel broadhead pointing front-left across center, fletching outward-right), hooks the incoming strike directly in the barbed broadhead shoulder angle (z=+49, f05 clang flash), then drives explosively skyward flicking the blow +80 vox overhead (z=88->168, f09..f12) with a rising cold-steel crescent & skyward sparks before smoothly returning the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
+                  "note": "Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): rebuilt from real Juttejutsu, Sai Jodan-Uke & Capo Ferro Main-Gauche martial biomechanics — archer steps off-line into a wide 52-vox bladed Tai Sabaki lunge, catches strike low dead-center in the barbed broadhead shoulder (z=+49, flipped +X, mid-shaft w_slide=-14), then explodes off-line (-50 deg bladed profile) driving his right arm into a wide, shoulder-level Jodan-Uke overhead deflecting roof far ahead of his face (0 chicken-wing cramping!) with a curved rising cold-steel crescent & skyward sparks before smoothly re-nocking the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "parry_counter",
@@ -4835,7 +4835,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect v5 ready for review (Flipped Crosswise Arrowhead-Shoulder Upward Hook-Deflect, 0 issues)",
+            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect v6 ready for review (Juttejutsu / Sai Jodan-Uke Barbed-Shoulder Upward Hook-Deflect, 0 issues)",
             "label": "17/22 ✓",
             "clips_approved": 17
           }
