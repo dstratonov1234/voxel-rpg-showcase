@@ -5773,7 +5773,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms, идеальный 0.0000 аудит) одобрен пользователем: 3-ударная серия с эскалацией — быстрый укол f07 -> восходящий срез лезвием f14 с металлическим серпом -> классическая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху вниз f24 + полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Чёткая 3-тактная эскалация с разными векторами ударов (прямой укол -> восходящий серп-срез -> свеча Levade и пробой сверху вниз)",
+                  "Тройной grounded 90s OVA VFX (поток укола, серп строго от лезвия, тяжёлые искры, щепки и пыль от обеих пар копыт)",
+                  "Идеальный 0.0000 аудит (шов, скольжение, пол, max_ang 30.6°/f) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.vfanim",
               "vfa_bytes": 16601528,
               "frames": 35,
@@ -5796,20 +5814,28 @@
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 18,
-                "hitstop_ms": 85,
-                "end_hold_ms": 260,
+                "hitstop_ms": 105,
+                "end_hold_ms": 280,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 10346379,
-                "avg_quads": 104566
+                "bytes": 15102343,
+                "avg_quads": 154378
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
+              "vfa_bytes": 15102343,
+              "frames": 31,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
+              "updated_at": "2026-12-10T22:28:20Z",
+              "note": "Heavy Pesade Overhead Downward Cleave + Warhorse Trample Slam V1 (31f @ 24fps, hitstop=18/105ms, 0.0000-vox seam/slide/z_err): unmistakable guard-breaking heavy smash: slow 12f telegraphed gathering into proud -23.5 deg Pesade rear (both front knees tucked z=48/44, hind hooves bolted 0.0000 with push-off dust) while hoisting the 2.55m war-lance sky-high outside right shoulder (tip_z=369, helm clr >=24 vox) with 2f tension hang (f10..f12) -> cataclysmic double-forehoof slam (fr -28, fl -22) + colossal 320-vox vertical-diagonal downward cleave (z=369 -> z=46) carving a thick forged-steel crescent strictly off the 50-vox leaf blade into heavy sparks, wood splinters & twin cobblestone shockwave dust (f18) -> weighty 3f impact hold & deliberate recovery into exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "skill",
@@ -6725,7 +6751,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms, идеальный 0.0000 аудит) одобрен пользователем: 3-ударная серия с эскалацией — быстрый укол f07 -> восходящий срез лезвием f14 с металлическим серпом -> классическая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху вниз f24 + полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Чёткая 3-тактная эскалация с разными векторами ударов (прямой укол -> восходящий серп-срез -> свеча Levade и пробой сверху вниз)",
+                      "Тройной grounded 90s OVA VFX (поток укола, серп строго от лезвия, тяжёлые искры, щепки и пыль от обеих пар копыт)",
+                      "Идеальный 0.0000 аудит (шов, скольжение, пол, max_ang 30.6°/f) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.vfanim",
                   "vfa_bytes": 16601528,
                   "frames": 35,
@@ -6748,20 +6792,28 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 18,
-                    "hitstop_ms": 85,
-                    "end_hold_ms": 260,
+                    "hitstop_ms": 105,
+                    "end_hold_ms": 280,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 10346379,
-                    "avg_quads": 104566
+                    "bytes": 15102343,
+                    "avg_quads": 154378
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
+                  "vfa_bytes": 15102343,
+                  "frames": 31,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
+                  "updated_at": "2026-12-10T22:28:20Z",
+                  "note": "Heavy Pesade Overhead Downward Cleave + Warhorse Trample Slam V1 (31f @ 24fps, hitstop=18/105ms, 0.0000-vox seam/slide/z_err): unmistakable guard-breaking heavy smash: slow 12f telegraphed gathering into proud -23.5 deg Pesade rear (both front knees tucked z=48/44, hind hooves bolted 0.0000 with push-off dust) while hoisting the 2.55m war-lance sky-high outside right shoulder (tip_z=369, helm clr >=24 vox) with 2f tension hang (f10..f12) -> cataclysmic double-forehoof slam (fr -28, fl -22) + colossal 320-vox vertical-diagonal downward cleave (z=369 -> z=46) carving a thick forged-steel crescent strictly off the 50-vox leaf blade into heavy sparks, wood splinters & twin cobblestone shockwave dust (f18) -> weighty 3f impact hold & deliberate recovery into exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "skill",
@@ -7120,36 +7172,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 9,
+                "approved_clips": 10,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "9/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1 и 08. attack_2_followup). Собран 09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms — 3-ударная комбо-серия с высоким Levade-финишером: 1) быстрый укол f07 -> 2) восходящий серп-срез лезвием f14 -> 3) высокая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху-вниз f24, тройной VFX и идеальный 0.0000 аудит) — ждёт ревью.",
-                "label": "9/22 ✓",
-                "clips_approved": 9
+                "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Собран 10. attack_heavy_smash V1 (31f @ 24fps, hitstop f18/105ms — тяжёлый пробивающий сокрушительный удар: долгий выразительный замах в высокой свече Pesade -23.5° с копьём вертикально вверх над правым плечом -> сокрушительный двойной топот передних копыт и гигантский 320-vox рубящий удар сверху вниз с мощным стальным серпом, искрами, щепками и ударной пылью + идеальный 0.0000 аудит) — ждёт ревью.",
+                "label": "10/22 ✓",
+                "clips_approved": 10
               }
             }
           ],
           "progress": {
-            "approved_clips": 9,
+            "approved_clips": 10,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "9/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1 и 08. attack_2_followup). Собран 09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms — 3-ударная комбо-серия с высоким Levade-финишером: 1) быстрый укол f07 -> 2) восходящий серп-срез лезвием f14 -> 3) высокая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху-вниз f24, тройной VFX и идеальный 0.0000 аудит) — ждёт ревью.",
-            "label": "9/22 ✓",
-            "clips_approved": 9
+            "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Собран 10. attack_heavy_smash V1 (31f @ 24fps, hitstop f18/105ms — тяжёлый пробивающий сокрушительный удар: долгий выразительный замах в высокой свече Pesade -23.5° с копьём вертикально вверх над правым плечом -> сокрушительный двойной топот передних копыт и гигантский 320-vox рубящий удар сверху вниз с мощным стальным серпом, искрами, щепками и ударной пылью + идеальный 0.0000 аудит) — ждёт ревью.",
+            "label": "10/22 ✓",
+            "clips_approved": 10
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "9/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1 и 08. attack_2_followup). Собран 09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms — 3-ударная комбо-серия с высоким Levade-финишером: 1) быстрый укол f07 -> 2) восходящий серп-срез лезвием f14 -> 3) высокая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху-вниз f24, тройной VFX и идеальный 0.0000 аудит) — ждёт ревью.",
-        "approved_clips": 9,
-        "clips_approved": 9,
+        "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Собран 10. attack_heavy_smash V1 (31f @ 24fps, hitstop f18/105ms — тяжёлый пробивающий сокрушительный удар: долгий выразительный замах в высокой свече Pesade -23.5° с копьём вертикально вверх над правым плечом -> сокрушительный двойной топот передних копыт и гигантский 320-vox рубящий удар сверху вниз с мощным стальным серпом, искрами, щепками и ударной пылью + идеальный 0.0000 аудит) — ждёт ревью.",
+        "approved_clips": 10,
+        "clips_approved": 10,
         "total_clips": 22,
-        "label": "9/22 ✓"
+        "label": "10/22 ✓"
       }
     },
     {
