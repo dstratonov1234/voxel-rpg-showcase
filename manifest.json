@@ -5810,11 +5810,11 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 41,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": 18,
-                "hitstop_ms": 105,
+                "hitstop_ms": 110,
                 "end_hold_ms": 280,
                 "has_ao": true,
                 "has_edge_convex": true,
@@ -5822,20 +5822,20 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 15102343,
-                "avg_quads": 154378
+                "bytes": 20970488,
+                "avg_quads": 162227
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_sheet.png",
               "critique": null,
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
-              "vfa_bytes": 15102343,
-              "frames": 31,
+              "vfa_bytes": 20970488,
+              "frames": 41,
               "has_equip_slots": true,
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
-              "updated_at": "2026-12-10T22:28:20Z",
-              "note": "Heavy Pesade Overhead Downward Cleave + Warhorse Trample Slam V1 (31f @ 24fps, hitstop=18/105ms, 0.0000-vox seam/slide/z_err): unmistakable guard-breaking heavy smash: slow 12f telegraphed gathering into proud -23.5 deg Pesade rear (both front knees tucked z=48/44, hind hooves bolted 0.0000 with push-off dust) while hoisting the 2.55m war-lance sky-high outside right shoulder (tip_z=369, helm clr >=24 vox) with 2f tension hang (f10..f12) -> cataclysmic double-forehoof slam (fr -28, fl -22) + colossal 320-vox vertical-diagonal downward cleave (z=369 -> z=46) carving a thick forged-steel crescent strictly off the 50-vox leaf blade into heavy sparks, wood splinters & twin cobblestone shockwave dust (f18) -> weighty 3f impact hold & deliberate recovery into exact IDLE_CLOSE + slot=1 live weapon swap."
+              "updated_at": "2026-12-10T22:41:18Z",
+              "note": "360-deg Warhorse Battle Pirouette -> Explosive Double Hind-Leg Croupade Kick + Iron Butt-Spike Drive V2 (41f @ 24fps, hitstop=18/110ms, 0.0000-vox seam/slide/z_err, audit=OK): breaks completely away from stationary downward swings — warhorse surges forward-left across the arena floor spinning 180 deg on crisp zero-slide hooves, braces both front hooves hard into cobblestones, and FIRES BOTH IRON-SHOD HIND LEGS STRAIGHT INTO THE ENEMY (y=-171, z=98..106) with twin wind-streaks, triple iron-shoe impact sparks & wood splinters while the lancer twists fiercely driving the iron butt-spike (sauroter) backward over the croup -> lands cleanly & completes the continuous 360-deg battle pirouette back into exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "skill",
@@ -6788,11 +6788,11 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 41,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 18,
-                    "hitstop_ms": 105,
+                    "hitstop_ms": 110,
                     "end_hold_ms": 280,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -6800,20 +6800,20 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 15102343,
-                    "avg_quads": 154378
+                    "bytes": 20970488,
+                    "avg_quads": 162227
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_sheet.png",
                   "critique": null,
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash.vfanim",
-                  "vfa_bytes": 15102343,
-                  "frames": 31,
+                  "vfa_bytes": 20970488,
+                  "frames": 41,
                   "has_equip_slots": true,
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_heavy_smash_cam.json",
-                  "updated_at": "2026-12-10T22:28:20Z",
-                  "note": "Heavy Pesade Overhead Downward Cleave + Warhorse Trample Slam V1 (31f @ 24fps, hitstop=18/105ms, 0.0000-vox seam/slide/z_err): unmistakable guard-breaking heavy smash: slow 12f telegraphed gathering into proud -23.5 deg Pesade rear (both front knees tucked z=48/44, hind hooves bolted 0.0000 with push-off dust) while hoisting the 2.55m war-lance sky-high outside right shoulder (tip_z=369, helm clr >=24 vox) with 2f tension hang (f10..f12) -> cataclysmic double-forehoof slam (fr -28, fl -22) + colossal 320-vox vertical-diagonal downward cleave (z=369 -> z=46) carving a thick forged-steel crescent strictly off the 50-vox leaf blade into heavy sparks, wood splinters & twin cobblestone shockwave dust (f18) -> weighty 3f impact hold & deliberate recovery into exact IDLE_CLOSE + slot=1 live weapon swap."
+                  "updated_at": "2026-12-10T22:41:18Z",
+                  "note": "360-deg Warhorse Battle Pirouette -> Explosive Double Hind-Leg Croupade Kick + Iron Butt-Spike Drive V2 (41f @ 24fps, hitstop=18/110ms, 0.0000-vox seam/slide/z_err, audit=OK): breaks completely away from stationary downward swings — warhorse surges forward-left across the arena floor spinning 180 deg on crisp zero-slide hooves, braces both front hooves hard into cobblestones, and FIRES BOTH IRON-SHOD HIND LEGS STRAIGHT INTO THE ENEMY (y=-171, z=98..106) with twin wind-streaks, triple iron-shoe impact sparks & wood splinters while the lancer twists fiercely driving the iron butt-spike (sauroter) backward over the croup -> lands cleanly & completes the continuous 360-deg battle pirouette back into exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "skill",
@@ -7177,7 +7177,7 @@
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Собран 10. attack_heavy_smash V1 (31f @ 24fps, hitstop f18/105ms — тяжёлый пробивающий сокрушительный удар: долгий выразительный замах в высокой свече Pesade -23.5° с копьём вертикально вверх над правым плечом -> сокрушительный двойной топот передних копыт и гигантский 320-vox рубящий удар сверху вниз с мощным стальным серпом, искрами, щепками и ударной пылью + идеальный 0.0000 аудит) — ждёт ревью.",
+                "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Полностью переработан 10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms — боевой пируэт коня на 360° с перемещением по арене и сокрушительный удар обеими подкованными задними ногами в грудь противника + выпад обратной стороной копья, тройные искры, щепки, потоки ветра от копыт и 0.0000 аудит без скольжения) — ждёт ревью.",
                 "label": "10/22 ✓",
                 "clips_approved": 10
               }
@@ -7189,7 +7189,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Собран 10. attack_heavy_smash V1 (31f @ 24fps, hitstop f18/105ms — тяжёлый пробивающий сокрушительный удар: долгий выразительный замах в высокой свече Pesade -23.5° с копьём вертикально вверх над правым плечом -> сокрушительный двойной топот передних копыт и гигантский 320-vox рубящий удар сверху вниз с мощным стальным серпом, искрами, щепками и ударной пылью + идеальный 0.0000 аудит) — ждёт ревью.",
+            "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Полностью переработан 10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms — боевой пируэт коня на 360° с перемещением по арене и сокрушительный удар обеими подкованными задними ногами в грудь противника + выпад обратной стороной копья, тройные искры, щепки, потоки ветра от копыт и 0.0000 аудит без скольжения) — ждёт ревью.",
             "label": "10/22 ✓",
             "clips_approved": 10
           }
@@ -7197,7 +7197,7 @@
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Собран 10. attack_heavy_smash V1 (31f @ 24fps, hitstop f18/105ms — тяжёлый пробивающий сокрушительный удар: долгий выразительный замах в высокой свече Pesade -23.5° с копьём вертикально вверх над правым плечом -> сокрушительный двойной топот передних копыт и гигантский 320-vox рубящий удар сверху вниз с мощным стальным серпом, искрами, щепками и ударной пылью + идеальный 0.0000 аудит) — ждёт ревью.",
+        "latest_note": "10/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup и 09. attack_3_combo). Полностью переработан 10. attack_heavy_smash V2 (41f @ 24fps, hitstop f18/110ms — боевой пируэт коня на 360° с перемещением по арене и сокрушительный удар обеими подкованными задними ногами в грудь противника + выпад обратной стороной копья, тройные искры, щепки, потоки ветра от копыт и 0.0000 аудит без скольжения) — ждёт ревью.",
         "approved_clips": 10,
         "clips_approved": 10,
         "total_clips": 22,
