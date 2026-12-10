@@ -5437,8 +5437,8 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7180580,
-                "avg_quads": 142783
+                "bytes": 7368424,
+                "avg_quads": 145751
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.gif",
@@ -5446,11 +5446,11 @@
               "critique": null,
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
-              "vfa_bytes": 7180580,
+              "vfa_bytes": 7368424,
               "frames": 16,
               "has_equip_slots": true,
-              "updated_at": "2026-12-10T17:42:53Z",
-              "note": "Authentic Muybridge 4-Beat Right-Lead Warhorse Gallop V1 (16f loop @ 24fps, glide_per_loop_z=2.10m, 0.0000-vox seam/slide/z_err): true 4-beat footfall sequence (bl -> br -> fl -> fr -> gathered airborne suspension with all 4 hooves tucked beneath belly!), exact 12.50 vox/frame treadmill ground lock, Muybridge counterbalancing neck nod on taut cubic reins, streaming tail S-wave, two-point forward cavalry charge seat with gyroscopically leveled +6.8 deg couched war-lance, gritty hoofbeat dirt puffs & slot=1 swap."
+              "updated_at": "2026-12-10T19:03:25Z",
+              "note": "Exact Muybridge 16-Frame Warhorse Gallop + Two-Point Cavalry Charge V3 (16f loop @ 24fps, glide_per_loop_z=3.024m / 18.0 vox/f, 0.0000-vox seam/slide/z_err): true 3-frame full-gallop duty factor (3/16 = 18.75%) with full-body flying extension (front lead shooting straight under outstretched nose b=7 deg, both hind legs streaming straight behind rump b=8 deg), tight gathered airborne suspension (front knees tucked ~100 deg under chest, hind hooves deep under stirrups), aerodynamic stretched neck (+25 deg) & opened throatlatch muzzle (-45 deg), horizontal streaming tail (+64 deg), and authentic Two-Point Cavalry Charge Seat (pelvis centered over saddle pocket counter-isolating 50% of horse vertical surge, ~40 deg predatory forward lean, balanced stirrup boots under hips, elastic left rein arm following horse crest, gyroscopically leveled +4.7 deg couched war-lance, earthy hoofbeat dust puffs & slot=1 swap)."
             },
             {
               "name": "approach_attack",
@@ -5998,17 +5998,17 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4815606,
-                "avg_quads": 139847
+                "bytes": 4849632,
+                "avg_quads": 140586
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_sheet.png",
               "critique": null,
-              "vfa_bytes": 4815606,
+              "vfa_bytes": 4849632,
               "frames": 11,
               "has_equip_slots": true,
-              "updated_at": "2026-12-10T17:42:53Z"
+              "updated_at": "2026-12-10T19:03:25Z"
             }
           },
           "weapon_styles": [
@@ -6233,8 +6233,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7180580,
-                    "avg_quads": 142783
+                    "bytes": 7368424,
+                    "avg_quads": 145751
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.gif",
@@ -6242,11 +6242,11 @@
                   "critique": null,
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run.vfanim",
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_cam.json",
-                  "vfa_bytes": 7180580,
+                  "vfa_bytes": 7368424,
                   "frames": 16,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-10T17:42:53Z",
-                  "note": "Authentic Muybridge 4-Beat Right-Lead Warhorse Gallop V1 (16f loop @ 24fps, glide_per_loop_z=2.10m, 0.0000-vox seam/slide/z_err): true 4-beat footfall sequence (bl -> br -> fl -> fr -> gathered airborne suspension with all 4 hooves tucked beneath belly!), exact 12.50 vox/frame treadmill ground lock, Muybridge counterbalancing neck nod on taut cubic reins, streaming tail S-wave, two-point forward cavalry charge seat with gyroscopically leveled +6.8 deg couched war-lance, gritty hoofbeat dirt puffs & slot=1 swap."
+                  "updated_at": "2026-12-10T19:03:25Z",
+                  "note": "Exact Muybridge 16-Frame Warhorse Gallop + Two-Point Cavalry Charge V3 (16f loop @ 24fps, glide_per_loop_z=3.024m / 18.0 vox/f, 0.0000-vox seam/slide/z_err): true 3-frame full-gallop duty factor (3/16 = 18.75%) with full-body flying extension (front lead shooting straight under outstretched nose b=7 deg, both hind legs streaming straight behind rump b=8 deg), tight gathered airborne suspension (front knees tucked ~100 deg under chest, hind hooves deep under stirrups), aerodynamic stretched neck (+25 deg) & opened throatlatch muzzle (-45 deg), horizontal streaming tail (+64 deg), and authentic Two-Point Cavalry Charge Seat (pelvis centered over saddle pocket counter-isolating 50% of horse vertical surge, ~40 deg predatory forward lean, balanced stirrup boots under hips, elastic left rein arm following horse crest, gyroscopically leveled +4.7 deg couched war-lance, earthy hoofbeat dust puffs & slot=1 swap)."
                 },
                 {
                   "name": "approach_attack",
@@ -6794,17 +6794,17 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4815606,
-                    "avg_quads": 139847
+                    "bytes": 4849632,
+                    "avg_quads": 140586
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/approach_run_start_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 4815606,
+                  "vfa_bytes": 4849632,
                   "frames": 11,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-10T17:42:53Z"
+                  "updated_at": "2026-12-10T19:03:25Z"
                 }
               },
               "progress": {
@@ -6813,7 +6813,7 @@
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Собран 03. approach_run V1 (16f 4-тактный правосторонний галоп по Мейбриджу с фазой сгруппированного полёта, 0.0000 скольжение под glide 2.10м, гироскопическое копьё +6.8° и пыль из-под копыт) + approach_run_start (11f, аудит 0.0000) — ждёт ревью.",
+                "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Пересобран 03. approach_run V3 по рефам Мейбриджа и посадке кавалериста (16f полный 4-тактный галоп с duty factor 3/16, полным выносом передней ноги под вытянутую морду и прямым вылетом задних ног, собранным подвисанием под стременами, полуполевой посадкой всадника с гашением 50% подброса, вытянутой рукой повода, glide 3.024м и 0.0000 аудитом) + approach_run_start V3 (11f, аудит 0.0000) — ждёт ревью.",
                 "label": "3/22 ✓",
                 "clips_approved": 3
               }
@@ -6825,7 +6825,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Собран 03. approach_run V1 (16f 4-тактный правосторонний галоп по Мейбриджу с фазой сгруппированного полёта, 0.0000 скольжение под glide 2.10м, гироскопическое копьё +6.8° и пыль из-под копыт) + approach_run_start (11f, аудит 0.0000) — ждёт ревью.",
+            "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Пересобран 03. approach_run V3 по рефам Мейбриджа и посадке кавалериста (16f полный 4-тактный галоп с duty factor 3/16, полным выносом передней ноги под вытянутую морду и прямым вылетом задних ног, собранным подвисанием под стременами, полуполевой посадкой всадника с гашением 50% подброса, вытянутой рукой повода, glide 3.024м и 0.0000 аудитом) + approach_run_start V3 (11f, аудит 0.0000) — ждёт ревью.",
             "label": "3/22 ✓",
             "clips_approved": 3
           }
@@ -6833,7 +6833,7 @@
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Собран 03. approach_run V1 (16f 4-тактный правосторонний галоп по Мейбриджу с фазой сгруппированного полёта, 0.0000 скольжение под glide 2.10м, гироскопическое копьё +6.8° и пыль из-под копыт) + approach_run_start (11f, аудит 0.0000) — ждёт ревью.",
+        "latest_note": "3/22 ✓ (все 3 стойки ОДОБРЕНЫ: idle_far, idle_close, idle_broken). Пересобран 03. approach_run V3 по рефам Мейбриджа и посадке кавалериста (16f полный 4-тактный галоп с duty factor 3/16, полным выносом передней ноги под вытянутую морду и прямым вылетом задних ног, собранным подвисанием под стременами, полуполевой посадкой всадника с гашением 50% подброса, вытянутой рукой повода, glide 3.024м и 0.0000 аудитом) + approach_run_start V3 (11f, аудит 0.0000) — ждёт ревью.",
         "approved_clips": 3,
         "clips_approved": 3,
         "total_clips": 22,
