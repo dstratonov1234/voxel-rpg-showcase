@@ -3451,19 +3451,19 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5522933,
-                "avg_quads": 63456
+                "bytes": 5480742,
+                "avg_quads": 62952
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
-              "vfa_bytes": 5522933,
+              "vfa_bytes": 5480742,
               "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-10 02:59 UTC",
+              "updated_at": "2026-12-10 03:24 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-              "note": "Center-Shaft Arrow-Dirk Whip-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left while right hand chokes up to dead-center of the war arrow shaft (w_slide=-18, sturdy ~86-deg hammer grip: 42 vox bodkin half above fist, 36 vox fletching half below fist so the strike cannot wrench it loose), catches blow at f05 with steel-gold flash, whips it wide right with unbroken cold-steel crescent & outward sparks into a poised duelist stance (f09..f12), then slides fingers smoothly back to the nock re-seating the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
+              "note": "Crosswise Center-Grip Upward Tip-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left while archer coils low gripping the war arrow dead-center crosswise (w_slide=-18), catches incoming strike right on the low steel bodkin tip (f05 clang flash), then drives explosively skyward flicking the blow +1.0m straight up overhead (z=84->175, f09..f12) with an unbroken rising cold-steel crescent & skyward sparks before smoothly sliding fingers back to nock the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "parry_counter",
@@ -4638,19 +4638,19 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5522933,
-                    "avg_quads": 63456
+                    "bytes": 5480742,
+                    "avg_quads": 62952
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
-                  "vfa_bytes": 5522933,
+                  "vfa_bytes": 5480742,
                   "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-10 02:59 UTC",
+                  "updated_at": "2026-12-10 03:24 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-                  "note": "Center-Shaft Arrow-Dirk Whip-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left while right hand chokes up to dead-center of the war arrow shaft (w_slide=-18, sturdy ~86-deg hammer grip: 42 vox bodkin half above fist, 36 vox fletching half below fist so the strike cannot wrench it loose), catches blow at f05 with steel-gold flash, whips it wide right with unbroken cold-steel crescent & outward sparks into a poised duelist stance (f09..f12), then slides fingers smoothly back to the nock re-seating the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
+                  "note": "Crosswise Center-Grip Upward Tip-Deflect & Same-Arrow Re-Nock (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): left arm sweeps tall yew bow cleanly outward-left while archer coils low gripping the war arrow dead-center crosswise (w_slide=-18), catches incoming strike right on the low steel bodkin tip (f05 clang flash), then drives explosively skyward flicking the blow +1.0m straight up overhead (z=84->175, f09..f12) with an unbroken rising cold-steel crescent & skyward sparks before smoothly sliding fingers back to nock the SAME arrow onto the bowstring (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "parry_counter",
@@ -4835,7 +4835,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect v3 ready for review (Center-Shaft Arrow-Dirk Whip-Deflect & Same-Arrow Re-Nock, 0 issues)",
+            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect v4 ready for review (Crosswise Center-Grip Upward Tip-Deflect & Same-Arrow Re-Nock, 0 issues)",
             "label": "17/22 ✓",
             "clips_approved": 17
           }
