@@ -3573,7 +3573,28 @@
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.gif",
               "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_sheet.png",
-              "critique": null,
+              "critique": {
+                "clip": "clash_recoil",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (20/22 ✓): Head-On Point-Blank Arrow & Bow-Stave Shock-Clash Recoil (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms). Агрессивный лобовой выпад вперёд со стрелой в линейном хвате (w_slide=+11) и подставленным луком -> жёсткий стык на f05 (симметричная вспышка искр, расходящееся стальное ударное кольцо, тряска камеры и затухающая вибрация тетивы -4.2/+3.0/-1.8/+1.2) -> мощная отдача с широким разлётом обеих рук, откидыванием корпуса/головы и двухшаговым тормозящим отбросом назад с пылью (f09 и f13, суммарный откат 23 вокселя) -> чёткое двухшаговое восстановление с плавной посадкой той же самой стрелы (weapon_hide=0.0 все 27 кадров) обратно на тетиву. 0 замечаний аудита, 0.0000-vox швы.",
+                "strengths": [
+                  "Чёткое визуальное отличие от guard_clang, parry_deflect и parry_counter: лобовой стык на шаге вперёд (f05) с широким открытым силуэтом отдачи обеих рук и длинного лука (f07..f09)",
+                  "Выразительная физика отброса: затухающая вибрация тетивы, ударное кольцо, откидывание корпуса и двухшаговое торможение ногами с пылью (0 скольжения)",
+                  "Непрерывная работа той же самой стрелой на всех 27 кадрах без колчана, с чистым зазором от тетивы на f05 и лица на f13",
+                  "Безупречный аудит (passed: True, 0 issues), проверенные 8-ракурсные крупные планы и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              },
               "vfa_bytes": 5643345,
               "frames": 27,
               "has_equip_slots": true,
@@ -3592,28 +3613,32 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 21,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 300,
                 "has_ao": true,
                 "has_edge_convex": true,
+                "has_equip_slots": true,
                 "centered_xy": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 3033566,
-                "avg_quads": 47763
+                "bytes": 4366248,
+                "avg_quads": 64138
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
-              "gif": null,
-              "sheet": null,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_sheet.png",
               "critique": null,
-              "vfa_bytes": 3849199,
-              "frames": 19,
+              "vfa_bytes": 4366248,
+              "frames": 21,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-10 05:26 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
+              "note": "Grounded Skirmisher Shoulder-Graze Flinch & Protective Bow-Keep (IDLE_CLOSE -> IDLE_CLOSE, 21f, root_delta=[0,0], end_hold=300ms): both boots bolted SOLID all 21 frames (0.000 foot slide) holding skirmisher stance; instant glancing steel-spark hit RIGHT at f01 on forward left chest/mail-collar with camera jolt and damped bowstring shudder (-3.4/+2.2/-1.2/+0.6) -> sharp back-right torso & kettle-helm whiplash (f03) flaring tall bow wide clear while keeping tight hold on the SAME arrow -> deep grit-teeth athletic hunch (f08) -> disciplined snap-back & exact SAME-arrow re-nock onto V-bowstring (weapon_hide=0.0 all 21f, 0 issues, 0.0000-vox seams)."
             },
             {
               "name": "hurt_heavy_break",
@@ -4811,7 +4836,28 @@
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.gif",
                   "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "clip": "clash_recoil",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (20/22 ✓): Head-On Point-Blank Arrow & Bow-Stave Shock-Clash Recoil (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms). Агрессивный лобовой выпад вперёд со стрелой в линейном хвате (w_slide=+11) и подставленным луком -> жёсткий стык на f05 (симметричная вспышка искр, расходящееся стальное ударное кольцо, тряска камеры и затухающая вибрация тетивы -4.2/+3.0/-1.8/+1.2) -> мощная отдача с широким разлётом обеих рук, откидыванием корпуса/головы и двухшаговым тормозящим отбросом назад с пылью (f09 и f13, суммарный откат 23 вокселя) -> чёткое двухшаговое восстановление с плавной посадкой той же самой стрелы (weapon_hide=0.0 все 27 кадров) обратно на тетиву. 0 замечаний аудита, 0.0000-vox швы.",
+                    "strengths": [
+                      "Чёткое визуальное отличие от guard_clang, parry_deflect и parry_counter: лобовой стык на шаге вперёд (f05) с широким открытым силуэтом отдачи обеих рук и длинного лука (f07..f09)",
+                      "Выразительная физика отброса: затухающая вибрация тетивы, ударное кольцо, откидывание корпуса и двухшаговое торможение ногами с пылью (0 скольжения)",
+                      "Непрерывная работа той же самой стрелой на всех 27 кадрах без колчана, с чистым зазором от тетивы на f05 и лица на f13",
+                      "Безупречный аудит (passed: True, 0 issues), проверенные 8-ракурсные крупные планы и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  },
                   "vfa_bytes": 5643345,
                   "frames": 27,
                   "has_equip_slots": true,
@@ -4830,28 +4876,32 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 21,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 300,
                     "has_ao": true,
                     "has_edge_convex": true,
+                    "has_equip_slots": true,
                     "centered_xy": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 3033566,
-                    "avg_quads": 47763
+                    "bytes": 4366248,
+                    "avg_quads": 64138
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
-                  "gif": null,
-                  "sheet": null,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_sheet.png",
                   "critique": null,
-                  "vfa_bytes": 3849199,
-                  "frames": 19,
+                  "vfa_bytes": 4366248,
+                  "frames": 21,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-10 05:26 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
+                  "note": "Grounded Skirmisher Shoulder-Graze Flinch & Protective Bow-Keep (IDLE_CLOSE -> IDLE_CLOSE, 21f, root_delta=[0,0], end_hold=300ms): both boots bolted SOLID all 21 frames (0.000 foot slide) holding skirmisher stance; instant glancing steel-spark hit RIGHT at f01 on forward left chest/mail-collar with camera jolt and damped bowstring shudder (-3.4/+2.2/-1.2/+0.6) -> sharp back-right torso & kettle-helm whiplash (f03) flaring tall bow wide clear while keeping tight hold on the SAME arrow -> deep grit-teeth athletic hunch (f08) -> disciplined snap-back & exact SAME-arrow re-nock onto V-bowstring (weapon_hide=0.0 all 21f, 0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "hurt_heavy_break",
@@ -4932,14 +4982,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 19,
+            "approved_clips": 20,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "18. parry_counter APPROVED (19/22 ✓); 19. clash_recoil ready for review (Head-On Arrow & Bow Shock-Clash Recoil, 27f, 0 issues)",
-            "label": "19/22 ✓",
-            "clips_approved": 19
+            "latest_note": "19. clash_recoil APPROVED (20/22 ✓); 20. hurt_light ready for review (Grounded Skirmisher Shoulder-Graze Flinch, 21f, 0 issues)",
+            "label": "20/22 ✓",
+            "clips_approved": 20
           }
         }
       ]
