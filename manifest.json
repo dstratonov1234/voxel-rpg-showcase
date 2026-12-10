@@ -5199,7 +5199,25 @@
           "allowed_weapon_types": [
             "lance"
           ],
-          "model_critique": null,
+          "model_critique": {
+            "approved": true,
+            "user_approved": true,
+            "average_score": 10.0,
+            "scores": {},
+            "issue_counts": {
+              "critical": 0,
+              "major": 0,
+              "minor": 0
+            },
+            "summary": "HD-256 3D-модель Кавалериста Валариса (V3.3 — классическая анатомия боевого коня Square Rule 152x155 + Halfway Rule, голова 1:2.67, наклон бабок/копыт 52°, бесшовная попона по 3D-огибающей без клиппинга кожи 0/253 пар, нагрудный ремень по верхнему краю попоны, стальной кеттл-хэт, всадник в масштабе Valaris и автономное копьё valaris_cavalry_lance) принята пользователем.",
+            "strengths": [
+              "Классические пропорции боевого коня (Square Rule 152x155, Halfway Rule ног, голова 1:2.67, рельефные ганаши и барочный изгиб шеи)",
+              "0 пересечений по всем 253 парам частей и 0 выступов кожи сквозь попону на груди и боках",
+              "Полная интеграция VoxelLayer (ARMOR_PLATE=70 > HEAD_FACE=60 > CAPE_MANTLE=50 > OUTER_GARMENT=40 > BASE_CLOTH=20 > UNDERBODY=10) и автономное копьё в сокете weapon_r"
+            ],
+            "issues": [],
+            "inspected_views_count": 12
+          },
           "poses": {
             "weapon_type": "lance",
             "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/poses_sheet.png",
@@ -5209,7 +5227,27 @@
               "IDLE_CLOSE",
               "IDLE_BROKEN"
             ],
-            "critique": null
+            "critique": null,
+            "vfa_meta": {
+              "format": "VFA2",
+              "frames": 5,
+              "fps": 2,
+              "loop": false,
+              "hitstop_frame": -1,
+              "hitstop_ms": 0,
+              "end_hold_ms": 260,
+              "has_ao": true,
+              "has_edge_convex": true,
+              "centered_xy": true,
+              "has_equip_slots": true,
+              "palette_colors": 255,
+              "voxel_m": 0.0105,
+              "bytes": 2211154,
+              "avg_quads": 141251
+            },
+            "vfa_bytes": 2211154,
+            "frames": 5,
+            "updated_at": "2026-12-10T07:31:35Z"
           },
           "clips": [
             {
@@ -5222,7 +5260,7 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 28,
+                "frames": 36,
                 "fps": 24,
                 "loop": true,
                 "hitstop_frame": -1,
@@ -5231,15 +5269,23 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7596362,
-                "avg_quads": 90023
+                "bytes": 14488782,
+                "avg_quads": 131431
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far_cam.json",
+              "vfa_bytes": 14488782,
+              "frames": 36,
+              "has_equip_slots": true,
+              "updated_at": "2026-12-10T07:31:35Z",
+              "note": "Valaris Mounted Sentinel Stance V5 (36f loop @ 24fps, 0.0000-vox seam, 0.0014-vox hoof lock): stately stay-apparatus standing warhorse with exact 3-joint equine IK (flat articulated fetlocks, 0 floor sink, 0 buck-kneed squat), live cubic-Bezier catenary leather reins pinned 0.00-vox to steel bit rings & elastic left gauntlet, proud baroque neck crest lift & battlefield head scan, organic curved black tail S-wave, brisk wind flutter on tattered Valaris lance pennant, and full slot=1 live 3D weapon swap support."
             },
             {
               "name": "idle_close",
@@ -6579,10 +6625,15 @@
             "total_clips": 22,
             "model_approved": false,
             "poses_approved": false,
-            "portrait_approved": false
+            "portrait_approved": false,
+            "latest_note": "3D-модель V3.3 одобрена пользователем! Собран 00. idle_far V5 (36f loop, 3-суставная IK лошади с плоскими копытами 0.0014 vox, живые кубические поводья, волна хвоста и флага, slot=1 для свапа копья, аудит 0 issues) — ждёт ревью."
           }
         }
-      ]
+      ],
+      "progress": {
+        "model_approved": true,
+        "latest_note": "3D-модель V3.3 одобрена пользователем! Собран 00. idle_far V5 (36f loop, 3-суставная IK лошади с плоскими копытами 0.0014 vox, живые кубические поводья, волна хвоста и флага, slot=1 для свапа копья, аудит 0 issues) — ждёт ревью."
+      }
     },
     {
       "id": "05_cleric_healer",
