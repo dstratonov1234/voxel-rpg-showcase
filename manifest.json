@@ -5966,7 +5966,27 @@
                   "IDLE_CLOSE",
                   "IDLE_BROKEN"
                 ],
-                "critique": null
+                "critique": null,
+                "vfa_meta": {
+                  "format": "VFA2",
+                  "frames": 5,
+                  "fps": 2,
+                  "loop": false,
+                  "hitstop_frame": -1,
+                  "hitstop_ms": 0,
+                  "end_hold_ms": 260,
+                  "has_ao": true,
+                  "has_edge_convex": true,
+                  "centered_xy": true,
+                  "has_equip_slots": true,
+                  "palette_colors": 255,
+                  "voxel_m": 0.0105,
+                  "bytes": 2208626,
+                  "avg_quads": 141087
+                },
+                "vfa_bytes": 2208626,
+                "frames": 5,
+                "updated_at": "2026-12-10T08:07:07Z"
               },
               "clips": [
                 {
@@ -5979,7 +5999,7 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 28,
+                    "frames": 36,
                     "fps": 24,
                     "loop": true,
                     "hitstop_frame": -1,
@@ -5988,15 +6008,41 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7596362,
-                    "avg_quads": 90023
+                    "bytes": 14488782,
+                    "avg_quads": 131431
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far_sheet.png",
-                  "critique": null
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "00. idle_far V5 (36f loop @ 24fps, 0.0000-vox шов, 0.0014-vox удержание копыт) одобрен пользователем: статная стойка боевого коня по запирательному аппарату (3-суставная IK с плоскими копытами), живые кубические поводья, барочный подъём шеи и осмотр поля, S-волна хвоста, трепет валарисского флажка копья и полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "3-суставная конная IK с прямыми статными передними ногами и идеально плоской постановкой копыт (min_z=0.0, slide=0.0014 vox)",
+                      "Живые кубические поводья 0.00-vox на кольцах удил и левой перчатке без клиппинга шеи",
+                      "Органичная волна хвоста, трепет флага копья и 0.0000-vox бесшовный цикл с slot=1 свапом оружия"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_far_cam.json",
+                  "vfa_bytes": 14488782,
+                  "frames": 36,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-10T07:31:35Z",
+                  "note": "Valaris Mounted Sentinel Stance V5 (36f loop @ 24fps, 0.0000-vox seam, 0.0014-vox hoof lock): stately stay-apparatus standing warhorse with exact 3-joint equine IK (flat articulated fetlocks, 0 floor sink, 0 buck-kneed squat), live cubic-Bezier catenary leather reins pinned 0.00-vox to steel bit rings & elastic left gauntlet, proud baroque neck crest lift & battlefield head scan, organic curved black tail S-wave, brisk wind flutter on tattered Valaris lance pennant, and full slot=1 live 3D weapon swap support."
                 },
                 {
                   "name": "idle_close",
@@ -6008,7 +6054,7 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 24,
+                    "frames": 28,
                     "fps": 24,
                     "loop": true,
                     "hitstop_frame": -1,
@@ -6017,15 +6063,23 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7743615,
-                    "avg_quads": 102396
+                    "bytes": 12271802,
+                    "avg_quads": 139448
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/idle_close_cam.json",
+                  "vfa_bytes": 12271802,
+                  "frames": 28,
+                  "has_equip_slots": true,
+                  "updated_at": "2026-12-10T08:07:07Z",
+                  "note": "Valaris Collected Melee-Pocket Charger Stance V2 (28f loop @ 24fps, 0.0000-vox seam, 0.0000-vox hoof lock & z_err): classical collected-on-haunches warhorse engagement (deeply coiled hind hocks, proud forward-bracing forelegs, taut cubic reins, arched baroque neck & chin tucked on bit), forward-leaning armored rider with leveled +12.9 deg battle-ready war-lance (+17 vox clearance outside bedroll, pennant flying clear above horse eyes/ears), energetic tail S-wave, and full slot=1 live weapon swap."
                 },
                 {
                   "name": "idle_broken",
@@ -6640,20 +6694,26 @@
                 }
               },
               "progress": {
-                "approved_clips": 0,
+                "approved_clips": 1,
                 "total_clips": 22,
-                "poses_approved": false
+                "model_approved": true,
+                "poses_approved": false,
+                "portrait_approved": false,
+                "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Собран 01. idle_close V2 (28f loop, боевой сбор коня на заду, натянутые поводья, опущенное на +12.9° боевое копьё с чистыми зазорами, аудит 0.0000 по всем метрикам) — ждёт ревью.",
+                "label": "1/22 ✓",
+                "clips_approved": 1
               }
             }
           ],
           "progress": {
             "approved_clips": 1,
             "total_clips": 22,
-            "model_approved": false,
+            "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
             "latest_note": "1/22 ✓ (00. idle_far ОДОБРЕН). Собран 01. idle_close V2 (28f loop, боевой сбор коня на заду, натянутые поводья, опущенное на +12.9° боевое копьё с чистыми зазорами, аудит 0.0000 по всем метрикам) — ждёт ревью.",
-            "label": "1/22 ✓"
+            "label": "1/22 ✓",
+            "clips_approved": 1
           }
         }
       ],
