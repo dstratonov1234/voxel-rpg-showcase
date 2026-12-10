@@ -3405,7 +3405,29 @@
               "updated_at": "2026-12-10 00:53 UTC",
               "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.vfanim",
               "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
-              "note": "Crosswise Bow-Stave Block (No Arrow) & Honest Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=360ms): bow held squarely crosswise (-72 deg) across chest with both empty gloved hands (0 poke-through, zero arrow clutter), 56-vox rear power-prop absorbing clang sparks & bowstring shudder (-4.2/+2.8/-1.6/+0.8), two-hand shove-off (f12) & honest fresh-arrow pull from hollow quiver (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams)."
+              "note": "Crosswise Bow-Stave Block (No Arrow) & Honest Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=360ms): bow held squarely crosswise (-72 deg) across chest with both empty gloved hands (0 poke-through, zero arrow clutter), 56-vox rear power-prop absorbing clang sparks & bowstring shudder (-4.2/+2.8/-1.6/+0.8), two-hand shove-off (f12) & honest fresh-arrow pull from hollow quiver (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams).",
+              "critique": {
+                "clip": "guard_clang",
+                "character": "03_valaris_archer",
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "Одобрено пользователем (17/22 ✓): чистый двуручный блок луком поперёк без стрелы — Crosswise Bow-Stave Block & Honest Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=360ms). Лучник убирает стрелу и ставит 1.80-метровый тисовый лук чётко поперёк на уровне груди (-72°), широко держа древко обеими пустыми перчатками (разнос 35 vox, 0 протыкания лицевой грани), принимает удар с искрами, вибрацией тетивы (-4.2/+2.8/-1.6/+0.8) и широким упором задней ноги -> двуручный отжим на f12 -> честный добор новой стрелы из полого колчана и возврат в IDLE_CLOSE. 0 замечаний аудита, 0.0000-vox швы.",
+                "strengths": [
+                  "Чистый и естественный силуэт блока «лук поперёк без стрелы» (-72°): никакого нагромождения стрелы перед лицом, обе пустые перчатки широко и плотно держат древко (0 протыкания дерева)",
+                  "Выразительный силовой приём удара по центру древка между руками с искрами, ударным кольцом, вибрацией тетивы и 56-воксельным упором задней ноги",
+                  "Динамичный двуручный отжим (f12) с последующим честным вертикальным добором новой стрелы из полого колчана (f16->f17) и чистым наложением на тетиву",
+                  "Безупречный аудит (passed: True, 0 issues), проверенные макро-планы хвата и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                ],
+                "issues": [],
+                "inspected_views_count": 20
+              }
             },
             {
               "name": "parry_deflect",
@@ -3417,28 +3439,31 @@
               "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 21,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 340,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 3335352,
-                "avg_quads": 47571
+                "bytes": 5451044,
+                "avg_quads": 62651
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null,
-              "vfa_bytes": 4194903,
-              "frames": 21,
+              "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
+              "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
+              "vfa_bytes": 5451044,
+              "frames": 27,
               "has_equip_slots": true,
-              "updated_at": "2026-12-09T00:28:52Z"
+              "updated_at": "2026-12-10 01:09 UTC",
+              "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
+              "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
+              "note": "Aggressive Cross-Stave Whip-Deflect Sweep (No Arrow) & Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): proactive forward step catching strike cleanly on two-handed diagonal bow stave (f04 starburst flash), violent +60-deg torso-twist sweeping bow stave wide left with sculpted silver-steel crescent ribbons & outward sparks (f04..f08) -> honest hollow-quiver reload (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams)."
             },
             {
               "name": "parry_counter",
@@ -4567,7 +4592,29 @@
                   "updated_at": "2026-12-10 00:53 UTC",
                   "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.vfanim",
                   "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
-                  "note": "Crosswise Bow-Stave Block (No Arrow) & Honest Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=360ms): bow held squarely crosswise (-72 deg) across chest with both empty gloved hands (0 poke-through, zero arrow clutter), 56-vox rear power-prop absorbing clang sparks & bowstring shudder (-4.2/+2.8/-1.6/+0.8), two-hand shove-off (f12) & honest fresh-arrow pull from hollow quiver (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams)."
+                  "note": "Crosswise Bow-Stave Block (No Arrow) & Honest Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=360ms): bow held squarely crosswise (-72 deg) across chest with both empty gloved hands (0 poke-through, zero arrow clutter), 56-vox rear power-prop absorbing clang sparks & bowstring shudder (-4.2/+2.8/-1.6/+0.8), two-hand shove-off (f12) & honest fresh-arrow pull from hollow quiver (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams).",
+                  "critique": {
+                    "clip": "guard_clang",
+                    "character": "03_valaris_archer",
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "Одобрено пользователем (17/22 ✓): чистый двуручный блок луком поперёк без стрелы — Crosswise Bow-Stave Block & Honest Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=360ms). Лучник убирает стрелу и ставит 1.80-метровый тисовый лук чётко поперёк на уровне груди (-72°), широко держа древко обеими пустыми перчатками (разнос 35 vox, 0 протыкания лицевой грани), принимает удар с искрами, вибрацией тетивы (-4.2/+2.8/-1.6/+0.8) и широким упором задней ноги -> двуручный отжим на f12 -> честный добор новой стрелы из полого колчана и возврат в IDLE_CLOSE. 0 замечаний аудита, 0.0000-vox швы.",
+                    "strengths": [
+                      "Чистый и естественный силуэт блока «лук поперёк без стрелы» (-72°): никакого нагромождения стрелы перед лицом, обе пустые перчатки широко и плотно держат древко (0 протыкания дерева)",
+                      "Выразительный силовой приём удара по центру древка между руками с искрами, ударным кольцом, вибрацией тетивы и 56-воксельным упором задней ноги",
+                      "Динамичный двуручный отжим (f12) с последующим честным вертикальным добором новой стрелы из полого колчана (f16->f17) и чистым наложением на тетиву",
+                      "Безупречный аудит (passed: True, 0 issues), проверенные макро-планы хвата и точные 0.0000-vox швы старта и финала с IDLE_CLOSE"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 20
+                  }
                 },
                 {
                   "name": "parry_deflect",
@@ -4579,28 +4626,31 @@
                   "vfanim": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 21,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 340,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
-                    "palette_colors": 255,
+                    "has_equip_slots": true,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 3335352,
-                    "avg_quads": 47571
+                    "bytes": 5451044,
+                    "avg_quads": 62651
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null,
-                  "vfa_bytes": 4194903,
-                  "frames": 21,
+                  "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
+                  "sheet": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_sheet.png",
+                  "vfa_bytes": 5451044,
+                  "frames": 27,
                   "has_equip_slots": true,
-                  "updated_at": "2026-12-09T00:28:52Z"
+                  "updated_at": "2026-12-10 01:09 UTC",
+                  "vfa": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.vfanim",
+                  "cam": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
+                  "note": "Aggressive Cross-Stave Whip-Deflect Sweep (No Arrow) & Quiver Reload (IDLE_CLOSE -> IDLE_CLOSE, 27f, root_delta=[0,0], end_hold=340ms): proactive forward step catching strike cleanly on two-handed diagonal bow stave (f04 starburst flash), violent +60-deg torso-twist sweeping bow stave wide left with sculpted silver-steel crescent ribbons & outward sparks (f04..f08) -> honest hollow-quiver reload (f16->f17) back to IDLE_CLOSE (0 issues, 0.0000-vox seams)."
                 },
                 {
                   "name": "parry_counter",
@@ -4780,14 +4830,14 @@
             }
           ],
           "progress": {
-            "approved_clips": 16,
+            "approved_clips": 17,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "16. guard_clang v6 ready for review (Crosswise Bow-Stave Block without arrow + honest quiver reload, 0 issues)",
-            "label": "16/22 ✓",
-            "clips_approved": 16
+            "latest_note": "16. guard_clang APPROVED (17/22 ✓); 17. parry_deflect ready for review (Aggressive Cross-Stave Whip-Deflect Sweep, 0 issues)",
+            "label": "17/22 ✓",
+            "clips_approved": 17
           }
         }
       ]
