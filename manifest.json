@@ -5883,7 +5883,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "11. skill V1 (37f @ 24fps, hitstop f16/105ms, audit=OK 0.0000 шов/скольжение/пол) одобрен пользователем: фланговый манёвр коня по широкой дуге вправо→влево с дрессированным пригибанием головы вниз (+34°) и гигантским 180° горизонтальным косящим срезом копьём на 420 vox с жирным стальным серпом, последовательными вспышками искр и щепок по двум целям + высокий победный возврат и полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Живая синергия коня и всадника — дрессированное пригибание головы коня под плоскость 420-vox горизонтального косящего среза",
+                  "Выразительный AOE-силуэт с жирным стальным серпом строго от лезвия и двумя последовательными вспышками по передовой",
+                  "Чистый audit=OK (0.0000 шов/скольжение/пол, max_ang 37.5°/f) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.vfanim",
               "vfa_bytes": 19057445,
               "frames": 37,
@@ -5902,24 +5920,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 39,
+                "frames": 43,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 24,
-                "hitstop_ms": 95,
-                "end_hold_ms": 260,
+                "hitstop_frame": 20,
+                "hitstop_ms": 125,
+                "end_hold_ms": 300,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 12894593,
-                "avg_quads": 103610
+                "bytes": 20563596,
+                "avg_quads": 151072
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.vfanim",
+              "vfa_bytes": 20563596,
+              "frames": 43,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_cam.json",
+              "updated_at": "2026-12-10T23:10:17Z",
+              "note": "Front-Hoof Shield-Bash -> All-4-Hooves Airborne Courbette Battle Leap -> 3m Couched Heart-Skewer & Violent Rip-Out V1 (43f @ 24fps, hitstop=20/125ms, audit=OK exact 0.0000 on ALL metrics, max_ang=26.1 deg/f): crown-jewel critical execution — warhorse steps back 34 vox to gather momentum, rears & smashes open the enemy's shield with its iron-shod front-right hoof (f10 sparks/splinters) -> launches COMPLETELY AIRBORNE with all 4 hooves 26+ vox off the cobblestones flying 80 vox forward (f14..f16 takeoff plumes) -> slams down with twin shockwave plumes as lancer drives the couched 2.55m war-lance to 3m reach (tip_y=-286, 160-vox pierce streak & critical explosion at f20) -> violent upward-backward barbed spearhead rip-out (f25..f27 blade flash & tearing sparks) & crisp diagonal dressage step-back to exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "attack_ranged",
@@ -6887,7 +6913,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "11. skill V1 (37f @ 24fps, hitstop f16/105ms, audit=OK 0.0000 шов/скольжение/пол) одобрен пользователем: фланговый манёвр коня по широкой дуге вправо→влево с дрессированным пригибанием головы вниз (+34°) и гигантским 180° горизонтальным косящим срезом копьём на 420 vox с жирным стальным серпом, последовательными вспышками искр и щепок по двум целям + высокий победный возврат и полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Живая синергия коня и всадника — дрессированное пригибание головы коня под плоскость 420-vox горизонтального косящего среза",
+                      "Выразительный AOE-силуэт с жирным стальным серпом строго от лезвия и двумя последовательными вспышками по передовой",
+                      "Чистый audit=OK (0.0000 шов/скольжение/пол, max_ang 37.5°/f) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/skill.vfanim",
                   "vfa_bytes": 19057445,
                   "frames": 37,
@@ -6906,24 +6950,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 39,
+                    "frames": 43,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 24,
-                    "hitstop_ms": 95,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 20,
+                    "hitstop_ms": 125,
+                    "end_hold_ms": 300,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 12894593,
-                    "avg_quads": 103610
+                    "bytes": 20563596,
+                    "avg_quads": 151072
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.vfanim",
+                  "vfa_bytes": 20563596,
+                  "frames": 43,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_cam.json",
+                  "updated_at": "2026-12-10T23:10:17Z",
+                  "note": "Front-Hoof Shield-Bash -> All-4-Hooves Airborne Courbette Battle Leap -> 3m Couched Heart-Skewer & Violent Rip-Out V1 (43f @ 24fps, hitstop=20/125ms, audit=OK exact 0.0000 on ALL metrics, max_ang=26.1 deg/f): crown-jewel critical execution — warhorse steps back 34 vox to gather momentum, rears & smashes open the enemy's shield with its iron-shod front-right hoof (f10 sparks/splinters) -> launches COMPLETELY AIRBORNE with all 4 hooves 26+ vox off the cobblestones flying 80 vox forward (f14..f16 takeoff plumes) -> slams down with twin shockwave plumes as lancer drives the couched 2.55m war-lance to 3m reach (tip_y=-286, 160-vox pierce streak & critical explosion at f20) -> violent upward-backward barbed spearhead rip-out (f25..f27 blade flash & tearing sparks) & crisp diagonal dressage step-back to exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "attack_ranged",
@@ -7224,36 +7276,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 11,
+                "approved_clips": 12,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "11/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup, 09. attack_3_combo и 10. attack_heavy_smash V2). Собран 11. skill V1 (37f @ 24fps, hitstop f16/105ms — фирменный AOE-навык кавалериста: фланговый бросок коня по дуге вправо→влево с дрессированным пригибанием головы коня вниз под удар и гигантский 180° горизонтальный косящий серп копьём на 420 vox по всей передовой с последовательными вспышками искр по двум целям и чистым 0.0000 аудитом) — ждёт ревью.",
-                "label": "11/22 ✓",
-                "clips_approved": 11
+                "latest_note": "12/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07–11 включая attack_heavy_smash V2 и skill). Собран 12. crit V1 (43f @ 24fps, hitstop f20/125ms — флагманский критический удар: разгон назад → удар передним копытом в щит f10 → полноценный прыжок боевого коня вперёд с отрывом ВСЕХ 4 копыт на 80 vox f15 → жёсткое приземление и 3-метровый пробой копьём насквозь f20 → резкое вырывание наконечника вверх-назад f26 и идеальный 0.0000 аудит с 26.1°/f) — ждёт ревью.",
+                "label": "12/22 ✓",
+                "clips_approved": 12
               }
             }
           ],
           "progress": {
-            "approved_clips": 11,
+            "approved_clips": 12,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "11/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup, 09. attack_3_combo и 10. attack_heavy_smash V2). Собран 11. skill V1 (37f @ 24fps, hitstop f16/105ms — фирменный AOE-навык кавалериста: фланговый бросок коня по дуге вправо→влево с дрессированным пригибанием головы коня вниз под удар и гигантский 180° горизонтальный косящий серп копьём на 420 vox по всей передовой с последовательными вспышками искр по двум целям и чистым 0.0000 аудитом) — ждёт ревью.",
-            "label": "11/22 ✓",
-            "clips_approved": 11
+            "latest_note": "12/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07–11 включая attack_heavy_smash V2 и skill). Собран 12. crit V1 (43f @ 24fps, hitstop f20/125ms — флагманский критический удар: разгон назад → удар передним копытом в щит f10 → полноценный прыжок боевого коня вперёд с отрывом ВСЕХ 4 копыт на 80 vox f15 → жёсткое приземление и 3-метровый пробой копьём насквозь f20 → резкое вырывание наконечника вверх-назад f26 и идеальный 0.0000 аудит с 26.1°/f) — ждёт ревью.",
+            "label": "12/22 ✓",
+            "clips_approved": 12
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "11/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1, 08. attack_2_followup, 09. attack_3_combo и 10. attack_heavy_smash V2). Собран 11. skill V1 (37f @ 24fps, hitstop f16/105ms — фирменный AOE-навык кавалериста: фланговый бросок коня по дуге вправо→влево с дрессированным пригибанием головы коня вниз под удар и гигантский 180° горизонтальный косящий серп копьём на 420 vox по всей передовой с последовательными вспышками искр по двум целям и чистым 0.0000 аудитом) — ждёт ревью.",
-        "approved_clips": 11,
-        "clips_approved": 11,
+        "latest_note": "12/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07–11 включая attack_heavy_smash V2 и skill). Собран 12. crit V1 (43f @ 24fps, hitstop f20/125ms — флагманский критический удар: разгон назад → удар передним копытом в щит f10 → полноценный прыжок боевого коня вперёд с отрывом ВСЕХ 4 копыт на 80 vox f15 → жёсткое приземление и 3-метровый пробой копьём насквозь f20 → резкое вырывание наконечника вверх-назад f26 и идеальный 0.0000 аудит с 26.1°/f) — ждёт ревью.",
+        "approved_clips": 12,
+        "clips_approved": 12,
         "total_clips": 22,
-        "label": "11/22 ✓"
+        "label": "12/22 ✓"
       }
     },
     {
