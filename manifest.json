@@ -5608,7 +5608,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "06. retreat_backstep V2 (39f @ 24fps, root_delta=[0.0, -2.65м], идеальный 0.0000 аудит) одобрен пользователем: боевой разрыв дистанции на каноничные 2.65 м через гордую мини-леваду с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания (reculer) с высоким подъёмом копыт без волочения и пылью -> квадратная остановка в статную стойку idle_far + полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Выразительная классическая мини-левада (-19.5°) с гармоничным балансом всадника и защитным подъёмом копья",
+                  "Достоверное 5-тактное диагональное осаживание (reculer) на точные 2.65 м с активным подъёмом копыт и микро-диалогом повода",
+                  "Идеальный 0.0000 аудит (шов, скольжение копыт, пол, max_ang 27.6°/f) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 17217845,
               "frames": 39,
               "has_equip_slots": true,
@@ -5627,24 +5645,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 25,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 12,
+                "hitstop_frame": 11,
                 "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7985431,
-                "avg_quads": 98800
+                "bytes": 12370788,
+                "avg_quads": 145078
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_sheet.png",
-              "critique": null
+              "critique": null,
+              "vfa_bytes": 12370788,
+              "frames": 27,
+              "has_equip_slots": true,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_cam.json",
+              "updated_at": "2026-12-10T21:50:43Z",
+              "note": "Fiore Mounted Close-Combat War-Lance Thrust & Lunge V1 (27f @ 24fps, hitstop=11/95ms, 0.0000-vox seam/slide/z_err): exact IDLE_CLOSE -> IDLE_CLOSE close-quarters impale: bl/br/fl stay rock-solid bolted all 27f while horse coils back on haunches lifting fr (f00..f06) and lancer twists -22 deg right drawing the 2.55m ash war-lance far past right hip -> explosive forward lunge slamming fr -32 vox ahead as right arm snaps whip-straight (-74 deg) rocketing spearhead +122 vox forward strictly right of horse's right ear (dx_ear=-9.8 vox, elev=+3.1 deg) with kinetic spear_pierce_streak & steel/wood impact sparks on f11 -> crisp cantle recoil & clean collected step-back into exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "attack_2_followup",
@@ -6482,7 +6508,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "06. retreat_backstep V2 (39f @ 24fps, root_delta=[0.0, -2.65м], идеальный 0.0000 аудит) одобрен пользователем: боевой разрыв дистанции на каноничные 2.65 м через гордую мини-леваду с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания (reculer) с высоким подъёмом копыт без волочения и пылью -> квадратная остановка в статную стойку idle_far + полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Выразительная классическая мини-левада (-19.5°) с гармоничным балансом всадника и защитным подъёмом копья",
+                      "Достоверное 5-тактное диагональное осаживание (reculer) на точные 2.65 м с активным подъёмом копыт и микро-диалогом повода",
+                      "Идеальный 0.0000 аудит (шов, скольжение копыт, пол, max_ang 27.6°/f) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 17217845,
                   "frames": 39,
                   "has_equip_slots": true,
@@ -6501,24 +6545,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 25,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 12,
+                    "hitstop_frame": 11,
                     "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7985431,
-                    "avg_quads": 98800
+                    "bytes": 12370788,
+                    "avg_quads": 145078
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_sheet.png",
-                  "critique": null
+                  "critique": null,
+                  "vfa_bytes": 12370788,
+                  "frames": 27,
+                  "has_equip_slots": true,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_1_cam.json",
+                  "updated_at": "2026-12-10T21:50:43Z",
+                  "note": "Fiore Mounted Close-Combat War-Lance Thrust & Lunge V1 (27f @ 24fps, hitstop=11/95ms, 0.0000-vox seam/slide/z_err): exact IDLE_CLOSE -> IDLE_CLOSE close-quarters impale: bl/br/fl stay rock-solid bolted all 27f while horse coils back on haunches lifting fr (f00..f06) and lancer twists -22 deg right drawing the 2.55m ash war-lance far past right hip -> explosive forward lunge slamming fr -32 vox ahead as right arm snaps whip-straight (-74 deg) rocketing spearhead +122 vox forward strictly right of horse's right ear (dx_ear=-9.8 vox, elev=+3.1 deg) with kinetic spear_pierce_streak & steel/wood impact sparks on f11 -> crisp cantle recoil & clean collected step-back into exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "attack_2_followup",
@@ -6964,36 +7016,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 6,
+                "approved_clips": 7,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "6/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step). Собран 06. retreat_backstep V2 (39f разрыв дистанции на каноничные 2.65 м: боевая мини-левада с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания reculer без волочения копыт -> квадратная остановка в статную стойку idle_far, идеальный 0.0000 аудит) — ждёт ревью.",
-                "label": "6/22 ✓",
-                "clips_approved": 6
+                "latest_note": "7/22 ✓ (ОДОБРЕНЫ все стойки и весь блок перемещений: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step, retreat_backstep). Собран 07. attack_1 V1 (27f ближний кавалерийский выпад копьём по Фиоре: глубокий замах за бедро с приседом коня на зад -> взрывной выпад передней ногой на -32 vox и прямой пробивной укол +122 vox на hitstop f11 с воздушным потоком и искрами, идеальный 0.0000 аудит) — ждёт ревью.",
+                "label": "7/22 ✓",
+                "clips_approved": 7
               }
             }
           ],
           "progress": {
-            "approved_clips": 6,
+            "approved_clips": 7,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "6/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step). Собран 06. retreat_backstep V2 (39f разрыв дистанции на каноничные 2.65 м: боевая мини-левада с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания reculer без волочения копыт -> квадратная остановка в статную стойку idle_far, идеальный 0.0000 аудит) — ждёт ревью.",
-            "label": "6/22 ✓",
-            "clips_approved": 6
+            "latest_note": "7/22 ✓ (ОДОБРЕНЫ все стойки и весь блок перемещений: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step, retreat_backstep). Собран 07. attack_1 V1 (27f ближний кавалерийский выпад копьём по Фиоре: глубокий замах за бедро с приседом коня на зад -> взрывной выпад передней ногой на -32 vox и прямой пробивной укол +122 vox на hitstop f11 с воздушным потоком и искрами, идеальный 0.0000 аудит) — ждёт ревью.",
+            "label": "7/22 ✓",
+            "clips_approved": 7
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "6/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step). Собран 06. retreat_backstep V2 (39f разрыв дистанции на каноничные 2.65 м: боевая мини-левада с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания reculer без волочения копыт -> квадратная остановка в статную стойку idle_far, идеальный 0.0000 аудит) — ждёт ревью.",
-        "approved_clips": 6,
-        "clips_approved": 6,
+        "latest_note": "7/22 ✓ (ОДОБРЕНЫ все стойки и весь блок перемещений: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step, retreat_backstep). Собран 07. attack_1 V1 (27f ближний кавалерийский выпад копьём по Фиоре: глубокий замах за бедро с приседом коня на зад -> взрывной выпад передней ногой на -32 vox и прямой пробивной укол +122 vox на hitstop f11 с воздушным потоком и искрами, идеальный 0.0000 аудит) — ждёт ревью.",
+        "approved_clips": 7,
+        "clips_approved": 7,
         "total_clips": 22,
-        "label": "6/22 ✓"
+        "label": "7/22 ✓"
       }
     },
     {
