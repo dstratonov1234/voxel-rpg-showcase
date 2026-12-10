@@ -5718,7 +5718,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "08. attack_2_followup V1 (23f @ 24fps, hitstop f09/85ms, идеальный 0.0000 аудит) одобрен пользователем: заметно более быстрая добивающая атака с отличным от attack_1 вектором — компактный замах снизу-справа и взрывной восходящий диагональный срез по дуге 270 vox с металлическим серпом строго от кованого лезвия наконечника, искрами и чистым проходом над головой коня + полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Заметно более быстрый темп (23f, hitstop f09) и принципиально иной восходящий вектор удара после прямого укола attack_1",
+                  "Металлический серп строго от кованого лезвия наконечника (нулевой шлейф от древка) и огромный зазор над ушами коня (>=23.4 vox)",
+                  "Идеальный 0.0000 аудит (шов, скольжение копыт, пол) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 10599187,
               "frames": 23,
               "has_equip_slots": true,
@@ -5740,21 +5758,29 @@
                 "frames": 35,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 17,
-                "hitstop_ms": 85,
+                "hitstop_frame": 24,
+                "hitstop_ms": 95,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 11185019,
-                "avg_quads": 98774
+                "bytes": 16601528,
+                "avg_quads": 149896
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.vfanim",
+              "vfa_bytes": 16601528,
+              "frames": 35,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_cam.json",
+              "updated_at": "2026-12-10T22:13:58Z",
+              "note": "3-Hit Mounted Lance Combo + High Levade Finisher V1 (35f @ 24fps, hitstop=24/95ms, 0.0000-vox seam/slide/z_err, max_ang=30.6 deg/f): exact IDLE_CLOSE -> IDLE_CLOSE 3-beat escalation: Hit 1 quick Fiore forward jab (f07, fr steps -18 vox, spear_pierce_streak + sparks) -> Hit 2 whipping rising diagonal leaf-blade slash (f10 dip -> f14 soaring steel_slash_arc strictly on 46-vox blade, fl steps -18 vox) -> Hit 3 HERO FINISHER high classical warhorse Levade rear (f19, -21 deg pitch, both front knees tucked z=44/40, hind hooves bolted with push-off dust, lance coiled high outside-right) exploding into crushing double-forehoof slam (fr -26, fl -20) & high-to-low impale (f24, heavy steel sparks, wood splinters & dual hoof dust) -> cantle recoil & crisp alternating step-back to exact IDLE_CLOSE + slot=1 live weapon swap."
             },
             {
               "name": "attack_heavy_smash",
@@ -6644,7 +6670,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_2_followup_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "08. attack_2_followup V1 (23f @ 24fps, hitstop f09/85ms, идеальный 0.0000 аудит) одобрен пользователем: заметно более быстрая добивающая атака с отличным от attack_1 вектором — компактный замах снизу-справа и взрывной восходящий диагональный срез по дуге 270 vox с металлическим серпом строго от кованого лезвия наконечника, искрами и чистым проходом над головой коня + полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Заметно более быстрый темп (23f, hitstop f09) и принципиально иной восходящий вектор удара после прямого укола attack_1",
+                      "Металлический серп строго от кованого лезвия наконечника (нулевой шлейф от древка) и огромный зазор над ушами коня (>=23.4 vox)",
+                      "Идеальный 0.0000 аудит (шов, скольжение копыт, пол) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 10599187,
                   "frames": 23,
                   "has_equip_slots": true,
@@ -6666,21 +6710,29 @@
                     "frames": 35,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 17,
-                    "hitstop_ms": 85,
+                    "hitstop_frame": 24,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 11185019,
-                    "avg_quads": 98774
+                    "bytes": 16601528,
+                    "avg_quads": 149896
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo.vfanim",
+                  "vfa_bytes": 16601528,
+                  "frames": 35,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_3_combo_cam.json",
+                  "updated_at": "2026-12-10T22:13:58Z",
+                  "note": "3-Hit Mounted Lance Combo + High Levade Finisher V1 (35f @ 24fps, hitstop=24/95ms, 0.0000-vox seam/slide/z_err, max_ang=30.6 deg/f): exact IDLE_CLOSE -> IDLE_CLOSE 3-beat escalation: Hit 1 quick Fiore forward jab (f07, fr steps -18 vox, spear_pierce_streak + sparks) -> Hit 2 whipping rising diagonal leaf-blade slash (f10 dip -> f14 soaring steel_slash_arc strictly on 46-vox blade, fl steps -18 vox) -> Hit 3 HERO FINISHER high classical warhorse Levade rear (f19, -21 deg pitch, both front knees tucked z=44/40, hind hooves bolted with push-off dust, lance coiled high outside-right) exploding into crushing double-forehoof slam (fr -26, fl -20) & high-to-low impale (f24, heavy steel sparks, wood splinters & dual hoof dust) -> cantle recoil & crisp alternating step-back to exact IDLE_CLOSE + slot=1 live weapon swap."
                 },
                 {
                   "name": "attack_heavy_smash",
@@ -7068,36 +7120,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 8,
+                "approved_clips": 9,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "8/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и 07. attack_1). Собран 08. attack_2_followup V1 (23f быстрая добивающая атака, hitstop f09 — заметно быстрее attack_1 и по другому вектору: резкий восходящий диагональный срез снизу-справа вверх по дуге в 270 vox с металлическим серпом строго от лезвия наконечника и искрами, чистым проходом над головой коня и идеальным 0.0000 аудитом) — ждёт ревью.",
-                "label": "8/22 ✓",
-                "clips_approved": 8
+                "latest_note": "9/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1 и 08. attack_2_followup). Собран 09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms — 3-ударная комбо-серия с высоким Levade-финишером: 1) быстрый укол f07 -> 2) восходящий серп-срез лезвием f14 -> 3) высокая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху-вниз f24, тройной VFX и идеальный 0.0000 аудит) — ждёт ревью.",
+                "label": "9/22 ✓",
+                "clips_approved": 9
               }
             }
           ],
           "progress": {
-            "approved_clips": 8,
+            "approved_clips": 9,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "8/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и 07. attack_1). Собран 08. attack_2_followup V1 (23f быстрая добивающая атака, hitstop f09 — заметно быстрее attack_1 и по другому вектору: резкий восходящий диагональный срез снизу-справа вверх по дуге в 270 vox с металлическим серпом строго от лезвия наконечника и искрами, чистым проходом над головой коня и идеальным 0.0000 аудитом) — ждёт ревью.",
-            "label": "8/22 ✓",
-            "clips_approved": 8
+            "latest_note": "9/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1 и 08. attack_2_followup). Собран 09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms — 3-ударная комбо-серия с высоким Levade-финишером: 1) быстрый укол f07 -> 2) восходящий серп-срез лезвием f14 -> 3) высокая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху-вниз f24, тройной VFX и идеальный 0.0000 аудит) — ждёт ревью.",
+            "label": "9/22 ✓",
+            "clips_approved": 9
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "8/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и 07. attack_1). Собран 08. attack_2_followup V1 (23f быстрая добивающая атака, hitstop f09 — заметно быстрее attack_1 и по другому вектору: резкий восходящий диагональный срез снизу-справа вверх по дуге в 270 vox с металлическим серпом строго от лезвия наконечника и искрами, чистым проходом над головой коня и идеальным 0.0000 аудитом) — ждёт ревью.",
-        "approved_clips": 8,
-        "clips_approved": 8,
+        "latest_note": "9/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07. attack_1 и 08. attack_2_followup). Собран 09. attack_3_combo V1 (35f @ 24fps, hitstop f24/95ms — 3-ударная комбо-серия с высоким Levade-финишером: 1) быстрый укол f07 -> 2) восходящий серп-срез лезвием f14 -> 3) высокая свеча Levade f19 с поджатыми передними ногами и сокрушительный двойной удар копытами + пробивной укол сверху-вниз f24, тройной VFX и идеальный 0.0000 аудит) — ждёт ревью.",
+        "approved_clips": 9,
+        "clips_approved": 9,
         "total_clips": 22,
-        "label": "8/22 ✓"
+        "label": "9/22 ✓"
       }
     },
     {
