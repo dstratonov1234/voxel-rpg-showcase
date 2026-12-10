@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-10T06:55:27Z",
-  "latest_note": "iter 201: 04_valaris_cavalry V3.1 — полная анатомическая переработка коня по канонам (Square Rule 152×155 vox, Halfway Rule ноги, голова 1:2.67 с ганашем и затылочным изгибом, суставчатые скакательные/запястные/путовые суставы, бабки 52° и цельная попона)",
+  "updated_at": "2026-12-10T07:06:44Z",
+  "latest_note": "iter 202: 04_valaris_cavalry V3.3 — 0 клиппинга и 0 Z-fighting (попона по точной внешней оболочке коня и ног, диагональная нагрудная перевязь строго по верхнему краю попоны, глобальная VoxelLayer-дедупликация по всем 253 парам частей)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -5159,12 +5159,12 @@
           "turnaround": "assets/characters/04_valaris_cavalry/valaris_cavalry/turnaround.png",
           "rig_summary": {
             "dimensions_vox": [
-              67,
+              68,
               238,
               333
             ],
-            "total_voxels": 545602,
-            "palette_colors": 406,
+            "total_voxels": 444368,
+            "palette_colors": 409,
             "parts": [
               "mount_body",
               "mount_neck",
