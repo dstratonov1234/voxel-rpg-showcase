@@ -5553,7 +5553,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "05. reposition_step V1 (25f @ 24fps, root_delta=[+0.861м, +0.168м], идеальный 0.0000 аудит) одобрен пользователем: классическое 2-тактное диагональное боковое принимание боевого коня (half-pass) с чистым разведением ног без клиппинга, высоким выносом коленей, гордо согнутой шеей, ведущим левым поводом, правым шенкелем за подпругой и жёстким удержанием копья на цели + полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Достоверная выездковая биомеханика бокового принимания (half-pass) с высоким выносом коленей и 0% клиппинга ног (fksep >= 28.7 vox)",
+                  "Живая посадка и управление всадника: ведущая левая рука на кубических поводьях, наружный шенкель и жёсткое наведение копья на врага",
+                  "Идеальный 0.0000 аудит (шов, скольжение копыт, пол, max_ang 19.3°/f) и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa_bytes": 12255198,
               "frames": 25,
               "has_equip_slots": true,
@@ -5572,7 +5590,7 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 23,
+                "frames": 39,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
@@ -5581,15 +5599,23 @@
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7422044,
-                "avg_quads": 101345
+                "bytes": 17217845,
+                "avg_quads": 140898
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_sheet.png",
+              "critique": null,
+              "vfa_bytes": 17217845,
+              "frames": 39,
+              "has_equip_slots": true,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.vfanim",
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_cam.json",
+              "updated_at": "2026-12-10T21:19:04Z",
+              "note": "Haute-École Warhorse Levade Check-Rear + 5-Beat Diagonal Rein-Back Disengage V2 (39f @ 24fps, root_delta=[0.0, -2.65m], 0.0000-vox seam/slide/z_err): covers exact canonical 2.65m combat disengage from IDLE_CLOSE -> shift(IDLE_FAR, dy=+252.381): coils onto bolted haunches into proud mini-levade check-rear (-19.5 deg, front knees tucked high z=38..41, rider balanced forward raising war-lance protectively while pulling taut check rein) -> 5 crisp 2-beat diagonal dressage rein-back steps (Reculer) with active hoof lift (ZERO toe drag), micro ask-and-give rein dialogue & forward-kicking hoof dust -> authoritative square halt into stately IDLE_FAR sentinel stance + slot=1 live weapon swap."
             },
             {
               "name": "attack_1",
@@ -6401,7 +6427,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/reposition_step_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "05. reposition_step V1 (25f @ 24fps, root_delta=[+0.861м, +0.168м], идеальный 0.0000 аудит) одобрен пользователем: классическое 2-тактное диагональное боковое принимание боевого коня (half-pass) с чистым разведением ног без клиппинга, высоким выносом коленей, гордо согнутой шеей, ведущим левым поводом, правым шенкелем за подпругой и жёстким удержанием копья на цели + полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Достоверная выездковая биомеханика бокового принимания (half-pass) с высоким выносом коленей и 0% клиппинга ног (fksep >= 28.7 vox)",
+                      "Живая посадка и управление всадника: ведущая левая рука на кубических поводьях, наружный шенкель и жёсткое наведение копья на врага",
+                      "Идеальный 0.0000 аудит (шов, скольжение копыт, пол, max_ang 19.3°/f) и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa_bytes": 12255198,
                   "frames": 25,
                   "has_equip_slots": true,
@@ -6420,7 +6464,7 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 23,
+                    "frames": 39,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
@@ -6429,15 +6473,23 @@
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7422044,
-                    "avg_quads": 101345
+                    "bytes": 17217845,
+                    "avg_quads": 140898
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_sheet.png",
+                  "critique": null,
+                  "vfa_bytes": 17217845,
+                  "frames": 39,
+                  "has_equip_slots": true,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep.vfanim",
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/retreat_backstep_cam.json",
+                  "updated_at": "2026-12-10T21:19:04Z",
+                  "note": "Haute-École Warhorse Levade Check-Rear + 5-Beat Diagonal Rein-Back Disengage V2 (39f @ 24fps, root_delta=[0.0, -2.65m], 0.0000-vox seam/slide/z_err): covers exact canonical 2.65m combat disengage from IDLE_CLOSE -> shift(IDLE_FAR, dy=+252.381): coils onto bolted haunches into proud mini-levade check-rear (-19.5 deg, front knees tucked high z=38..41, rider balanced forward raising war-lance protectively while pulling taut check rein) -> 5 crisp 2-beat diagonal dressage rein-back steps (Reculer) with active hoof lift (ZERO toe drag), micro ask-and-give rein dialogue & forward-kicking hoof dust -> authoritative square halt into stately IDLE_FAR sentinel stance + slot=1 live weapon swap."
                 },
                 {
                   "name": "attack_1",
@@ -6912,36 +6964,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 5,
+                "approved_clips": 6,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "5/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack). Собран 05. reposition_step V1 (25f классическое боковое принимание боевого коня — 2-тактный диагональный half-pass на 0.86м влево-вперёд с высоким выносом коленей, чистым разведением ног без клиппинга, шенкелем и ведущей рукой повода всадника, удержанием копья на враге и идеальным 0.0000 аудитом) — ждёт ревью.",
-                "label": "5/22 ✓",
-                "clips_approved": 5
+                "latest_note": "6/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step). Собран 06. retreat_backstep V2 (39f разрыв дистанции на каноничные 2.65 м: боевая мини-левада с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания reculer без волочения копыт -> квадратная остановка в статную стойку idle_far, идеальный 0.0000 аудит) — ждёт ревью.",
+                "label": "6/22 ✓",
+                "clips_approved": 6
               }
             }
           ],
           "progress": {
-            "approved_clips": 5,
+            "approved_clips": 6,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "5/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack). Собран 05. reposition_step V1 (25f классическое боковое принимание боевого коня — 2-тактный диагональный half-pass на 0.86м влево-вперёд с высоким выносом коленей, чистым разведением ног без клиппинга, шенкелем и ведущей рукой повода всадника, удержанием копья на враге и идеальным 0.0000 аудитом) — ждёт ревью.",
-            "label": "5/22 ✓",
-            "clips_approved": 5
+            "latest_note": "6/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step). Собран 06. retreat_backstep V2 (39f разрыв дистанции на каноничные 2.65 м: боевая мини-левада с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания reculer без волочения копыт -> квадратная остановка в статную стойку idle_far, идеальный 0.0000 аудит) — ждёт ревью.",
+            "label": "6/22 ✓",
+            "clips_approved": 6
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "5/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack). Собран 05. reposition_step V1 (25f классическое боковое принимание боевого коня — 2-тактный диагональный half-pass на 0.86м влево-вперёд с высоким выносом коленей, чистым разведением ног без клиппинга, шенкелем и ведущей рукой повода всадника, удержанием копья на враге и идеальным 0.0000 аудитом) — ждёт ревью.",
-        "approved_clips": 5,
-        "clips_approved": 5,
+        "latest_note": "6/22 ✓ (ОДОБРЕНЫ: idle_far, idle_close, idle_broken, approach_run, approach_attack, reposition_step). Собран 06. retreat_backstep V2 (39f разрыв дистанции на каноничные 2.65 м: боевая мини-левада с осаживанием повода и поднятым копьём -> 5 чётких 2-тактных диагональных шагов осаживания reculer без волочения копыт -> квадратная остановка в статную стойку idle_far, идеальный 0.0000 аудит) — ждёт ревью.",
+        "approved_clips": 6,
+        "clips_approved": 6,
         "total_clips": 22,
-        "label": "5/22 ✓"
+        "label": "6/22 ✓"
       }
     },
     {
