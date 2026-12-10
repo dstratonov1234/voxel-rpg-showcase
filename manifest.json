@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-09T17:13:58Z",
-  "latest_note": "iter 161: 03_valaris_archer 02. idle_broken v2 — опора на воткнутую в камень стрелу (0.0000 vox дрейфа острия, 0 пересечений лука/стрелы/ног)",
+  "updated_at": "2026-12-10T06:21:55Z",
+  "latest_note": "iter 199: 04_valaris_cavalry V2.4 — пересобранная HD-256 3D-модель всадника Валариса и боевого коня (24 части, 554k вокселей, 2-сегментные ноги коня, VoxelLayer, пика с флюгером Валариса)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -5090,7 +5090,7 @@
       "id": "04_valaris_cavalry",
       "name": "Кавалерист Валариса",
       "archetype": "Gritty 90s Dark-Fantasy OVA Valaris Light Cavalryman / Mounted War-Lance Trooper (Tier 1)",
-      "summary": "Grim, road-worn Valaris Tier-1 light cavalryman (human soldier rider bust/shoulders for portrait) wearing a dented riveted iron kettle hat over a dark charcoal wool hood/neck cowl, an open diamond-quilted terracotta riding coat over a mustard-ochre quilted gambeson with Valaris black-and-white diagonal chest sash and small heater badge, a curved steel right pauldron, and a beaten black-over-white wooden heater shield slung across his back; mounted in battle astride a scarred, sinewy dark-bay working warhorse draped in a tattered terracotta quilted caparison.",
+      "summary": "Road-worn Valaris Tier-1 cavalryman wearing a rounded pewter-steel kettle hat over a chunky dark charcoal mail cowl, an open tattered weathered terracotta-crimson surcoat with crenellated cream hem over a mustard-ochre gambeson with Valaris diagonal black-and-cream chest sash and heater crest badge, a curved 4-lame steel right pauldron, steel elbow cop and vambrace, riveted steel shin greaves in iron stirrups with rowel spurs, and a charcoal-over-cream heraldic heater shield slung across his back; mounted astride a full-scale muscular dark-bay medieval warhorse with smooth weathered terracotta-crimson caparison, buckled leather breastplate, large spiral-end grey wool bedroll, double-buckled tan saddlebags, shaggy black mane & tail, and cream linen leg wraps.",
       "personality": "",
       "combat_style": "Pragmatic, road-hardened Valaris light-cavalry lance warfare faithful to 90s dark-fantasy OVA realism: thundering couched war-lance charges, spur-driven flank wheels, rearing shock impacts, and disciplined stirrup-braced thrusts astride an unarmored, battle-scarred dark-bay warhorse.",
       "thumbnail": "assets/characters/04_valaris_cavalry/portraits/neutral.png",
@@ -5157,21 +5157,30 @@
           "turnaround": "assets/characters/04_valaris_cavalry/valaris_cavalry/turnaround.png",
           "rig_summary": {
             "dimensions_vox": [
-              64,
-              213,
-              200
+              75,
+              220,
+              323
             ],
-            "total_voxels": 240974,
-            "palette_colors": 265,
+            "total_voxels": 554827,
+            "palette_colors": 397,
             "parts": [
               "mount_body",
+              "mount_neck",
               "mount_head",
               "mount_tail",
-              "leg_fr",
-              "leg_fl",
-              "leg_br",
-              "leg_bl",
+              "leg_fr_upper",
+              "leg_fr_lower",
+              "leg_fl_upper",
+              "leg_fl_lower",
+              "leg_br_upper",
+              "leg_br_lower",
+              "leg_bl_upper",
+              "leg_bl_lower",
               "pelvis",
+              "thigh_r",
+              "shin_r",
+              "thigh_l",
+              "shin_l",
               "torso",
               "head",
               "arm_r",
@@ -37031,6 +37040,17 @@
       "socket": "weapon_r",
       "glb": "assets/weapons/halberd/valaris_commander_halberd/weapon.glb",
       "turnaround": "assets/weapons/halberd/valaris_commander_halberd/turnaround.png",
+      "critique": null
+    },
+    {
+      "id": "lance/valaris_cavalry_lance",
+      "weapon_type": "lance",
+      "weapon_id": "valaris_cavalry_lance",
+      "name": "Valaris Cavalry Lance",
+      "summary": "Weathered ash-wood Valaris cavalry war-lance (253 vox / 2.66 m) gripped at (0,0,0) with forged pewter-iron butt-cap counterweight, iron socket collar, leaf-shaped beveled steel spearhead, and wind-whipped tattered cream-white swallowtail pennant with bold charcoal Valaris stripe.",
+      "socket": "weapon_r",
+      "glb": "assets/weapons/lance/valaris_cavalry_lance/weapon.glb",
+      "turnaround": "assets/weapons/lance/valaris_cavalry_lance/turnaround.png",
       "critique": null
     },
     {
