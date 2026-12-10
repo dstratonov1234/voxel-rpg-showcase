@@ -5938,7 +5938,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "12. crit V1 (43f @ 24fps, hitstop f20/125ms, audit=OK идеальный 0.0000 по всем метрикам и 26.1°/f) одобрен пользователем: флагманский критический приём — отход назад для разгона → удар передним копытом в щит (f10, искры/щепки) → полноценный прыжок боевого коня на 80 vox с отрывом всех 4 копыт (f15) → 3-метровый критический пробой копьём насквозь (f20) → резкое вырывание наконечника вверх-назад (f26) и полная поддержка свапа оружия slot=1.",
+                "strengths": [
+                  "Многофазная кинематографичная хореография: удар передним копытом -> прыжок с отрывом всех 4 ног -> 3-метровый пробой -> вырывание наконечника",
+                  "Идеальный 0.0000 аудит по всем 4 метрикам (min_z, шов, скольжение копыт, пол) и плавные 26.1°/f",
+                  "Выразительный многотактный gritty 90s OVA VFX и полная поддержка свапа оружия slot=1"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.vfanim",
               "vfa_bytes": 20563596,
               "frames": 43,
@@ -5957,24 +5975,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 41,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 15,
-                "hitstop_ms": 85,
-                "end_hold_ms": 260,
+                "hitstop_frame": 22,
+                "hitstop_ms": 110,
+                "end_hold_ms": 280,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9465249,
-                "avg_quads": 95914
+                "bytes": 18323863,
+                "avg_quads": 142241
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
+              "vfa_bytes": 18323863,
+              "frames": 41,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
+              "updated_at": "2026-12-10T23:51:43Z",
+              "note": "Left-Hand Lance Cradle + Saddle War-Javelin Draw + Canonical 4.50m Parabolic Hurl V1 (41f @ 24fps, IDLE_FAR -> IDLE_FAR, hitstop=22/110ms, audit=OK 0.0000 seam/slide/z_err): authentic historical medieval mounted javelin throw — lancer smoothly hands off his primary 2.55m war-lance (slot=1, swaps live!) into his left rein-hand where it stands tall & proud on the left flank (f04..f31), draws a custom-sculpted 1.6m 3D voxel Valaris throwing javelin (forged barbed iron leaf head, wrapped leather grip, crimson/bone battle streamer) from the right saddle holster, cocks it high beside his right ear as the warhorse lunges 24 vox forward, and hurls it overhand at f16 on a true gravity-curved parabola pitching naturally from +13 to -19 deg into exact canonical 4.50m (-428.57 vox) at f22 hitstop with slipstream streaks, tilted release air-ring, exact tip-aligned sparks & splinters, quivering embed & clean re-grip of the primary war-lance back into IDLE_FAR."
             },
             {
               "name": "dodge_evade",
@@ -6968,7 +6994,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "12. crit V1 (43f @ 24fps, hitstop f20/125ms, audit=OK идеальный 0.0000 по всем метрикам и 26.1°/f) одобрен пользователем: флагманский критический приём — отход назад для разгона → удар передним копытом в щит (f10, искры/щепки) → полноценный прыжок боевого коня на 80 vox с отрывом всех 4 копыт (f15) → 3-метровый критический пробой копьём насквозь (f20) → резкое вырывание наконечника вверх-назад (f26) и полная поддержка свапа оружия slot=1.",
+                    "strengths": [
+                      "Многофазная кинематографичная хореография: удар передним копытом -> прыжок с отрывом всех 4 ног -> 3-метровый пробой -> вырывание наконечника",
+                      "Идеальный 0.0000 аудит по всем 4 метрикам (min_z, шов, скольжение копыт, пол) и плавные 26.1°/f",
+                      "Выразительный многотактный gritty 90s OVA VFX и полная поддержка свапа оружия slot=1"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/crit.vfanim",
                   "vfa_bytes": 20563596,
                   "frames": 43,
@@ -6987,24 +7031,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 41,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 15,
-                    "hitstop_ms": 85,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 22,
+                    "hitstop_ms": 110,
+                    "end_hold_ms": 280,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9465249,
-                    "avg_quads": 95914
+                    "bytes": 18323863,
+                    "avg_quads": 142241
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
+                  "vfa_bytes": 18323863,
+                  "frames": 41,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
+                  "updated_at": "2026-12-10T23:51:43Z",
+                  "note": "Left-Hand Lance Cradle + Saddle War-Javelin Draw + Canonical 4.50m Parabolic Hurl V1 (41f @ 24fps, IDLE_FAR -> IDLE_FAR, hitstop=22/110ms, audit=OK 0.0000 seam/slide/z_err): authentic historical medieval mounted javelin throw — lancer smoothly hands off his primary 2.55m war-lance (slot=1, swaps live!) into his left rein-hand where it stands tall & proud on the left flank (f04..f31), draws a custom-sculpted 1.6m 3D voxel Valaris throwing javelin (forged barbed iron leaf head, wrapped leather grip, crimson/bone battle streamer) from the right saddle holster, cocks it high beside his right ear as the warhorse lunges 24 vox forward, and hurls it overhand at f16 on a true gravity-curved parabola pitching naturally from +13 to -19 deg into exact canonical 4.50m (-428.57 vox) at f22 hitstop with slipstream streaks, tilted release air-ring, exact tip-aligned sparks & splinters, quivering embed & clean re-grip of the primary war-lance back into IDLE_FAR."
                 },
                 {
                   "name": "dodge_evade",
@@ -7276,36 +7328,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 12,
+                "approved_clips": 13,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "12/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07–11 включая attack_heavy_smash V2 и skill). Собран 12. crit V1 (43f @ 24fps, hitstop f20/125ms — флагманский критический удар: разгон назад → удар передним копытом в щит f10 → полноценный прыжок боевого коня вперёд с отрывом ВСЕХ 4 копыт на 80 vox f15 → жёсткое приземление и 3-метровый пробой копьём насквозь f20 → резкое вырывание наконечника вверх-назад f26 и идеальный 0.0000 аудит с 26.1°/f) — ждёт ревью.",
-                "label": "12/22 ✓",
-                "clips_approved": 12
+                "latest_note": "13/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и ВСЕ 6 ближних атак 07–12!). Собран 13. attack_ranged V1 (41f @ 24fps, IDLE_FAR → IDLE_FAR, hitstop f22/110ms, каноническая дальность 4.50 м — перехват основного копья в левую руку с поводьями, выхватывание 1.6-метрового 3D-воксельного метательного дротика Валариса, выпад коня и параболический бросок сверху точно на 4.50 м со шлейфом, воздушным кольцом и взрывом искр ровно по острию + 0.0000 аудит) — ждёт ревью.",
+                "label": "13/22 ✓",
+                "clips_approved": 13
               }
             }
           ],
           "progress": {
-            "approved_clips": 12,
+            "approved_clips": 13,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "12/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07–11 включая attack_heavy_smash V2 и skill). Собран 12. crit V1 (43f @ 24fps, hitstop f20/125ms — флагманский критический удар: разгон назад → удар передним копытом в щит f10 → полноценный прыжок боевого коня вперёд с отрывом ВСЕХ 4 копыт на 80 vox f15 → жёсткое приземление и 3-метровый пробой копьём насквозь f20 → резкое вырывание наконечника вверх-назад f26 и идеальный 0.0000 аудит с 26.1°/f) — ждёт ревью.",
-            "label": "12/22 ✓",
-            "clips_approved": 12
+            "latest_note": "13/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и ВСЕ 6 ближних атак 07–12!). Собран 13. attack_ranged V1 (41f @ 24fps, IDLE_FAR → IDLE_FAR, hitstop f22/110ms, каноническая дальность 4.50 м — перехват основного копья в левую руку с поводьями, выхватывание 1.6-метрового 3D-воксельного метательного дротика Валариса, выпад коня и параболический бросок сверху точно на 4.50 м со шлейфом, воздушным кольцом и взрывом искр ровно по острию + 0.0000 аудит) — ждёт ревью.",
+            "label": "13/22 ✓",
+            "clips_approved": 13
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "12/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений, 07–11 включая attack_heavy_smash V2 и skill). Собран 12. crit V1 (43f @ 24fps, hitstop f20/125ms — флагманский критический удар: разгон назад → удар передним копытом в щит f10 → полноценный прыжок боевого коня вперёд с отрывом ВСЕХ 4 копыт на 80 vox f15 → жёсткое приземление и 3-метровый пробой копьём насквозь f20 → резкое вырывание наконечника вверх-назад f26 и идеальный 0.0000 аудит с 26.1°/f) — ждёт ревью.",
-        "approved_clips": 12,
-        "clips_approved": 12,
+        "latest_note": "13/22 ✓ (ОДОБРЕНЫ: все 3 стойки, весь блок перемещений и ВСЕ 6 ближних атак 07–12!). Собран 13. attack_ranged V1 (41f @ 24fps, IDLE_FAR → IDLE_FAR, hitstop f22/110ms, каноническая дальность 4.50 м — перехват основного копья в левую руку с поводьями, выхватывание 1.6-метрового 3D-воксельного метательного дротика Валариса, выпад коня и параболический бросок сверху точно на 4.50 м со шлейфом, воздушным кольцом и взрывом искр ровно по острию + 0.0000 аудит) — ждёт ревью.",
+        "approved_clips": 13,
+        "clips_approved": 13,
         "total_clips": 22,
-        "label": "12/22 ✓"
+        "label": "13/22 ✓"
       }
     },
     {
