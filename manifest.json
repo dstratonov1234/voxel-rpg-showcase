@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-10T06:39:50Z",
-  "latest_note": "iter 200: live bowstring/limb deformation for ANY swapped bow GLB + modular extra_sockets swapped arrow projectiles & fanned triple arrows across all 23 clips of 03_valaris_archer",
+  "updated_at": "2026-12-10T06:55:27Z",
+  "latest_note": "iter 201: 04_valaris_cavalry V3.1 — полная анатомическая переработка коня по канонам (Square Rule 152×155 vox, Halfway Rule ноги, голова 1:2.67 с ганашем и затылочным изгибом, суставчатые скакательные/запястные/путовые суставы, бабки 52° и цельная попона)",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -5159,12 +5159,12 @@
           "turnaround": "assets/characters/04_valaris_cavalry/valaris_cavalry/turnaround.png",
           "rig_summary": {
             "dimensions_vox": [
-              75,
-              220,
-              323
+              67,
+              238,
+              333
             ],
-            "total_voxels": 554827,
-            "palette_colors": 397,
+            "total_voxels": 545602,
+            "palette_colors": 406,
             "parts": [
               "mount_body",
               "mount_neck",
