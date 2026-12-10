@@ -424,7 +424,9 @@ let studioLights = null;
 let vfaGroup = null;
 let vfaMeshes = null; // Array(NUM_BUCKETS) of THREE.Mesh
 let vfaLiveSockets = null; // { weapon_r: THREE.Group, shield_l: THREE.Group }
+let vfaExtraSockets = null; // { weapon_r: THREE.Group, shield_l: THREE.Group } — pooled clones for flying/fanned arrows!
 let vfaMountedIds = { weapon_r: null, shield_l: null };
+let vfaSlotMeta = { weapon_r: null, shield_l: null }; // { glbUrl, minY, maxY, bowDeformer }
 let sharedEmptyGeo = null;
 let lastTime = performance.now();
 let currentBounds = { center: new THREE.Vector3(0, 1.2, 0), height: 2.4, radius: 1.6 };
@@ -878,8 +880,11 @@ function clearStage() {
     }
     vfaMeshes = null;
   }
+  disposeVfaLiveBowDeformers();
   vfaLiveSockets = null;
+  vfaExtraSockets = null;
   vfaMountedIds = { weapon_r: null, shield_l: null };
+  vfaSlotMeta = { weapon_r: null, shield_l: null };
   vfaGroup = null;
   if (state.vfaClip) {
     disposeClipGeometries(state.vfaClip);
@@ -2191,16 +2196,379 @@ function canLiveSwapInCurrentVfa(slotName) {
   return defId === null || Boolean(clip.hasEquipSlots);
 }
 
+const _BOW_UP_AXIS = new THREE.Vector3(0, 1, 0);
+const _BOW_TMP_A = new THREE.Vector3();
+const _BOW_TMP_B = new THREE.Vector3();
+const _BOW_TMP_C = new THREE.Vector3();
+const _BOW_TMP_DIR = new THREE.Vector3();
+const _BOW_TMP_MID = new THREE.Vector3();
+const _BOW_TMP_PTOP = new THREE.Vector3();
+const _BOW_TMP_PBOT = new THREE.Vector3();
+const _BOW_TMP_PNOCK = new THREE.Vector3();
+
+function disposeLiveBowDeformer(deformer) {
+  if (!deformer) return;
+  for (const limb of deformer.limbs || []) {
+    if (limb.geo) limb.geo.dispose();
+  }
+  if (deformer.stringGeo) deformer.stringGeo.dispose();
+  if (deformer.serveGeo) deformer.serveGeo.dispose();
+  if (deformer.stringMat) deformer.stringMat.dispose();
+  if (deformer.serveMat) deformer.serveMat.dispose();
+}
+
+function disposeVfaLiveBowDeformers() {
+  for (const slotName of ['weapon_r', 'shield_l']) {
+    if (vfaSlotMeta[slotName]?.bowDeformer) {
+      disposeLiveBowDeformer(vfaSlotMeta[slotName].bowDeformer);
+      vfaSlotMeta[slotName].bowDeformer = null;
+    }
+  }
+}
+
+/**
+ * Auto-detect any handheld bow GLB mounted on `shield_l`, split its static resting string
+ * triangles from the flexing wooden/metallic limbs (on cloned BufferGeometries so glbCache stays
+ * untouched), and attach a crisp 3D 2-segment V-bowstring + nock serving driven every frame by
+ * `camTrack.sockets.shield_l[f].bd / bn / br`!
+ */
+function prepareLiveBowDeformer(wScene) {
+  if (!wScene) return null;
+  wScene.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(wScene);
+  if (box.isEmpty()) return null;
+  const h = box.max.y - box.min.y;
+  const w = box.max.x - box.min.x;
+  const d = box.max.z - box.min.z;
+  if (h < 0.78 || w > 0.18 || d < 0.08) return null;
+
+  const invRoot = new THREE.Matrix4().copy(wScene.matrixWorld).invert();
+  const meshes = [];
+  wScene.traverse((obj) => {
+    if (obj.isMesh && obj.geometry?.attributes?.position) {
+      meshes.push(obj);
+    }
+  });
+  if (meshes.length === 0) return null;
+
+  const zStrLim = box.min.z + 0.024;
+  const yTipMargin = 0.028;
+  const yMinCut = box.min.y + yTipMargin;
+  const yMaxCut = box.max.y - yTipMargin;
+
+  let strTriTotal = 0;
+  let strYMin = Infinity;
+  let strYMax = -Infinity;
+  let strZSum = 0;
+  let strVertCnt = 0;
+  let colRSum = 0, colGSum = 0, colBSum = 0, colCnt = 0;
+  let hasEmissiveStr = false;
+  const meshInfo = [];
+
+  for (const mesh of meshes) {
+    const geo = mesh.geometry;
+    const pos = geo.attributes.position;
+    const colAttr = geo.attributes.color || null;
+    const idx = geo.index;
+    const triCount = idx ? Math.floor(idx.count / 3) : Math.floor(pos.count / 3);
+    const mToRoot = new THREE.Matrix4().multiplyMatrices(invRoot, mesh.matrixWorld);
+    const isMatEm = Boolean(
+      mesh.material && mesh.material.emissive
+      && (mesh.material.emissive.r + mesh.material.emissive.g + mesh.material.emissive.b) > 0.15
+    );
+    const isStringTri = new Uint8Array(triCount);
+    let mStrTris = 0;
+
+    for (let t = 0; t < triCount; t++) {
+      const i0 = idx ? idx.getX(t * 3) : (t * 3);
+      const i1 = idx ? idx.getX(t * 3 + 1) : (t * 3 + 1);
+      const i2 = idx ? idx.getX(t * 3 + 2) : (t * 3 + 2);
+      _BOW_TMP_A.fromBufferAttribute(pos, i0).applyMatrix4(mToRoot);
+      _BOW_TMP_B.fromBufferAttribute(pos, i1).applyMatrix4(mToRoot);
+      _BOW_TMP_C.fromBufferAttribute(pos, i2).applyMatrix4(mToRoot);
+      const okA = _BOW_TMP_A.z <= zStrLim && Math.abs(_BOW_TMP_A.x) <= 0.022 && _BOW_TMP_A.y >= yMinCut && _BOW_TMP_A.y <= yMaxCut;
+      const okB = _BOW_TMP_B.z <= zStrLim && Math.abs(_BOW_TMP_B.x) <= 0.022 && _BOW_TMP_B.y >= yMinCut && _BOW_TMP_B.y <= yMaxCut;
+      const okC = _BOW_TMP_C.z <= zStrLim && Math.abs(_BOW_TMP_C.x) <= 0.022 && _BOW_TMP_C.y >= yMinCut && _BOW_TMP_C.y <= yMaxCut;
+      if (okA && okB && okC) {
+        isStringTri[t] = 1;
+        mStrTris++;
+        strTriTotal++;
+        for (const v of [_BOW_TMP_A, _BOW_TMP_B, _BOW_TMP_C]) {
+          if (v.y < strYMin) strYMin = v.y;
+          if (v.y > strYMax) strYMax = v.y;
+          strZSum += v.z;
+          strVertCnt++;
+        }
+        if (isMatEm) hasEmissiveStr = true;
+        if (colAttr) {
+          for (const vi of [i0, i1, i2]) {
+            colRSum += colAttr.getX(vi);
+            colGSum += colAttr.getY(vi);
+            colBSum += colAttr.getZ(vi);
+            colCnt++;
+          }
+        }
+      }
+    }
+    meshInfo.push({ mesh, mToRoot, isStringTri, mStrTris, triCount });
+  }
+
+  if (strTriTotal === 0 || (strYMax - strYMin) < 0.60 * h) {
+    return null;
+  }
+
+  const zStr0 = strZSum / Math.max(1, strVertCnt);
+  const yTipHi = strYMax + 0.012;
+  const yTipLo = strYMin - 0.012;
+  const yHalf = Math.max(0.12, 0.5 * (yTipHi - yTipLo) - 0.168);
+
+  const limbs = [];
+  for (const info of meshInfo) {
+    const { mesh, mToRoot, isStringTri, mStrTris, triCount } = info;
+    const clonedGeo = mesh.geometry.clone();
+    mesh.geometry = clonedGeo;
+
+    if (mStrTris > 0) {
+      const idx = clonedGeo.index;
+      if (idx) {
+        const keep = [];
+        for (let t = 0; t < triCount; t++) {
+          if (!isStringTri[t]) {
+            keep.push(idx.getX(t * 3), idx.getX(t * 3 + 1), idx.getX(t * 3 + 2));
+          }
+        }
+        clonedGeo.setIndex(keep);
+      } else {
+        const posA = clonedGeo.attributes.position;
+        const keepIdx = [];
+        for (let t = 0; t < triCount; t++) {
+          if (!isStringTri[t]) {
+            keepIdx.push(t * 3, t * 3 + 1, t * 3 + 2);
+          }
+        }
+        clonedGeo.setIndex(keepIdx);
+        if (posA) posA.needsUpdate = true;
+      }
+    }
+
+    const posAttr = clonedGeo.attributes.position;
+    const restRoot = new Float32Array(posAttr.count * 3);
+    const mFromRoot = new THREE.Matrix4().copy(mToRoot).invert();
+    for (let i = 0; i < posAttr.count; i++) {
+      _BOW_TMP_A.fromBufferAttribute(posAttr, i).applyMatrix4(mToRoot);
+      restRoot[i * 3] = _BOW_TMP_A.x;
+      restRoot[i * 3 + 1] = _BOW_TMP_A.y;
+      restRoot[i * 3 + 2] = _BOW_TMP_A.z;
+    }
+    limbs.push({ mesh, geo: clonedGeo, posAttr, restRoot, mFromRoot });
+  }
+
+  // Crisp 3D voxel-profile V-bowstring matching the swapped bow's extracted string color & material!
+  const strColor = colCnt > 0
+    ? new THREE.Color(colRSum / colCnt, colGSum / colCnt, colBSum / colCnt)
+    : new THREE.Color(0xc8bba2);
+  const stringMat = new THREE.MeshStandardMaterial({
+    color: strColor,
+    roughness: hasEmissiveStr ? 0.32 : 0.80,
+    metalness: hasEmissiveStr ? 0.15 : 0.03,
+    emissive: hasEmissiveStr ? strColor.clone() : new THREE.Color(0x000000),
+    emissiveIntensity: hasEmissiveStr ? 0.55 : 0.0,
+  });
+  const serveMat = new THREE.MeshStandardMaterial({
+    color: hasEmissiveStr ? strColor.clone().multiplyScalar(1.1) : new THREE.Color(0x4a3829),
+    roughness: 0.72,
+    metalness: 0.05,
+  });
+
+  const stringGeo = new THREE.BoxGeometry(0.014, 1.0, 0.018);
+  const serveGeo = new THREE.BoxGeometry(0.017, 0.044, 0.020);
+  const segTop = new THREE.Mesh(stringGeo, stringMat);
+  const segBot = new THREE.Mesh(stringGeo, stringMat);
+  const nockServe = new THREE.Mesh(serveGeo, serveMat);
+  segTop.castShadow = !hasEmissiveStr;
+  segBot.castShadow = !hasEmissiveStr;
+  nockServe.castShadow = true;
+  ORIG_MATS.set(segTop, stringMat);
+  ORIG_MATS.set(segBot, stringMat);
+  ORIG_MATS.set(nockServe, serveMat);
+
+  const strGroup = new THREE.Group();
+  strGroup.name = 'vfa_live_bowstring';
+  strGroup.add(segTop, segBot, nockServe);
+  wScene.add(strGroup);
+
+  const deformer = {
+    limbs,
+    strGroup,
+    segTop,
+    segBot,
+    nockServe,
+    stringGeo,
+    serveGeo,
+    stringMat,
+    serveMat,
+    zStr0,
+    yTipHi,
+    yTipLo,
+    yHalf,
+    lastBd: Number.NaN,
+    lastNx: Number.NaN,
+    lastNy: Number.NaN,
+    lastBr: Number.NaN,
+  };
+  applyLiveBowDeform(deformer, { bd: 0, bn: [0, 0.082], br: Math.abs(zStr0) });
+  return deformer;
+}
+
+function orientBowStringHalf(mesh, pEnd, pNock) {
+  _BOW_TMP_DIR.subVectors(pEnd, pNock);
+  const len = _BOW_TMP_DIR.length();
+  if (len < 1e-4) {
+    mesh.visible = false;
+    return;
+  }
+  mesh.visible = true;
+  _BOW_TMP_MID.addVectors(pEnd, pNock).multiplyScalar(0.5);
+  mesh.position.copy(_BOW_TMP_MID);
+  _BOW_TMP_DIR.divideScalar(len);
+  mesh.quaternion.setFromUnitVectors(_BOW_UP_AXIS, _BOW_TMP_DIR);
+  mesh.scale.set(1, len, 1);
+}
+
+function applyLiveBowDeform(deformer, xf) {
+  if (!deformer) return;
+  const bd = Number(xf?.bd || 0);
+  const bn = Array.isArray(xf?.bn) && xf.bn.length >= 2 ? xf.bn : [-0.021, 0.082];
+  const br = Number(xf?.br || 0);
+  if (
+    Math.abs(bd - deformer.lastBd) < 1e-5
+    && Math.abs(bn[0] - deformer.lastNx) < 1e-5
+    && Math.abs(bn[1] - deformer.lastNy) < 1e-5
+    && Math.abs(br - deformer.lastBr) < 1e-5
+  ) {
+    return;
+  }
+  deformer.lastBd = bd;
+  deformer.lastNx = bn[0];
+  deformer.lastNy = bn[1];
+  deformer.lastBr = br;
+
+  const absBd = Math.abs(bd);
+  const yHalf = deformer.yHalf;
+
+  // 1) Flex upper & lower bow limbs smoothly backward (-Z in glTF) under draw tension
+  for (const limb of deformer.limbs) {
+    const { posAttr, restRoot, mFromRoot } = limb;
+    const arr = posAttr.array;
+    const n = posAttr.count;
+    for (let i = 0; i < n; i++) {
+      const i3 = i * 3;
+      const rx = restRoot[i3];
+      const ry = restRoot[i3 + 1];
+      const rz = restRoot[i3 + 2];
+      const uL = Math.max(0, Math.min(1, (Math.abs(ry) - 0.168) / yHalf));
+      const u2 = uL * uL;
+      _BOW_TMP_A.set(
+        rx,
+        ry - Math.sign(ry) * (0.075 * absBd) * u2,
+        rz - (0.20 * bd) * u2
+      );
+      _BOW_TMP_A.applyMatrix4(mFromRoot);
+      arr[i3] = _BOW_TMP_A.x;
+      arr[i3 + 1] = _BOW_TMP_A.y;
+      arr[i3 + 2] = _BOW_TMP_A.z;
+    }
+    posAttr.needsUpdate = true;
+    limb.geo.computeBoundingSphere();
+  }
+
+  // 2) Update live 2-segment V-bowstring & nock serving collar
+  const dzTip = 0.20 * bd;
+  const dyTip = 0.075 * absBd;
+  _BOW_TMP_PTOP.set(0, deformer.yTipHi - dyTip, deformer.zStr0 - dzTip);
+  _BOW_TMP_PBOT.set(0, deformer.yTipLo + dyTip, deformer.zStr0 - dzTip);
+
+  let nx = 0;
+  let ny = Math.max(deformer.yTipLo + 0.08, Math.min(deformer.yTipHi - 0.08, bn[1]));
+  let nz = deformer.zStr0;
+  if (bd > 0.001) {
+    // Smoothly bridge any brace-height delta for shorter hunting/crescent bows so the V-string
+    // locks right into the archer's drawing fingers & swapped arrow nock throughout the draw!
+    const ramp = Math.min(1, bd / 0.10);
+    const extraBrace = br > 0 ? Math.max(0, br - Math.abs(deformer.zStr0)) * ramp : 0;
+    nz = deformer.zStr0 - bd - extraBrace;
+    nx = bn[0] * Math.min(1, bd / 0.05);
+  } else if (bd < -0.001) {
+    // Release twang overshoot forward past resting brace line!
+    nz = deformer.zStr0 - bd;
+    nx = 0;
+  }
+  _BOW_TMP_PNOCK.set(nx, ny, nz);
+
+  orientBowStringHalf(deformer.segTop, _BOW_TMP_PTOP, _BOW_TMP_PNOCK);
+  orientBowStringHalf(deformer.segBot, _BOW_TMP_PNOCK, _BOW_TMP_PBOT);
+  deformer.nockServe.position.copy(_BOW_TMP_PNOCK);
+  deformer.nockServe.visible = true;
+}
+
+function ensureExtraSocketClones(slotName, needCount) {
+  if (!vfaExtraSockets || !vfaExtraSockets[slotName]) return;
+  const pool = vfaExtraSockets[slotName];
+  const meta = vfaSlotMeta[slotName];
+  if (!meta?.glbUrl) return;
+  const cached = state.glbCache.get(meta.glbUrl);
+  if (!cached) return;
+  while (pool.children.length < needCount) {
+    const holder = new THREE.Group();
+    holder.visible = false;
+    const inner = new THREE.Group();
+    const wClone = cached.clone(true);
+    calibrateImportedMaterials(wClone);
+    wClone.traverse((obj) => {
+      if (!obj.isMesh) return;
+      ORIG_MATS.set(obj, obj.material);
+      if (state.silhouette) obj.material = SIL_MAT;
+    });
+    inner.add(wClone);
+    holder.add(inner);
+    holder.userData.inner = inner;
+    pool.add(holder);
+  }
+}
+
 async function syncVfaLiveEquipmentMeshes(token = null) {
   if (!vfaLiveSockets || !state.vfaClip) return;
   for (const slotName of ['weapon_r', 'shield_l']) {
     const grp = vfaLiveSockets[slotName];
+    const extraPool = vfaExtraSockets?.[slotName] || null;
     if (!grp) continue;
     const pol = getLiveEquipSlotPolicy(slotName);
     const wantId = pol.mountId;
-    if (vfaMountedIds[slotName] === wantId) continue;
+    if (vfaMountedIds[slotName] === wantId) {
+      // Clip might have switched (e.g., inside a scenario) to one needing more extra projectile clones
+      if (wantId && extraPool && vfaSlotMeta[slotName]?.glbUrl) {
+        const extraTrack = state.camTrack?.extra_sockets?.[slotName];
+        if (Array.isArray(extraTrack)) {
+          let maxN = 0;
+          for (const frInsts of extraTrack) {
+            if (Array.isArray(frInsts) && frInsts.length > maxN) maxN = frInsts.length;
+          }
+          if (maxN > extraPool.children.length) {
+            ensureExtraSocketClones(slotName, maxN);
+          }
+        }
+      }
+      continue;
+    }
+    if (vfaSlotMeta[slotName]?.bowDeformer) {
+      disposeLiveBowDeformer(vfaSlotMeta[slotName].bowDeformer);
+    }
     while (grp.children.length > 0) grp.remove(grp.children[0]);
+    if (extraPool) {
+      while (extraPool.children.length > 0) extraPool.remove(extraPool.children[0]);
+    }
     vfaMountedIds[slotName] = wantId;
+    vfaSlotMeta[slotName] = null;
     if (!wantId) continue;
     const wObj = state.manifest?.weapons?.find((w) => w.id === wantId);
     if (!wObj?.glb) continue;
@@ -2208,7 +2576,28 @@ async function syncVfaLiveEquipmentMeshes(token = null) {
       const wScene = await loadGLB(wObj.glb);
       if (token !== null && token !== loadToken) return;
       if (!vfaLiveSockets || vfaLiveSockets[slotName] !== grp || vfaMountedIds[slotName] !== wantId) return;
+      wScene.updateMatrixWorld(true);
+      const wBox = new THREE.Box3().setFromObject(wScene);
+      const bowDeformer = slotName === 'shield_l' ? prepareLiveBowDeformer(wScene) : null;
+      vfaSlotMeta[slotName] = {
+        glbUrl: wObj.glb,
+        minY: wBox.isEmpty() ? 0 : wBox.min.y,
+        maxY: wBox.isEmpty() ? 0 : wBox.max.y,
+        bowDeformer,
+      };
       grp.add(wScene);
+      if (extraPool) {
+        const extraTrack = state.camTrack?.extra_sockets?.[slotName];
+        let maxN = 0;
+        if (Array.isArray(extraTrack)) {
+          for (const frInsts of extraTrack) {
+            if (Array.isArray(frInsts) && frInsts.length > maxN) maxN = frInsts.length;
+          }
+        }
+        if (maxN > 0) {
+          ensureExtraSocketClones(slotName, maxN);
+        }
+      }
     } catch (err) {
       console.warn(`Live VFA mount failed for ${wantId}:`, err);
     }
@@ -2237,17 +2626,57 @@ function syncVfaFrameEquipment(frameIdx) {
     const track = camTrack?.sockets?.[slotName];
     if (!pol.mountId || !Array.isArray(track) || track.length === 0) {
       grp.visible = false;
-      continue;
+    } else {
+      const fi = Math.max(0, Math.min(track.length - 1, frameIdx));
+      const xf = track[fi];
+      if (!xf || xf.v === 0) {
+        grp.visible = false;
+      } else {
+        grp.position.set(xf.p[0], xf.p[1], xf.p[2]);
+        grp.quaternion.set(xf.q[0], xf.q[1], xf.q[2], xf.q[3]);
+        grp.visible = true;
+        if (slotName === 'shield_l' && vfaSlotMeta.shield_l?.bowDeformer) {
+          applyLiveBowDeform(vfaSlotMeta.shield_l.bowDeformer, xf);
+        }
+      }
     }
-    const fi = Math.max(0, Math.min(track.length - 1, frameIdx));
-    const xf = track[fi];
-    if (!xf || xf.v === 0) {
-      grp.visible = false;
-      continue;
+
+    // Sync extra live weapon instances (e.g. swapped flying arrows, fanned triple arrows, parabolic volleys!)
+    const extraPool = vfaExtraSockets?.[slotName];
+    if (extraPool) {
+      const extraTrack = camTrack?.extra_sockets?.[slotName];
+      const meta = vfaSlotMeta[slotName];
+      if (!pol.mountId || !meta || !Array.isArray(extraTrack) || extraTrack.length === 0) {
+        for (const ch of extraPool.children) ch.visible = false;
+      } else {
+        const fi = Math.max(0, Math.min(extraTrack.length - 1, frameIdx));
+        const insts = Array.isArray(extraTrack[fi]) ? extraTrack[fi] : [];
+        if (insts.length > extraPool.children.length) {
+          ensureExtraSocketClones(slotName, insts.length);
+        }
+        for (let i = 0; i < extraPool.children.length; i++) {
+          const holder = extraPool.children[i];
+          if (i < insts.length) {
+            const exf = insts[i];
+            holder.position.set(exf.p[0], exf.p[1], exf.p[2]);
+            holder.quaternion.set(exf.q[0], exf.q[1], exf.q[2], exf.q[3]);
+            const inner = holder.userData.inner;
+            if (inner) {
+              if (exf.a === 'tip') {
+                inner.position.set(0, -meta.maxY, 0);
+              } else if (exf.a === 'nock') {
+                inner.position.set(0, -meta.minY, 0);
+              } else {
+                inner.position.set(0, 0, 0);
+              }
+            }
+            holder.visible = true;
+          } else {
+            holder.visible = false;
+          }
+        }
+      }
     }
-    grp.position.set(xf.p[0], xf.p[1], xf.p[2]);
-    grp.quaternion.set(xf.q[0], xf.q[1], xf.q[2], xf.q[3]);
-    grp.visible = true;
   }
 }
 
@@ -2317,13 +2746,22 @@ function createVfaStageMeshes() {
     weapon_r: new THREE.Group(),
     shield_l: new THREE.Group(),
   };
+  vfaExtraSockets = {
+    weapon_r: new THREE.Group(),
+    shield_l: new THREE.Group(),
+  };
   vfaLiveSockets.weapon_r.name = 'vfa_live_weapon_r';
   vfaLiveSockets.shield_l.name = 'vfa_live_shield_l';
+  vfaExtraSockets.weapon_r.name = 'vfa_extra_weapon_r';
+  vfaExtraSockets.shield_l.name = 'vfa_extra_shield_l';
   vfaLiveSockets.weapon_r.visible = false;
   vfaLiveSockets.shield_l.visible = false;
   vfaMountedIds = { weapon_r: null, shield_l: null };
+  vfaSlotMeta = { weapon_r: null, shield_l: null };
   vfaGroup.add(vfaLiveSockets.weapon_r);
   vfaGroup.add(vfaLiveSockets.shield_l);
+  vfaGroup.add(vfaExtraSockets.weapon_r);
+  vfaGroup.add(vfaExtraSockets.shield_l);
   stageRoot.add(vfaGroup);
 }
 
