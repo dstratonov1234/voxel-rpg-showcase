@@ -6273,8 +6273,26 @@
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_sheet.png",
-              "critique": null,
-              "updated_at": "2026-12-11T18:23:43Z",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V2): Rising Shoulder-In parry deflection (f07) -> dead-level horizontal couched chamber past right ribs (f14) -> explosive 34-vox warhorse lunge & dead-straight 2.94m horizontal ram-thrust impalement at f19 hitstop (115ms) -> linear yank-out & IDLE_CLOSE return.",
+                "strengths": [
+                  "Authentic martial parry-to-thrust riposte replacing downward chop with dead-level horizontal chamber & piston ram-thrust",
+                  "Clean 28.2-vox horse neck corridor clearance & 0 clipping across all 8 multi-angle QA views",
+                  "0.0000 seam/slide/z_err on the very first V2 compile"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
+              "updated_at": "2026-12-11T18:36:30Z",
               "note": "Parry-to-Thrust riposte V2: rising Shoulder-In parry deflection (f07 sparks on wings) -> tight horizontal couched chamber past right ribs (f14, u=(-0.30,-0.95,-0.01)) -> explosive 34-vox warhorse lunge & dead-straight 136-vox horizontal ram-thrust impalement at f19 hitstop (115ms, 2.94m reach, 156-vox pierce streak + sparks/ring) -> linear horizontal yank-out & 2-step IDLE_CLOSE return (37f, audit=OK 0.0000 seam/slide/z_err)."
             },
             {
@@ -6285,26 +6303,34 @@
               "start_pose": "IDLE_CLOSE",
               "end_pose": "IDLE_CLOSE",
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil.vfanim",
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 23,
+                "frames": 29,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": -1,
-                "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "hitstop_frame": 5,
+                "hitstop_ms": 95,
+                "end_hold_ms": 240,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7402647,
-                "avg_quads": 102118
+                "bytes": 13938902,
+                "avg_quads": 151803
               },
+              "vfa_bytes": 13938902,
+              "frames": 29,
+              "has_equip_slots": true,
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil_cam.json",
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil_sheet.png",
+              "critique": null,
+              "updated_at": "2026-12-11T18:36:30Z",
+              "note": "Explosive weapon-deadlock rearing recoil V1: forward lance clash bind at f05 hitstop (95ms, sparks + double shockwave ring) blowing warhorse +20 vox back into a dramatic half-rear (-18.5 deg, front hooves pawing high airborne z=42/34, both hind legs solidly planted) & whipping lance skyward -> heavy twin forehoof slam with dust & 1-step IDLE_CLOSE recovery (29f, audit=OK 0.0000 seam/slide/z_err)."
             },
             {
               "name": "hurt_light",
@@ -7459,8 +7485,26 @@
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_sheet.png",
-                  "critique": null,
-                  "updated_at": "2026-12-11T18:23:43Z",
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V2): Rising Shoulder-In parry deflection (f07) -> dead-level horizontal couched chamber past right ribs (f14) -> explosive 34-vox warhorse lunge & dead-straight 2.94m horizontal ram-thrust impalement at f19 hitstop (115ms) -> linear yank-out & IDLE_CLOSE return.",
+                    "strengths": [
+                      "Authentic martial parry-to-thrust riposte replacing downward chop with dead-level horizontal chamber & piston ram-thrust",
+                      "Clean 28.2-vox horse neck corridor clearance & 0 clipping across all 8 multi-angle QA views",
+                      "0.0000 seam/slide/z_err on the very first V2 compile"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
+                  "updated_at": "2026-12-11T18:36:30Z",
                   "note": "Parry-to-Thrust riposte V2: rising Shoulder-In parry deflection (f07 sparks on wings) -> tight horizontal couched chamber past right ribs (f14, u=(-0.30,-0.95,-0.01)) -> explosive 34-vox warhorse lunge & dead-straight 136-vox horizontal ram-thrust impalement at f19 hitstop (115ms, 2.94m reach, 156-vox pierce streak + sparks/ring) -> linear horizontal yank-out & 2-step IDLE_CLOSE return (37f, audit=OK 0.0000 seam/slide/z_err)."
                 },
                 {
@@ -7471,26 +7515,34 @@
                   "start_pose": "IDLE_CLOSE",
                   "end_pose": "IDLE_CLOSE",
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil.vfanim",
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 23,
+                    "frames": 29,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": -1,
-                    "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 5,
+                    "hitstop_ms": 95,
+                    "end_hold_ms": 240,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7402647,
-                    "avg_quads": 102118
+                    "bytes": 13938902,
+                    "avg_quads": 151803
                   },
+                  "vfa_bytes": 13938902,
+                  "frames": 29,
+                  "has_equip_slots": true,
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil_cam.json",
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/clash_recoil_sheet.png",
+                  "critique": null,
+                  "updated_at": "2026-12-11T18:36:30Z",
+                  "note": "Explosive weapon-deadlock rearing recoil V1: forward lance clash bind at f05 hitstop (95ms, sparks + double shockwave ring) blowing warhorse +20 vox back into a dramatic half-rear (-18.5 deg, front hooves pawing high airborne z=42/34, both hind legs solidly planted) & whipping lance skyward -> heavy twin forehoof slam with dust & 1-step IDLE_CLOSE recovery (29f, audit=OK 0.0000 seam/slide/z_err)."
                 },
                 {
                   "name": "hurt_light",
@@ -7588,36 +7640,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 18,
+                "approved_clips": 19,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V2 (rising Shoulder-In parry -> horizontal couched chamber -> explosive 34-vox warhorse lunge & dead-straight horizontal ram-thrust, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-                "label": "18/22 ✓",
-                "clips_approved": 18
+                "latest_note": "19/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect/parry_counter approved!). 19. clash_recoil V1 (explosive deadlock clash -> dramatic warhorse half-rear with pawing forelegs & skyward lance blowback -> twin forehoof slam, 29f, hitstop=5/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "19/22 ✓",
+                "clips_approved": 19
               }
             }
           ],
           "progress": {
-            "approved_clips": 18,
+            "approved_clips": 19,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V2 (rising Shoulder-In parry -> horizontal couched chamber -> explosive 34-vox warhorse lunge & dead-straight horizontal ram-thrust, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-            "label": "18/22 ✓",
-            "clips_approved": 18
+            "latest_note": "19/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect/parry_counter approved!). 19. clash_recoil V1 (explosive deadlock clash -> dramatic warhorse half-rear with pawing forelegs & skyward lance blowback -> twin forehoof slam, 29f, hitstop=5/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "19/22 ✓",
+            "clips_approved": 19
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V2 (rising Shoulder-In parry -> horizontal couched chamber -> explosive 34-vox warhorse lunge & dead-straight horizontal ram-thrust, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-        "approved_clips": 18,
-        "clips_approved": 18,
+        "latest_note": "19/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect/parry_counter approved!). 19. clash_recoil V1 (explosive deadlock clash -> dramatic warhorse half-rear with pawing forelegs & skyward lance blowback -> twin forehoof slam, 29f, hitstop=5/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 19,
+        "clips_approved": 19,
         "total_clips": 22,
-        "label": "18/22 ✓"
+        "label": "19/22 ✓"
       }
     },
     {
