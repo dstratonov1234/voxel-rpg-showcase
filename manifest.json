@@ -6213,13 +6213,31 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V1): Dominant warhorse Shoulder-In forward-left step (+16, -10 vox, yaw=-20 deg) paired with a rising 290-vox steel_slash_arc spearhead-wing parry sweep catching impact at f07 (95ms hitstop + sparks) and flinging the strike wide high-right -> IDLE_CLOSE.",
+                "strengths": [
+                  "Active forward-stepping Shoulder-In horse momentum instead of passive recoil",
+                  "Crisp rising 290-vox forged-silver deflection crescent with exact spearhead-wing clash sparks at f07",
+                  "0.0000 seam/slide/z_err on the very first compile"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.vfanim",
               "vfa_bytes": 13661866,
               "frames": 27,
               "has_equip_slots": true,
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
-              "updated_at": "2026-12-11T17:32:33Z",
+              "updated_at": "2026-12-11T18:13:13Z",
               "note": "Active Fiore Mounted Lance Sweeping Deflection + Warhorse Shoulder-In Step V1 (27f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err, max_ang=35.22 deg/f): instead of retreating, the warhorse executes a dominant oblique Shoulder-In step forward-left (+16, -10 vox, yaw=-20 deg) while the lancer scoops low-left (f04) and whips his 2.55m war-lance diagonally UP-AND-RIGHT across a 290-vox forged-silver deflection crescent catching the enemy blade dead-on the spearhead wings at f07 (95ms hitstop + sparks) and flinging it wide high-right (f12) -> IDLE_CLOSE."
             },
             {
@@ -6230,26 +6248,34 @@
               "start_pose": "IDLE_CLOSE",
               "end_pose": "IDLE_CLOSE",
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.vfanim",
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 31,
+                "frames": 37,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 15,
-                "hitstop_ms": 85,
+                "hitstop_frame": 19,
+                "hitstop_ms": 115,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9885607,
-                "avg_quads": 98711
+                "bytes": 17956754,
+                "avg_quads": 153328
               },
+              "vfa_bytes": 17956754,
+              "frames": 37,
+              "has_equip_slots": true,
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_sheet.png",
+              "critique": null,
+              "updated_at": "2026-12-11T18:13:13Z",
+              "note": "Dual X-arc parry riposte V1: Beat 1 rising Shoulder-In parry deflection (f07 sparks on spearhead wings) reversing into Beat 2 30-vox warhorse forward surge & falling overhand diagonal cleave-skewer at f19 hitstop (115ms, 128-vox spear_pierce_streak, scale=1.46 sparks/splinters) -> 2-step IDLE_CLOSE recovery (37f, audit=OK 0.0000 seam/slide/z_err)."
             },
             {
               "name": "clash_recoil",
@@ -7373,13 +7399,31 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V1): Dominant warhorse Shoulder-In forward-left step (+16, -10 vox, yaw=-20 deg) paired with a rising 290-vox steel_slash_arc spearhead-wing parry sweep catching impact at f07 (95ms hitstop + sparks) and flinging the strike wide high-right -> IDLE_CLOSE.",
+                    "strengths": [
+                      "Active forward-stepping Shoulder-In horse momentum instead of passive recoil",
+                      "Crisp rising 290-vox forged-silver deflection crescent with exact spearhead-wing clash sparks at f07",
+                      "0.0000 seam/slide/z_err on the very first compile"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.vfanim",
                   "vfa_bytes": 13661866,
                   "frames": 27,
                   "has_equip_slots": true,
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
-                  "updated_at": "2026-12-11T17:32:33Z",
+                  "updated_at": "2026-12-11T18:13:13Z",
                   "note": "Active Fiore Mounted Lance Sweeping Deflection + Warhorse Shoulder-In Step V1 (27f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err, max_ang=35.22 deg/f): instead of retreating, the warhorse executes a dominant oblique Shoulder-In step forward-left (+16, -10 vox, yaw=-20 deg) while the lancer scoops low-left (f04) and whips his 2.55m war-lance diagonally UP-AND-RIGHT across a 290-vox forged-silver deflection crescent catching the enemy blade dead-on the spearhead wings at f07 (95ms hitstop + sparks) and flinging it wide high-right (f12) -> IDLE_CLOSE."
                 },
                 {
@@ -7390,26 +7434,34 @@
                   "start_pose": "IDLE_CLOSE",
                   "end_pose": "IDLE_CLOSE",
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.vfanim",
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 31,
+                    "frames": 37,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 15,
-                    "hitstop_ms": 85,
+                    "hitstop_frame": 19,
+                    "hitstop_ms": 115,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9885607,
-                    "avg_quads": 98711
+                    "bytes": 17956754,
+                    "avg_quads": 153328
                   },
+                  "vfa_bytes": 17956754,
+                  "frames": 37,
+                  "has_equip_slots": true,
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_sheet.png",
+                  "critique": null,
+                  "updated_at": "2026-12-11T18:13:13Z",
+                  "note": "Dual X-arc parry riposte V1: Beat 1 rising Shoulder-In parry deflection (f07 sparks on spearhead wings) reversing into Beat 2 30-vox warhorse forward surge & falling overhand diagonal cleave-skewer at f19 hitstop (115ms, 128-vox spear_pierce_streak, scale=1.46 sparks/splinters) -> 2-step IDLE_CLOSE recovery (37f, audit=OK 0.0000 seam/slide/z_err)."
                 },
                 {
                   "name": "clash_recoil",
@@ -7536,36 +7588,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 17,
+                "approved_clips": 18,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "17/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang approved!). 17. parry_deflect V1 (active sweeping 290-vox deflection crescent + warhorse oblique Shoulder-In step, 27f, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-                "label": "17/22 ✓",
-                "clips_approved": 17
+                "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V1 (dual X-arc parry riposte: rising Shoulder-In parry -> 30-vox warhorse forward surge + falling overhand diagonal execution cleave-skewer, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "18/22 ✓",
+                "clips_approved": 18
               }
             }
           ],
           "progress": {
-            "approved_clips": 17,
+            "approved_clips": 18,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "17/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang approved!). 17. parry_deflect V1 (active sweeping 290-vox deflection crescent + warhorse oblique Shoulder-In step, 27f, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-            "label": "17/22 ✓",
-            "clips_approved": 17
+            "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V1 (dual X-arc parry riposte: rising Shoulder-In parry -> 30-vox warhorse forward surge + falling overhand diagonal execution cleave-skewer, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "18/22 ✓",
+            "clips_approved": 18
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "17/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang approved!). 17. parry_deflect V1 (active sweeping 290-vox deflection crescent + warhorse oblique Shoulder-In step, 27f, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-        "approved_clips": 17,
-        "clips_approved": 17,
+        "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V1 (dual X-arc parry riposte: rising Shoulder-In parry -> 30-vox warhorse forward surge + falling overhand diagonal execution cleave-skewer, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 18,
+        "clips_approved": 18,
         "total_clips": 22,
-        "label": "17/22 ✓"
+        "label": "18/22 ✓"
       }
     },
     {
