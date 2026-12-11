@@ -6263,10 +6263,10 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 17956754,
-                "avg_quads": 153328
+                "bytes": 18017521,
+                "avg_quads": 153968
               },
-              "vfa_bytes": 17956754,
+              "vfa_bytes": 18017521,
               "frames": 37,
               "has_equip_slots": true,
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
@@ -6274,8 +6274,8 @@
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_sheet.png",
               "critique": null,
-              "updated_at": "2026-12-11T18:13:13Z",
-              "note": "Dual X-arc parry riposte V1: Beat 1 rising Shoulder-In parry deflection (f07 sparks on spearhead wings) reversing into Beat 2 30-vox warhorse forward surge & falling overhand diagonal cleave-skewer at f19 hitstop (115ms, 128-vox spear_pierce_streak, scale=1.46 sparks/splinters) -> 2-step IDLE_CLOSE recovery (37f, audit=OK 0.0000 seam/slide/z_err)."
+              "updated_at": "2026-12-11T18:23:43Z",
+              "note": "Parry-to-Thrust riposte V2: rising Shoulder-In parry deflection (f07 sparks on wings) -> tight horizontal couched chamber past right ribs (f14, u=(-0.30,-0.95,-0.01)) -> explosive 34-vox warhorse lunge & dead-straight 136-vox horizontal ram-thrust impalement at f19 hitstop (115ms, 2.94m reach, 156-vox pierce streak + sparks/ring) -> linear horizontal yank-out & 2-step IDLE_CLOSE return (37f, audit=OK 0.0000 seam/slide/z_err)."
             },
             {
               "name": "clash_recoil",
@@ -7449,10 +7449,10 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 17956754,
-                    "avg_quads": 153328
+                    "bytes": 18017521,
+                    "avg_quads": 153968
                   },
-                  "vfa_bytes": 17956754,
+                  "vfa_bytes": 18017521,
                   "frames": 37,
                   "has_equip_slots": true,
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_cam.json",
@@ -7460,8 +7460,8 @@
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_counter_sheet.png",
                   "critique": null,
-                  "updated_at": "2026-12-11T18:13:13Z",
-                  "note": "Dual X-arc parry riposte V1: Beat 1 rising Shoulder-In parry deflection (f07 sparks on spearhead wings) reversing into Beat 2 30-vox warhorse forward surge & falling overhand diagonal cleave-skewer at f19 hitstop (115ms, 128-vox spear_pierce_streak, scale=1.46 sparks/splinters) -> 2-step IDLE_CLOSE recovery (37f, audit=OK 0.0000 seam/slide/z_err)."
+                  "updated_at": "2026-12-11T18:23:43Z",
+                  "note": "Parry-to-Thrust riposte V2: rising Shoulder-In parry deflection (f07 sparks on wings) -> tight horizontal couched chamber past right ribs (f14, u=(-0.30,-0.95,-0.01)) -> explosive 34-vox warhorse lunge & dead-straight 136-vox horizontal ram-thrust impalement at f19 hitstop (115ms, 2.94m reach, 156-vox pierce streak + sparks/ring) -> linear horizontal yank-out & 2-step IDLE_CLOSE return (37f, audit=OK 0.0000 seam/slide/z_err)."
                 },
                 {
                   "name": "clash_recoil",
@@ -7593,7 +7593,7 @@
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V1 (dual X-arc parry riposte: rising Shoulder-In parry -> 30-vox warhorse forward surge + falling overhand diagonal execution cleave-skewer, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V2 (rising Shoulder-In parry -> horizontal couched chamber -> explosive 34-vox warhorse lunge & dead-straight horizontal ram-thrust, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
                 "label": "18/22 ✓",
                 "clips_approved": 18
               }
@@ -7605,7 +7605,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V1 (dual X-arc parry riposte: rising Shoulder-In parry -> 30-vox warhorse forward surge + falling overhand diagonal execution cleave-skewer, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V2 (rising Shoulder-In parry -> horizontal couched chamber -> explosive 34-vox warhorse lunge & dead-straight horizontal ram-thrust, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
             "label": "18/22 ✓",
             "clips_approved": 18
           }
@@ -7613,7 +7613,7 @@
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V1 (dual X-arc parry riposte: rising Shoulder-In parry -> 30-vox warhorse forward surge + falling overhand diagonal execution cleave-skewer, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "latest_note": "18/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang/parry_deflect approved!). 18. parry_counter V2 (rising Shoulder-In parry -> horizontal couched chamber -> explosive 34-vox warhorse lunge & dead-straight horizontal ram-thrust, 37f, hitstop=19/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
         "approved_clips": 18,
         "clips_approved": 18,
         "total_clips": 22,
