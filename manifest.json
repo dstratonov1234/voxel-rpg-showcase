@@ -6103,7 +6103,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V1): Lateral warhorse side-bound evade (-44, +22 vox) -> spring-loaded haunch pivot -> explosive 72-vox diagonal flanking counter-skewer (2.83m dead-center chest impale at f19 hitstop) -> collected recovery into IDLE_CLOSE.",
+                "strengths": [
+                  "Seamless family continuity with dodge_evade followed by a colossal 72-vox diagonal flanking counter-charge",
+                  "Razor-straight 2.83m couched heart-skewer with 144-vox pierce streak & tip-locked sparks/splinters",
+                  "0.0000 seam/slide/z_err on the very first compile"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.vfanim",
               "vfa_bytes": 17638618,
               "frames": 35,
@@ -6122,24 +6140,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 25,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": -1,
-                "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "hitstop_frame": 7,
+                "hitstop_ms": 90,
+                "end_hold_ms": 220,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6107042,
-                "avg_quads": 102022
+                "bytes": 12232221,
+                "avg_quads": 154562
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.vfanim",
+              "vfa_bytes": 12232221,
+              "frames": 25,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_cam.json",
+              "updated_at": "2026-12-11T01:15:20Z",
+              "note": "High-Diagonal 45-Deg War-Lance Cross-Barricade + Warhorse Haunch-Brace Skid V1 (25f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err, max_ang=17.81 deg/f): lancer whips his 2.55m war-lance into a crisp 45-deg diagonal defensive wall across his front (d_head=34 vox, clean horse-neck clearance), absorbs a heavy blow dead-on the reinforced shaft at f07 (90ms hitstop + sparks/splinters + shock ring) as the warhorse skids 16 vox back onto compressed haunches kicking up bracing dust, holds unbroken discipline, then steps cleanly back into IDLE_CLOSE."
             },
             {
               "name": "parry_deflect",
@@ -7211,7 +7237,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V1): Lateral warhorse side-bound evade (-44, +22 vox) -> spring-loaded haunch pivot -> explosive 72-vox diagonal flanking counter-skewer (2.83m dead-center chest impale at f19 hitstop) -> collected recovery into IDLE_CLOSE.",
+                    "strengths": [
+                      "Seamless family continuity with dodge_evade followed by a colossal 72-vox diagonal flanking counter-charge",
+                      "Razor-straight 2.83m couched heart-skewer with 144-vox pierce streak & tip-locked sparks/splinters",
+                      "0.0000 seam/slide/z_err on the very first compile"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.vfanim",
                   "vfa_bytes": 17638618,
                   "frames": 35,
@@ -7230,24 +7274,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 25,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": -1,
-                    "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 7,
+                    "hitstop_ms": 90,
+                    "end_hold_ms": 220,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6107042,
-                    "avg_quads": 102022
+                    "bytes": 12232221,
+                    "avg_quads": 154562
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.vfanim",
+                  "vfa_bytes": 12232221,
+                  "frames": 25,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_cam.json",
+                  "updated_at": "2026-12-11T01:15:20Z",
+                  "note": "High-Diagonal 45-Deg War-Lance Cross-Barricade + Warhorse Haunch-Brace Skid V1 (25f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err, max_ang=17.81 deg/f): lancer whips his 2.55m war-lance into a crisp 45-deg diagonal defensive wall across his front (d_head=34 vox, clean horse-neck clearance), absorbs a heavy blow dead-on the reinforced shaft at f07 (90ms hitstop + sparks/splinters + shock ring) as the warhorse skids 16 vox back onto compressed haunches kicking up bracing dust, holds unbroken discipline, then steps cleanly back into IDLE_CLOSE."
                 },
                 {
                   "name": "parry_deflect",
@@ -7432,36 +7484,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 15,
+                "approved_clips": 16,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "15/22 ✓ (model V3.3 + stances/movement/all 7 offense + dodge_evade approved!). 15. dodge_to_counter V1 (lateral warhorse bound + 72-vox diagonal flanking counter-skewer, 35f, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-                "label": "15/22 ✓",
-                "clips_approved": 15
+                "latest_note": "16/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter approved!). 16. guard_clang V1 (45-deg diagonal war-lance cross-barricade + 16-vox warhorse haunch-brace skid, 25f, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "16/22 ✓",
+                "clips_approved": 16
               }
             }
           ],
           "progress": {
-            "approved_clips": 15,
+            "approved_clips": 16,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "15/22 ✓ (model V3.3 + stances/movement/all 7 offense + dodge_evade approved!). 15. dodge_to_counter V1 (lateral warhorse bound + 72-vox diagonal flanking counter-skewer, 35f, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-            "label": "15/22 ✓",
-            "clips_approved": 15
+            "latest_note": "16/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter approved!). 16. guard_clang V1 (45-deg diagonal war-lance cross-barricade + 16-vox warhorse haunch-brace skid, 25f, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "16/22 ✓",
+            "clips_approved": 16
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "15/22 ✓ (model V3.3 + stances/movement/all 7 offense + dodge_evade approved!). 15. dodge_to_counter V1 (lateral warhorse bound + 72-vox diagonal flanking counter-skewer, 35f, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-        "approved_clips": 15,
-        "clips_approved": 15,
+        "latest_note": "16/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter approved!). 16. guard_clang V1 (45-deg diagonal war-lance cross-barricade + 16-vox warhorse haunch-brace skid, 25f, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 16,
+        "clips_approved": 16,
         "total_clips": 22,
-        "label": "15/22 ✓"
+        "label": "16/22 ✓"
       }
     },
     {
