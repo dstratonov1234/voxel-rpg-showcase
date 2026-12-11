@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-11T21:09:21Z",
-  "latest_note": "iter 237: 05_cleric_healer V9.1 анатомический реворк шеи, лица и волос по рефам — анатомический наклон шеи вперёд с трапециями, ГКС-мышцами и тенью под челюстью (без длинной палки и пустого зазора воротника), чистые плоские 90s OVA планы лица (третьи лица, надбровная дуга, серьёзные глаза с нормальной посадкой, прямой нос, чёткий подбородок), полноценный объём затылка в профиль и слоистые пряди волос по гравитации.",
+  "updated_at": "2026-12-11T21:38:24Z",
+  "latest_note": "iter 238: 05_cleric_healer — 3D-модель V9.1 ОДОБРЕНА ✓ + первый клип 00. idle_far V1 на едином HD-256 VFA2 движке (29f seamless loop, audit=OK 0 замечаний, has_equip_slots=True + sockets.weapon_r, посох жёстко опёрт наконечником в пол 0.0000 vox, левая рука свободно у пояса/чёток, мягкое свечение кристалла и дымок кадила, фикс ribcage_sdf_grid для накидок).",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -7952,7 +7952,12 @@
               "cam_json": "assets/characters/05_cleric_healer/cleric_healer/anims/idle_far_cam.json",
               "gif": "assets/characters/05_cleric_healer/cleric_healer/anims/idle_far.gif",
               "sheet": "assets/characters/05_cleric_healer/cleric_healer/anims/idle_far_sheet.png",
-              "critique": null
+              "critique": null,
+              "frames": 28,
+              "has_equip_slots": true,
+              "status": "review",
+              "approved": false,
+              "note": "V1: Торжественная стойка клирика с опёртым в пол посохом (0.0000 vox), свободной левой рукой у чёток, мягким мерцанием кристалла и лёгким дымком кадила; audit=OK."
             },
             {
               "name": "idle_close",
@@ -9290,10 +9295,12 @@
           "progress": {
             "approved_clips": 0,
             "total_clips": 22,
-            "model_approved": false,
+            "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "iter 237: 05_cleric_healer V9.1 анатомический реворк шеи, лица и волос по рефам — анатомический наклон шеи вперёд с трапециями, ГКС-мышцами и тенью под челюстью (без длинной палки и пустого зазора воротника), чистые плоские 90s OVA планы лица (третьи лица, надбровная дуга, серьёзные глаза с нормальной посадкой, прямой нос, чёткий подбородок), полноценный объём затылка в профиль и слоистые пряди волос по гравитации."
+            "latest_note": "iter 238: 05_cleric_healer — 3D-модель V9.1 ОДОБРЕНА ✓ + первый клип 00. idle_far V1 на едином HD-256 VFA2 движке (29f seamless loop, audit=OK 0 замечаний, has_equip_slots=True + sockets.weapon_r, посох жёстко опёрт наконечником в пол 0.0000 vox, левая рука свободно у пояса/чёток, мягкое свечение кристалла и дымок кадила, фикс ribcage_sdf_grid для накидок).",
+            "clips_approved": 0,
+            "label": "0/22"
           }
         }
       ]
