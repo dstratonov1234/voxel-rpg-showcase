@@ -6383,8 +6383,26 @@
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_light_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_light.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_light_sheet.png",
-              "critique": null,
-              "updated_at": "2026-12-11T18:51:16Z",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V1): Snappy unblocked chest-graze hit flinch at f04 (65ms hitstop + chest-plate sparks & diagonal crimson-amber flash) paired with a startled oblique back-right warhorse sidestep (-8.5, +11.0 vox) and head-toss -> responsive 21f recovery into IDLE_CLOSE.",
+                "strengths": [
+                  "Instant visual clarity as an unblocked body hit distinct from guard_clang/clash_recoil",
+                  "Responsive 0.88s mounted sidestep flinch with >=2 grounded hooves on every frame",
+                  "0.0000 seam/slide/z_err on the very first compile"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
+              "updated_at": "2026-12-11T19:01:36Z",
               "note": "Snappy unblocked chest-graze flinch V1: armor-graze sparks & diagonal crimson-amber hit flash DEAD ON front-left chest at f04 hitstop (65ms), rider snaps torso & kettle-hat back-right while warhorse executes a startled oblique back-right sidestep (-8.5, +11.0 vox) tossing neck & head up-left -> responsive recovery to exact IDLE_CLOSE (21f, audit=OK 0.0000 seam/slide/z_err)."
             },
             {
@@ -6395,26 +6413,34 @@
               "start_pose": "IDLE_CLOSE",
               "end_pose": "IDLE_BROKEN",
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.vfanim",
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 27,
+                "frames": 33,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": -1,
-                "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "hitstop_frame": 4,
+                "hitstop_ms": 115,
+                "end_hold_ms": 280,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9103622,
-                "avg_quads": 104744
+                "bytes": 15912578,
+                "avg_quads": 152668
               },
+              "vfa_bytes": 15912578,
+              "frames": 33,
+              "has_equip_slots": true,
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_cam.json",
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_sheet.png",
+              "critique": null,
+              "updated_at": "2026-12-11T19:01:36Z",
+              "note": "Crushing guard-break stagger & slump V1: shattering guard-break explosion & fractured 6-shard golden-crimson ring on chest at f04 hitstop (115ms) whipping rider violently back while warhorse stumbles +24 vox backward on staggered diagonal steps -> heavy splayed knee-buckle crash & exhausted slump over the pommel into EXACT shifted IDLE_BROKEN (33f, root_delta=[0,-0.252], audit=OK 0.0000 seam/slide/z_err)."
             }
           ],
           "transitions": {
@@ -7621,8 +7647,26 @@
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_light_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_light.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_light_sheet.png",
-                  "critique": null,
-                  "updated_at": "2026-12-11T18:51:16Z",
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V1): Snappy unblocked chest-graze hit flinch at f04 (65ms hitstop + chest-plate sparks & diagonal crimson-amber flash) paired with a startled oblique back-right warhorse sidestep (-8.5, +11.0 vox) and head-toss -> responsive 21f recovery into IDLE_CLOSE.",
+                    "strengths": [
+                      "Instant visual clarity as an unblocked body hit distinct from guard_clang/clash_recoil",
+                      "Responsive 0.88s mounted sidestep flinch with >=2 grounded hooves on every frame",
+                      "0.0000 seam/slide/z_err on the very first compile"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
+                  "updated_at": "2026-12-11T19:01:36Z",
                   "note": "Snappy unblocked chest-graze flinch V1: armor-graze sparks & diagonal crimson-amber hit flash DEAD ON front-left chest at f04 hitstop (65ms), rider snaps torso & kettle-hat back-right while warhorse executes a startled oblique back-right sidestep (-8.5, +11.0 vox) tossing neck & head up-left -> responsive recovery to exact IDLE_CLOSE (21f, audit=OK 0.0000 seam/slide/z_err)."
                 },
                 {
@@ -7633,26 +7677,34 @@
                   "start_pose": "IDLE_CLOSE",
                   "end_pose": "IDLE_BROKEN",
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.vfanim",
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 27,
+                    "frames": 33,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": -1,
-                    "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 4,
+                    "hitstop_ms": 115,
+                    "end_hold_ms": 280,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9103622,
-                    "avg_quads": 104744
+                    "bytes": 15912578,
+                    "avg_quads": 152668
                   },
+                  "vfa_bytes": 15912578,
+                  "frames": 33,
+                  "has_equip_slots": true,
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_cam.json",
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_sheet.png",
+                  "critique": null,
+                  "updated_at": "2026-12-11T19:01:36Z",
+                  "note": "Crushing guard-break stagger & slump V1: shattering guard-break explosion & fractured 6-shard golden-crimson ring on chest at f04 hitstop (115ms) whipping rider violently back while warhorse stumbles +24 vox backward on staggered diagonal steps -> heavy splayed knee-buckle crash & exhausted slump over the pommel into EXACT shifted IDLE_BROKEN (33f, root_delta=[0,-0.252], audit=OK 0.0000 seam/slide/z_err)."
                 }
               ],
               "transitions": {
@@ -7692,36 +7744,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 20,
+                "approved_clips": 21,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "20/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..clash_recoil approved!). 20. hurt_light V1 (snappy chest-graze hit flinch + startled oblique warhorse sidestep & head-toss, 21f, hitstop=4/65ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-                "label": "20/22 ✓",
-                "clips_approved": 20
+                "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V1 (crushing guard-shatter -> +24 vox staggered warhorse stumble & heavy splayed slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "21/22 ✓",
+                "clips_approved": 21
               }
             }
           ],
           "progress": {
-            "approved_clips": 20,
+            "approved_clips": 21,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "20/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..clash_recoil approved!). 20. hurt_light V1 (snappy chest-graze hit flinch + startled oblique warhorse sidestep & head-toss, 21f, hitstop=4/65ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-            "label": "20/22 ✓",
-            "clips_approved": 20
+            "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V1 (crushing guard-shatter -> +24 vox staggered warhorse stumble & heavy splayed slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "21/22 ✓",
+            "clips_approved": 21
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "20/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..clash_recoil approved!). 20. hurt_light V1 (snappy chest-graze hit flinch + startled oblique warhorse sidestep & head-toss, 21f, hitstop=4/65ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-        "approved_clips": 20,
-        "clips_approved": 20,
+        "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V1 (crushing guard-shatter -> +24 vox staggered warhorse stumble & heavy splayed slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 21,
+        "clips_approved": 21,
         "total_clips": 22,
-        "label": "20/22 ✓"
+        "label": "21/22 ✓"
       }
     },
     {
