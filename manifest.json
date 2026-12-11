@@ -5993,7 +5993,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V4): Horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, 4-frame ballistic -4.50m impact, voxel particle dissolve at target (v=0), and swirling particle re-materialization right inside the lancer's gauntlet (v=1, swap-safe).",
+                "strengths": [
+                  "Rearing warhorse (-20 deg Levade) + 62-vox catapult surge & forehoof slam sell true heavy spear mass",
+                  "Exact Newtonian continuity from f17->f18 hand velocity into f18->f22 ballistic flight (zero upward pop)",
+                  "Progressive front-to-back particle dissolve at -4.50m + swirling particle re-materialization in hand (slot=1 swap-safe)"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
               "vfa_bytes": 19427371,
               "frames": 42,
@@ -6012,24 +6030,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 19,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
                 "hitstop_frame": -1,
                 "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "end_hold_ms": 220,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6110884,
-                "avg_quads": 101992
+                "bytes": 14335319,
+                "avg_quads": 168149
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.vfanim",
+              "vfa_bytes": 14335319,
+              "frames": 27,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_cam.json",
+              "updated_at": "2026-12-11T01:03:58Z",
+              "note": "Equestrian Lateral Side-Bound + Low Cossack Saddle-Hug Evade V1 (27f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, audit=OK 0.0000 seam/slide/z_err, max_ang=17.95 deg/f): warhorse explodes sideways-back (-44, +22 vox) with all 4 hooves lifting off takeoff dirt blasts and banking smoothly into the turn while ducking its neck; lancer drops 33 vox vertically & 78 vox laterally into a razor-low right-flank saddle-hug keeping his 2.55m war-lance dead-horizontal and ready outside his flank, absorbs landing with skid dust, then diagonal leg-yields cleanly back into IDLE_CLOSE."
             },
             {
               "name": "dodge_to_counter",
@@ -7049,7 +7075,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V4): Horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, 4-frame ballistic -4.50m impact, voxel particle dissolve at target (v=0), and swirling particle re-materialization right inside the lancer's gauntlet (v=1, swap-safe).",
+                    "strengths": [
+                      "Rearing warhorse (-20 deg Levade) + 62-vox catapult surge & forehoof slam sell true heavy spear mass",
+                      "Exact Newtonian continuity from f17->f18 hand velocity into f18->f22 ballistic flight (zero upward pop)",
+                      "Progressive front-to-back particle dissolve at -4.50m + swirling particle re-materialization in hand (slot=1 swap-safe)"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
                   "vfa_bytes": 19427371,
                   "frames": 42,
@@ -7068,24 +7112,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 19,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": -1,
                     "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "end_hold_ms": 220,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6110884,
-                    "avg_quads": 101992
+                    "bytes": 14335319,
+                    "avg_quads": 168149
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.vfanim",
+                  "vfa_bytes": 14335319,
+                  "frames": 27,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_cam.json",
+                  "updated_at": "2026-12-11T01:03:58Z",
+                  "note": "Equestrian Lateral Side-Bound + Low Cossack Saddle-Hug Evade V1 (27f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, audit=OK 0.0000 seam/slide/z_err, max_ang=17.95 deg/f): warhorse explodes sideways-back (-44, +22 vox) with all 4 hooves lifting off takeoff dirt blasts and banking smoothly into the turn while ducking its neck; lancer drops 33 vox vertically & 78 vox laterally into a razor-low right-flank saddle-hug keeping his 2.55m war-lance dead-horizontal and ready outside his flank, absorbs landing with skid dust, then diagonal leg-yields cleanly back into IDLE_CLOSE."
                 },
                 {
                   "name": "dodge_to_counter",
@@ -7328,36 +7380,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 13,
+                "approved_clips": 14,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V4 (horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, NO rope — voxel particle dissolve at -4.50m & swirling particle re-materialization in hand, 42f, slot=1 swap-safe) ready for review!",
-                "label": "13/22 ✓",
-                "clips_approved": 13
+                "latest_note": "14/22 ✓ (model V3.3 + stances/movement/ALL 7 offense clips approved!). 14. dodge_evade V1 (athletic warhorse lateral side-bound + 33-vox Cossack low saddle-hug duck + horizontal lance guard, 27f, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "14/22 ✓",
+                "clips_approved": 14
               }
             }
           ],
           "progress": {
-            "approved_clips": 13,
+            "approved_clips": 14,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V4 (horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, NO rope — voxel particle dissolve at -4.50m & swirling particle re-materialization in hand, 42f, slot=1 swap-safe) ready for review!",
-            "label": "13/22 ✓",
-            "clips_approved": 13
+            "latest_note": "14/22 ✓ (model V3.3 + stances/movement/ALL 7 offense clips approved!). 14. dodge_evade V1 (athletic warhorse lateral side-bound + 33-vox Cossack low saddle-hug duck + horizontal lance guard, 27f, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "14/22 ✓",
+            "clips_approved": 14
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V4 (horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, NO rope — voxel particle dissolve at -4.50m & swirling particle re-materialization in hand, 42f, slot=1 swap-safe) ready for review!",
-        "approved_clips": 13,
-        "clips_approved": 13,
+        "latest_note": "14/22 ✓ (model V3.3 + stances/movement/ALL 7 offense clips approved!). 14. dodge_evade V1 (athletic warhorse lateral side-bound + 33-vox Cossack low saddle-hug duck + horizontal lance guard, 27f, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 14,
+        "clips_approved": 14,
         "total_clips": 22,
-        "label": "13/22 ✓"
+        "label": "14/22 ✓"
       }
     },
     {
