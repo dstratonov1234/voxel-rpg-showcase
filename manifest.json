@@ -6048,7 +6048,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V1): Athletic warhorse lateral side-bound (-44, +22 vox) with low Cossack saddle-hug duck (-33 vox), horizontal war-lance combat guard, grounded takeoff/landing dust, and collected diagonal leg-yield recovery into IDLE_CLOSE.",
+                "strengths": [
+                  "Bold lateral warhorse displacement & banking turn across the arena floor",
+                  "Razor-low Cossack rider duck with horizontal ready war-lance guard (zero floor or neck clipping)",
+                  "0.0000 seam/slide/z_err and ultra-smooth 17.95 deg/f kinematics"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.vfanim",
               "vfa_bytes": 14335319,
               "frames": 27,
@@ -6067,24 +6085,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 29,
+                "frames": 35,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 14,
-                "hitstop_ms": 85,
+                "hitstop_frame": 19,
+                "hitstop_ms": 105,
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 9257258,
-                "avg_quads": 98739
+                "bytes": 17638618,
+                "avg_quads": 159796
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.vfanim",
+              "vfa_bytes": 17638618,
+              "frames": 35,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_cam.json",
+              "updated_at": "2026-12-11T01:10:16Z",
+              "note": "Lateral Side-Bound Evade -> 72-Vox Diagonal Flanking Counter-Skewer V1 (35f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err, max_ang=27.85 deg/f): shares the athletic lateral warhorse bound (-44, +22 vox) and low Cossack duck from dodge_evade, coils onto loaded hindquarters (f10..f13), then explodes 72 vox diagonally back across the arena floor to (-2, -34 vox) driving a razor-straight 2.83m couched chest-skewer counter-thrust (f19 hitstop + 144-vox pierce streak & tip-locked sparks/splinters) before crisp collected recovery."
             },
             {
               "name": "guard_clang",
@@ -7130,7 +7156,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V1): Athletic warhorse lateral side-bound (-44, +22 vox) with low Cossack saddle-hug duck (-33 vox), horizontal war-lance combat guard, grounded takeoff/landing dust, and collected diagonal leg-yield recovery into IDLE_CLOSE.",
+                    "strengths": [
+                      "Bold lateral warhorse displacement & banking turn across the arena floor",
+                      "Razor-low Cossack rider duck with horizontal ready war-lance guard (zero floor or neck clipping)",
+                      "0.0000 seam/slide/z_err and ultra-smooth 17.95 deg/f kinematics"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_evade.vfanim",
                   "vfa_bytes": 14335319,
                   "frames": 27,
@@ -7149,24 +7193,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 29,
+                    "frames": 35,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 14,
-                    "hitstop_ms": 85,
+                    "hitstop_frame": 19,
+                    "hitstop_ms": 105,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9257258,
-                    "avg_quads": 98739
+                    "bytes": 17638618,
+                    "avg_quads": 159796
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter.vfanim",
+                  "vfa_bytes": 17638618,
+                  "frames": 35,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/dodge_to_counter_cam.json",
+                  "updated_at": "2026-12-11T01:10:16Z",
+                  "note": "Lateral Side-Bound Evade -> 72-Vox Diagonal Flanking Counter-Skewer V1 (35f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err, max_ang=27.85 deg/f): shares the athletic lateral warhorse bound (-44, +22 vox) and low Cossack duck from dodge_evade, coils onto loaded hindquarters (f10..f13), then explodes 72 vox diagonally back across the arena floor to (-2, -34 vox) driving a razor-straight 2.83m couched chest-skewer counter-thrust (f19 hitstop + 144-vox pierce streak & tip-locked sparks/splinters) before crisp collected recovery."
                 },
                 {
                   "name": "guard_clang",
@@ -7380,36 +7432,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 14,
+                "approved_clips": 15,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "14/22 ✓ (model V3.3 + stances/movement/ALL 7 offense clips approved!). 14. dodge_evade V1 (athletic warhorse lateral side-bound + 33-vox Cossack low saddle-hug duck + horizontal lance guard, 27f, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-                "label": "14/22 ✓",
-                "clips_approved": 14
+                "latest_note": "15/22 ✓ (model V3.3 + stances/movement/all 7 offense + dodge_evade approved!). 15. dodge_to_counter V1 (lateral warhorse bound + 72-vox diagonal flanking counter-skewer, 35f, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "15/22 ✓",
+                "clips_approved": 15
               }
             }
           ],
           "progress": {
-            "approved_clips": 14,
+            "approved_clips": 15,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "14/22 ✓ (model V3.3 + stances/movement/ALL 7 offense clips approved!). 14. dodge_evade V1 (athletic warhorse lateral side-bound + 33-vox Cossack low saddle-hug duck + horizontal lance guard, 27f, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-            "label": "14/22 ✓",
-            "clips_approved": 14
+            "latest_note": "15/22 ✓ (model V3.3 + stances/movement/all 7 offense + dodge_evade approved!). 15. dodge_to_counter V1 (lateral warhorse bound + 72-vox diagonal flanking counter-skewer, 35f, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "15/22 ✓",
+            "clips_approved": 15
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "14/22 ✓ (model V3.3 + stances/movement/ALL 7 offense clips approved!). 14. dodge_evade V1 (athletic warhorse lateral side-bound + 33-vox Cossack low saddle-hug duck + horizontal lance guard, 27f, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-        "approved_clips": 14,
-        "clips_approved": 14,
+        "latest_note": "15/22 ✓ (model V3.3 + stances/movement/all 7 offense + dodge_evade approved!). 15. dodge_to_counter V1 (lateral warhorse bound + 72-vox diagonal flanking counter-skewer, 35f, hitstop=19/105ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 15,
+        "clips_approved": 15,
         "total_clips": 22,
-        "label": "14/22 ✓"
+        "label": "15/22 ✓"
       }
     },
     {
