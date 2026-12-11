@@ -1,6 +1,6 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-11T23:10:26Z",
+  "updated_at": "2026-12-11T23:52:26Z",
   "latest_note": "iter 243: 03_valaris_archer — НОВАЯ 3D-модель V13.1 (5-осевой пайплайн рефов) ОДОБРЕНА ✓ + ВСЕ 22 боевых клипа + approach_run_start + _poses (24 VFA2 файла, 688 кадров, has_equip_slots=True, живая тетива и смена луков/стрел) ПЕРЕПЕЧЕНЫ на V13.1 и синхронизированы с Unity 6 (sw-project).",
   "characters": [
     {
@@ -2405,8 +2405,8 @@
               52,
               197
             ],
-            "total_voxels": 162094,
-            "palette_colors": 429,
+            "total_voxels": 160464,
+            "palette_colors": 323,
             "parts": [
               "pelvis",
               "torso",
@@ -2463,7 +2463,7 @@
             "vfa_meta": {
               "format": "VFA2",
               "frames": 5,
-              "fps": 2,
+              "fps": 24,
               "loop": false,
               "hitstop_frame": -1,
               "hitstop_ms": 0,
@@ -2472,10 +2472,10 @@
               "has_edge_convex": true,
               "centered_xy": true,
               "has_equip_slots": true,
-              "palette_colors": 254,
+              "palette_colors": 255,
               "voxel_m": 0.0105,
-              "bytes": 1005932,
-              "avg_quads": 62211
+              "bytes": 957886,
+              "avg_quads": 58866
             },
             "vfa_bytes": 1005932,
             "frames": 5,
@@ -2500,12 +2500,12 @@
                 "end_hold_ms": 0,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5036291,
-                "avg_quads": 55607
+                "bytes": 4983075,
+                "avg_quads": 55126
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -2552,12 +2552,12 @@
                 "end_hold_ms": 0,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
-                "palette_colors": 254,
+                "has_equip_slots": true,
+                "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4528366,
-                "avg_quads": 58308
+                "bytes": 4496245,
+                "avg_quads": 57924
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
@@ -2606,12 +2606,12 @@
                 "end_hold_ms": 0,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5637680,
-                "avg_quads": 61568
+                "bytes": 5575666,
+                "avg_quads": 60987
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
@@ -2659,12 +2659,12 @@
                 "end_hold_ms": 0,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4037248,
-                "avg_quads": 62015
+                "bytes": 3989027,
+                "avg_quads": 61235
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run.gif",
@@ -2713,12 +2713,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5834094,
-                "avg_quads": 61391
+                "bytes": 5783209,
+                "avg_quads": 60965
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack.gif",
@@ -2770,12 +2770,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5072096,
-                "avg_quads": 62383
+                "bytes": 5065968,
+                "avg_quads": 62103
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.gif",
@@ -2827,12 +2827,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 8577813,
-                "avg_quads": 64464
+                "bytes": 8522170,
+                "avg_quads": 64013
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
@@ -2884,12 +2884,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4924630,
-                "avg_quads": 60254
+                "bytes": 4884667,
+                "avg_quads": 59836
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
@@ -2937,12 +2937,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 4984537,
-                "avg_quads": 61079
+                "bytes": 4959410,
+                "avg_quads": 60765
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
               "gif": null,
@@ -2990,12 +2990,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7156357,
-                "avg_quads": 61980
+                "bytes": 7101591,
+                "avg_quads": 61625
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo.gif",
@@ -3046,12 +3046,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 8757591,
-                "avg_quads": 62274
+                "bytes": 8701199,
+                "avg_quads": 61839
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.gif",
@@ -3102,12 +3102,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 8095699,
-                "avg_quads": 63619
+                "bytes": 8023216,
+                "avg_quads": 63197
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
@@ -3158,12 +3158,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 8966522,
-                "avg_quads": 64151
+                "bytes": 8924811,
+                "avg_quads": 63738
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
@@ -3216,12 +3216,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6793801,
-                "avg_quads": 59438
+                "bytes": 6730910,
+                "avg_quads": 58936
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
@@ -3274,12 +3274,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5745732,
-                "avg_quads": 65626
+                "bytes": 5698636,
+                "avg_quads": 65249
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.gif",
@@ -3332,12 +3332,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 7440025,
-                "avg_quads": 65115
+                "bytes": 7397335,
+                "avg_quads": 64743
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.gif",
@@ -3390,12 +3390,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
-                "palette_colors": 255,
+                "has_equip_slots": true,
+                "palette_colors": 254,
                 "voxel_m": 0.0105,
-                "bytes": 5379258,
-                "avg_quads": 61821
+                "bytes": 5333330,
+                "avg_quads": 61416
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.gif",
@@ -3448,12 +3448,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5394209,
-                "avg_quads": 61525
+                "bytes": 5361920,
+                "avg_quads": 61126
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
@@ -3506,12 +3506,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6683120,
-                "avg_quads": 62378
+                "bytes": 6624786,
+                "avg_quads": 61917
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.gif",
@@ -3564,12 +3564,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5475480,
-                "avg_quads": 62188
+                "bytes": 5429576,
+                "avg_quads": 61642
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.gif",
@@ -3622,12 +3622,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 4198547,
-                "avg_quads": 61399
+                "bytes": 4160993,
+                "avg_quads": 60883
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.gif",
@@ -3680,12 +3680,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 5971168,
-                "avg_quads": 63338
+                "bytes": 5897809,
+                "avg_quads": 62594
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
               "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.gif",
@@ -3740,12 +3740,12 @@
                 "end_hold_ms": 260,
                 "has_ao": true,
                 "has_edge_convex": true,
-                "has_equip_slots": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 2560505,
-                "avg_quads": 60653
+                "bytes": 2534564,
+                "avg_quads": 59923
               },
               "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_start_cam.json",
               "gif": null,
@@ -3780,12 +3780,12 @@
                   "end_hold_ms": 260,
                   "has_ao": true,
                   "has_edge_convex": true,
-                  "has_equip_slots": true,
                   "centered_xy": true,
-                  "palette_colors": 254,
+                  "has_equip_slots": true,
+                  "palette_colors": 255,
                   "voxel_m": 0.0105,
-                  "bytes": 1005581,
-                  "avg_quads": 62285
+                  "bytes": 957886,
+                  "avg_quads": 58866
                 },
                 "vfa_bytes": 1005581,
                 "frames": 5,
@@ -3812,10 +3812,10 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5102920,
-                    "avg_quads": 56584
+                    "bytes": 4983075,
+                    "avg_quads": 55126
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_far.gif",
@@ -3864,10 +3864,10 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4693767,
-                    "avg_quads": 60791
+                    "bytes": 4496245,
+                    "avg_quads": 57924
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_close.gif",
@@ -3920,8 +3920,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5999653,
-                    "avg_quads": 65904
+                    "bytes": 5575666,
+                    "avg_quads": 60987
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/idle_broken.gif",
@@ -3973,8 +3973,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4145731,
-                    "avg_quads": 63942
+                    "bytes": 3989027,
+                    "avg_quads": 61235
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run.gif",
@@ -4019,7 +4019,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 12,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4027,8 +4027,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6039819,
-                    "avg_quads": 63888
+                    "bytes": 5783209,
+                    "avg_quads": 60965
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_attack.gif",
@@ -4082,10 +4082,10 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5298181,
-                    "avg_quads": 65404
+                    "bytes": 5065968,
+                    "avg_quads": 62103
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/reposition_step.gif",
@@ -4141,8 +4141,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 8925874,
-                    "avg_quads": 67393
+                    "bytes": 8522170,
+                    "avg_quads": 64013
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/retreat_backstep.gif",
@@ -4198,8 +4198,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5125660,
-                    "avg_quads": 63012
+                    "bytes": 4884667,
+                    "avg_quads": 59836
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_1.gif",
@@ -4243,7 +4243,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 7,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4251,8 +4251,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5204649,
-                    "avg_quads": 64061
+                    "bytes": 4959410,
+                    "avg_quads": 60765
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_2_followup_cam.json",
                   "gif": null,
@@ -4296,7 +4296,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 24,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4304,8 +4304,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7448399,
-                    "avg_quads": 64835
+                    "bytes": 7101591,
+                    "avg_quads": 61625
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_3_combo.gif",
@@ -4352,7 +4352,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 28,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4360,8 +4360,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9109737,
-                    "avg_quads": 65247
+                    "bytes": 8701199,
+                    "avg_quads": 61839
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_heavy_smash.gif",
@@ -4408,7 +4408,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 26,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4416,8 +4416,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 8421904,
-                    "avg_quads": 66496
+                    "bytes": 8023216,
+                    "avg_quads": 63197
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/skill_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/skill.gif",
@@ -4472,8 +4472,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 9105118,
-                    "avg_quads": 65556
+                    "bytes": 8924811,
+                    "avg_quads": 63738
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/crit_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/crit.gif",
@@ -4528,10 +4528,10 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 254,
+                    "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6900671,
-                    "avg_quads": 60635
+                    "bytes": 6730910,
+                    "avg_quads": 58936
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/attack_ranged.gif",
@@ -4588,8 +4588,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5940704,
-                    "avg_quads": 68181
+                    "bytes": 5698636,
+                    "avg_quads": 65249
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_evade.gif",
@@ -4638,7 +4638,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 17,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4646,8 +4646,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 7690250,
-                    "avg_quads": 67570
+                    "bytes": 7397335,
+                    "avg_quads": 64743
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/dodge_to_counter.gif",
@@ -4702,10 +4702,10 @@
                     "has_edge_convex": true,
                     "centered_xy": true,
                     "has_equip_slots": true,
-                    "palette_colors": 253,
+                    "palette_colors": 254,
                     "voxel_m": 0.0105,
-                    "bytes": 5587115,
-                    "avg_quads": 64628
+                    "bytes": 5333330,
+                    "avg_quads": 61416
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/guard_clang.gif",
@@ -4762,8 +4762,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5535478,
-                    "avg_quads": 63573
+                    "bytes": 5361920,
+                    "avg_quads": 61126
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_deflect.gif",
@@ -4812,7 +4812,7 @@
                     "fps": 24,
                     "loop": false,
                     "hitstop_frame": 17,
-                    "hitstop_ms": 85,
+                    "hitstop_ms": 95,
                     "end_hold_ms": 260,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -4820,8 +4820,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6846815,
-                    "avg_quads": 64332
+                    "bytes": 6624786,
+                    "avg_quads": 61917
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/parry_counter.gif",
@@ -4878,8 +4878,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 5643344,
-                    "avg_quads": 64412
+                    "bytes": 5429576,
+                    "avg_quads": 61642
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/clash_recoil.gif",
@@ -4936,8 +4936,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 4366248,
-                    "avg_quads": 64138
+                    "bytes": 4160993,
+                    "avg_quads": 60883
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_light.gif",
@@ -4994,8 +4994,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6270348,
-                    "avg_quads": 66857
+                    "bytes": 5897809,
+                    "avg_quads": 62594
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break_cam.json",
                   "gif": "assets/characters/03_valaris_archer/valaris_archer/anims/hurt_heavy_break.gif",
@@ -5054,8 +5054,8 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 2658153,
-                    "avg_quads": 63223
+                    "bytes": 2534564,
+                    "avg_quads": 59923
                   },
                   "cam_json": "assets/characters/03_valaris_archer/valaris_archer/anims/approach_run_start_cam.json",
                   "gif": null,
@@ -38498,5 +38498,12 @@
     }
   ],
   "iteration_count": 145,
-  "generated_at": "2026-12-11T23:10:26Z"
+  "generated_at": "2026-12-11T23:10:26Z",
+  "iteration": 244,
+  "last_update": {
+    "stage": "anim_rebake",
+    "character": "03_valaris_archer",
+    "clip": "attack_1",
+    "note": "03_valaris_archer V14.1: anatomical ball-and-socket shoulder joints, tailored vest armholes & all 23 rebaked clips"
+  }
 }
