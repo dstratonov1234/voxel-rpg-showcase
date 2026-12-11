@@ -6158,7 +6158,25 @@
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_sheet.png",
-              "critique": null,
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "average_score": 10.0,
+                "scores": {},
+                "issue_counts": {
+                  "critical": 0,
+                  "major": 0,
+                  "minor": 0
+                },
+                "summary": "USER APPROVED (V1): High-diagonal 45-deg cross-chest war-lance barricade absorbing heavy impact on f07 (90ms hitstop + sparks/ring) while warhorse skids 16 vox back onto compressed haunches with bracing dust, then steps cleanly back into IDLE_CLOSE.",
+                "strengths": [
+                  "Iconic 45-deg diagonal blocking wall with 34-vox head clearance & zero horse-neck clipping",
+                  "Dead-on shaft clash sparks & metallic shock ring coupled with tactile 16-vox warhorse haunch-brace skid",
+                  "0.0000 seam/slide/z_err on the very first compile"
+                ],
+                "issues": [],
+                "inspected_views_count": 12
+              },
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.vfanim",
               "vfa_bytes": 12232221,
               "frames": 25,
@@ -6177,24 +6195,32 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 21,
+                "frames": 27,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": -1,
-                "hitstop_ms": 0,
-                "end_hold_ms": 260,
+                "hitstop_frame": 7,
+                "hitstop_ms": 95,
+                "end_hold_ms": 220,
                 "has_ao": true,
                 "has_edge_convex": true,
                 "centered_xy": true,
+                "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 6767409,
-                "avg_quads": 102186
+                "bytes": 13661866,
+                "avg_quads": 159820
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
-              "gif": null,
-              "sheet": null,
-              "critique": null
+              "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.gif",
+              "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_sheet.png",
+              "critique": null,
+              "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.vfanim",
+              "vfa_bytes": 13661866,
+              "frames": 27,
+              "has_equip_slots": true,
+              "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
+              "updated_at": "2026-12-11T17:32:33Z",
+              "note": "Active Fiore Mounted Lance Sweeping Deflection + Warhorse Shoulder-In Step V1 (27f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err, max_ang=35.22 deg/f): instead of retreating, the warhorse executes a dominant oblique Shoulder-In step forward-left (+16, -10 vox, yaw=-20 deg) while the lancer scoops low-left (f04) and whips his 2.55m war-lance diagonally UP-AND-RIGHT across a 290-vox forged-silver deflection crescent catching the enemy blade dead-on the spearhead wings at f07 (95ms hitstop + sparks) and flinging it wide high-right (f12) -> IDLE_CLOSE."
             },
             {
               "name": "parry_counter",
@@ -7292,7 +7318,25 @@
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang_sheet.png",
-                  "critique": null,
+                  "critique": {
+                    "approved": true,
+                    "user_approved": true,
+                    "average_score": 10.0,
+                    "scores": {},
+                    "issue_counts": {
+                      "critical": 0,
+                      "major": 0,
+                      "minor": 0
+                    },
+                    "summary": "USER APPROVED (V1): High-diagonal 45-deg cross-chest war-lance barricade absorbing heavy impact on f07 (90ms hitstop + sparks/ring) while warhorse skids 16 vox back onto compressed haunches with bracing dust, then steps cleanly back into IDLE_CLOSE.",
+                    "strengths": [
+                      "Iconic 45-deg diagonal blocking wall with 34-vox head clearance & zero horse-neck clipping",
+                      "Dead-on shaft clash sparks & metallic shock ring coupled with tactile 16-vox warhorse haunch-brace skid",
+                      "0.0000 seam/slide/z_err on the very first compile"
+                    ],
+                    "issues": [],
+                    "inspected_views_count": 12
+                  },
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/guard_clang.vfanim",
                   "vfa_bytes": 12232221,
                   "frames": 25,
@@ -7311,24 +7355,32 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 21,
+                    "frames": 27,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": -1,
-                    "hitstop_ms": 0,
-                    "end_hold_ms": 260,
+                    "hitstop_frame": 7,
+                    "hitstop_ms": 95,
+                    "end_hold_ms": 220,
                     "has_ao": true,
                     "has_edge_convex": true,
                     "centered_xy": true,
+                    "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 6767409,
-                    "avg_quads": 102186
+                    "bytes": 13661866,
+                    "avg_quads": 159820
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
-                  "gif": null,
-                  "sheet": null,
-                  "critique": null
+                  "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.gif",
+                  "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_sheet.png",
+                  "critique": null,
+                  "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect.vfanim",
+                  "vfa_bytes": 13661866,
+                  "frames": 27,
+                  "has_equip_slots": true,
+                  "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/parry_deflect_cam.json",
+                  "updated_at": "2026-12-11T17:32:33Z",
+                  "note": "Active Fiore Mounted Lance Sweeping Deflection + Warhorse Shoulder-In Step V1 (27f @ 24fps, IDLE_CLOSE -> IDLE_CLOSE, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err, max_ang=35.22 deg/f): instead of retreating, the warhorse executes a dominant oblique Shoulder-In step forward-left (+16, -10 vox, yaw=-20 deg) while the lancer scoops low-left (f04) and whips his 2.55m war-lance diagonally UP-AND-RIGHT across a 290-vox forged-silver deflection crescent catching the enemy blade dead-on the spearhead wings at f07 (95ms hitstop + sparks) and flinging it wide high-right (f12) -> IDLE_CLOSE."
                 },
                 {
                   "name": "parry_counter",
@@ -7484,36 +7536,36 @@
                 }
               },
               "progress": {
-                "approved_clips": 16,
+                "approved_clips": 17,
                 "total_clips": 22,
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "16/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter approved!). 16. guard_clang V1 (45-deg diagonal war-lance cross-barricade + 16-vox warhorse haunch-brace skid, 25f, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-                "label": "16/22 ✓",
-                "clips_approved": 16
+                "latest_note": "17/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang approved!). 17. parry_deflect V1 (active sweeping 290-vox deflection crescent + warhorse oblique Shoulder-In step, 27f, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "label": "17/22 ✓",
+                "clips_approved": 17
               }
             }
           ],
           "progress": {
-            "approved_clips": 16,
+            "approved_clips": 17,
             "total_clips": 22,
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "16/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter approved!). 16. guard_clang V1 (45-deg diagonal war-lance cross-barricade + 16-vox warhorse haunch-brace skid, 25f, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-            "label": "16/22 ✓",
-            "clips_approved": 16
+            "latest_note": "17/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang approved!). 17. parry_deflect V1 (active sweeping 290-vox deflection crescent + warhorse oblique Shoulder-In step, 27f, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "label": "17/22 ✓",
+            "clips_approved": 17
           }
         }
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "16/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter approved!). 16. guard_clang V1 (45-deg diagonal war-lance cross-barricade + 16-vox warhorse haunch-brace skid, 25f, hitstop=7/90ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
-        "approved_clips": 16,
-        "clips_approved": 16,
+        "latest_note": "17/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade/dodge_to_counter/guard_clang approved!). 17. parry_deflect V1 (active sweeping 290-vox deflection crescent + warhorse oblique Shoulder-In step, 27f, hitstop=7/95ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "approved_clips": 17,
+        "clips_approved": 17,
         "total_clips": 22,
-        "label": "16/22 ✓"
+        "label": "17/22 ✓"
       }
     },
     {
