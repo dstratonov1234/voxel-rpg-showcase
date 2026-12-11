@@ -5975,11 +5975,11 @@
               "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
               "vfa_meta": {
                 "format": "VFA2",
-                "frames": 49,
+                "frames": 42,
                 "fps": 24,
                 "loop": false,
-                "hitstop_frame": 27,
-                "hitstop_ms": 120,
+                "hitstop_frame": 22,
+                "hitstop_ms": 115,
                 "end_hold_ms": 280,
                 "has_ao": true,
                 "has_edge_convex": true,
@@ -5987,20 +5987,20 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 23048780,
-                "avg_quads": 149175
+                "bytes": 19427371,
+                "avg_quads": 146851
               },
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_sheet.png",
               "critique": null,
               "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
-              "vfa_bytes": 23048780,
-              "frames": 49,
+              "vfa_bytes": 19427371,
+              "frames": 42,
               "has_equip_slots": true,
               "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
-              "updated_at": "2026-12-11T00:30:16Z",
-              "note": "Horse-Assisted Heavy War-Lance Catapult Hurl + Braided Leather Battle-Lanyard Yank V3 (49f @ 24fps, IDLE_FAR -> IDLE_FAR, hitstop=27/120ms, audit=OK 0.0000 seam/slide/z_err, max_ang=38.07 deg/f): warhorse gathers back & rears into coiled Levade (-20 deg, front hooves lifted!) while lancer arches back and extends his right arm straight behind his shoulder holding his heavy 2.55m Valaris war-lance (slot=1 swap-safe!) dead-straight along the throwing rail with heavy tension hold (f11..f14); warhorse then explodes 62 vox forward slamming both forehooves into the dirt (twin dust blasts, f19..f20) catapulting a full-body 2.30m overhand launch stroke (f21) and deep follow-through -> 4.50m parabolic flight & dead-on impact at f27 (120ms hitstop + sparks/splinters) -> horse haunch-heave rips lance free on taut braided chestnut-leather lanyard -> weighty catch dip at f38..f41 -> IDLE_FAR."
+              "updated_at": "2026-12-11T00:53:41Z",
+              "note": "Horse-Assisted Heavy War-Lance Newton-Continuous Hurl + Voxel Particle Dissolve & Re-Materialization V4 (42f @ 24fps, IDLE_FAR -> IDLE_FAR, hitstop=22/115ms, audit=OK 0.0000 seam/slide/z_err, max_ang=41.46 deg/f, NO ROPE): warhorse gathers back & rears into coiled Levade (-20 deg, front hooves lifted!) while lancer arches back and draws his heavy 2.55m Valaris war-lance (slot=1 swap-safe!) straight behind his shoulder (f11..f13 hold); warhorse explodes 62 vox forward slamming both forehooves into dirt (f18..f19) catapulting a peak-velocity overhand release at f18 with exact Newtonian velocity & pitch continuity (zero upward pop, empty arm following through beneath shaft!) into 4-frame ballistic flight & dead-on -4.50m impact at f22 (115ms hitstop + sparks/splinters); embedded lance progressively dissolves front-to-back into drifting ash/steel/pennant voxel particles & vanishes (f25..f28, v=0), then coalesces back out of swirling particles directly inside the lancer's right gauntlet (f29..f32, v=1) -> IDLE_FAR."
             },
             {
               "name": "dodge_evade",
@@ -7031,11 +7031,11 @@
                   "vfanim": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
                   "vfa_meta": {
                     "format": "VFA2",
-                    "frames": 49,
+                    "frames": 42,
                     "fps": 24,
                     "loop": false,
-                    "hitstop_frame": 27,
-                    "hitstop_ms": 120,
+                    "hitstop_frame": 22,
+                    "hitstop_ms": 115,
                     "end_hold_ms": 280,
                     "has_ao": true,
                     "has_edge_convex": true,
@@ -7043,20 +7043,20 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 23048780,
-                    "avg_quads": 149175
+                    "bytes": 19427371,
+                    "avg_quads": 146851
                   },
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_sheet.png",
                   "critique": null,
                   "vfa": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged.vfanim",
-                  "vfa_bytes": 23048780,
-                  "frames": 49,
+                  "vfa_bytes": 19427371,
+                  "frames": 42,
                   "has_equip_slots": true,
                   "cam": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/attack_ranged_cam.json",
-                  "updated_at": "2026-12-11T00:30:16Z",
-                  "note": "Horse-Assisted Heavy War-Lance Catapult Hurl + Braided Leather Battle-Lanyard Yank V3 (49f @ 24fps, IDLE_FAR -> IDLE_FAR, hitstop=27/120ms, audit=OK 0.0000 seam/slide/z_err, max_ang=38.07 deg/f): warhorse gathers back & rears into coiled Levade (-20 deg, front hooves lifted!) while lancer arches back and extends his right arm straight behind his shoulder holding his heavy 2.55m Valaris war-lance (slot=1 swap-safe!) dead-straight along the throwing rail with heavy tension hold (f11..f14); warhorse then explodes 62 vox forward slamming both forehooves into the dirt (twin dust blasts, f19..f20) catapulting a full-body 2.30m overhand launch stroke (f21) and deep follow-through -> 4.50m parabolic flight & dead-on impact at f27 (120ms hitstop + sparks/splinters) -> horse haunch-heave rips lance free on taut braided chestnut-leather lanyard -> weighty catch dip at f38..f41 -> IDLE_FAR."
+                  "updated_at": "2026-12-11T00:53:41Z",
+                  "note": "Horse-Assisted Heavy War-Lance Newton-Continuous Hurl + Voxel Particle Dissolve & Re-Materialization V4 (42f @ 24fps, IDLE_FAR -> IDLE_FAR, hitstop=22/115ms, audit=OK 0.0000 seam/slide/z_err, max_ang=41.46 deg/f, NO ROPE): warhorse gathers back & rears into coiled Levade (-20 deg, front hooves lifted!) while lancer arches back and draws his heavy 2.55m Valaris war-lance (slot=1 swap-safe!) straight behind his shoulder (f11..f13 hold); warhorse explodes 62 vox forward slamming both forehooves into dirt (f18..f19) catapulting a peak-velocity overhand release at f18 with exact Newtonian velocity & pitch continuity (zero upward pop, empty arm following through beneath shaft!) into 4-frame ballistic flight & dead-on -4.50m impact at f22 (115ms hitstop + sparks/splinters); embedded lance progressively dissolves front-to-back into drifting ash/steel/pennant voxel particles & vanishes (f25..f28, v=0), then coalesces back out of swirling particles directly inside the lancer's right gauntlet (f29..f32, v=1) -> IDLE_FAR."
                 },
                 {
                   "name": "dodge_evade",
@@ -7333,7 +7333,7 @@
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V3 (horse-assisted rear-coil heavy war-lance catapult hurl + forehoof slam-brake + braided leather lanyard haunch-heave yank & weighty catch, 49f, hitstop=27/120ms, slot=1 swap-safe) ready for review!",
+                "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V4 (horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, NO rope — voxel particle dissolve at -4.50m & swirling particle re-materialization in hand, 42f, slot=1 swap-safe) ready for review!",
                 "label": "13/22 ✓",
                 "clips_approved": 13
               }
@@ -7345,7 +7345,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V3 (horse-assisted rear-coil heavy war-lance catapult hurl + forehoof slam-brake + braided leather lanyard haunch-heave yank & weighty catch, 49f, hitstop=27/120ms, slot=1 swap-safe) ready for review!",
+            "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V4 (horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, NO rope — voxel particle dissolve at -4.50m & swirling particle re-materialization in hand, 42f, slot=1 swap-safe) ready for review!",
             "label": "13/22 ✓",
             "clips_approved": 13
           }
@@ -7353,7 +7353,7 @@
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V3 (horse-assisted rear-coil heavy war-lance catapult hurl + forehoof slam-brake + braided leather lanyard haunch-heave yank & weighty catch, 49f, hitstop=27/120ms, slot=1 swap-safe) ready for review!",
+        "latest_note": "13/22 ✓ (model V3.3 + stances/movement/all close-combat attacks approved). 13. attack_ranged V4 (horse-assisted rear-coil heavy war-lance hurl with Newton-continuous f18 release, NO rope — voxel particle dissolve at -4.50m & swirling particle re-materialization in hand, 42f, slot=1 swap-safe) ready for review!",
         "approved_clips": 13,
         "clips_approved": 13,
         "total_clips": 22,
