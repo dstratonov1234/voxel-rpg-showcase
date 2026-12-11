@@ -6428,10 +6428,10 @@
                 "has_equip_slots": true,
                 "palette_colors": 255,
                 "voxel_m": 0.0105,
-                "bytes": 15912578,
-                "avg_quads": 152668
+                "bytes": 15765226,
+                "avg_quads": 151361
               },
-              "vfa_bytes": 15912578,
+              "vfa_bytes": 15765226,
               "frames": 33,
               "has_equip_slots": true,
               "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_cam.json",
@@ -6439,8 +6439,8 @@
               "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.gif",
               "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_sheet.png",
               "critique": null,
-              "updated_at": "2026-12-11T19:01:36Z",
-              "note": "Crushing guard-break stagger & slump V1: shattering guard-break explosion & fractured 6-shard golden-crimson ring on chest at f04 hitstop (115ms) whipping rider violently back while warhorse stumbles +24 vox backward on staggered diagonal steps -> heavy splayed knee-buckle crash & exhausted slump over the pommel into EXACT shifted IDLE_BROKEN (33f, root_delta=[0,-0.252], audit=OK 0.0000 seam/slide/z_err)."
+              "updated_at": "2026-12-11T19:07:13Z",
+              "note": "Unblocked crushing chest-hit & collapse V2: caught flat-footed in IDLE_CLOSE (zero parry lift!) -> jagged crimson-amber chest-breach slash & sparks at f04 hitstop (115ms) -> passive whiplash backward while war-lance drops limp downward (never raised above IDLE_CLOSE!) as warhorse stumbles +24 vox back & buckles wide -> exhausted forward slump over pommel into EXACT shifted IDLE_BROKEN (33f, root_delta=[0,-0.252], audit=OK 0.0000 seam/slide/z_err)."
             }
           ],
           "transitions": {
@@ -7692,10 +7692,10 @@
                     "has_equip_slots": true,
                     "palette_colors": 255,
                     "voxel_m": 0.0105,
-                    "bytes": 15912578,
-                    "avg_quads": 152668
+                    "bytes": 15765226,
+                    "avg_quads": 151361
                   },
-                  "vfa_bytes": 15912578,
+                  "vfa_bytes": 15765226,
                   "frames": 33,
                   "has_equip_slots": true,
                   "cam_json": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_cam.json",
@@ -7703,8 +7703,8 @@
                   "gif": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break.gif",
                   "sheet": "assets/characters/04_valaris_cavalry/valaris_cavalry/anims/hurt_heavy_break_sheet.png",
                   "critique": null,
-                  "updated_at": "2026-12-11T19:01:36Z",
-                  "note": "Crushing guard-break stagger & slump V1: shattering guard-break explosion & fractured 6-shard golden-crimson ring on chest at f04 hitstop (115ms) whipping rider violently back while warhorse stumbles +24 vox backward on staggered diagonal steps -> heavy splayed knee-buckle crash & exhausted slump over the pommel into EXACT shifted IDLE_BROKEN (33f, root_delta=[0,-0.252], audit=OK 0.0000 seam/slide/z_err)."
+                  "updated_at": "2026-12-11T19:07:13Z",
+                  "note": "Unblocked crushing chest-hit & collapse V2: caught flat-footed in IDLE_CLOSE (zero parry lift!) -> jagged crimson-amber chest-breach slash & sparks at f04 hitstop (115ms) -> passive whiplash backward while war-lance drops limp downward (never raised above IDLE_CLOSE!) as warhorse stumbles +24 vox back & buckles wide -> exhausted forward slump over pommel into EXACT shifted IDLE_BROKEN (33f, root_delta=[0,-0.252], audit=OK 0.0000 seam/slide/z_err)."
                 }
               ],
               "transitions": {
@@ -7749,7 +7749,7 @@
                 "model_approved": true,
                 "poses_approved": false,
                 "portrait_approved": false,
-                "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V1 (crushing guard-shatter -> +24 vox staggered warhorse stumble & heavy splayed slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+                "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V2 (unblocked crimson-amber chest breach -> passive whiplash & limp lance drop -> +24 vox warhorse stumble & exhausted slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
                 "label": "21/22 ✓",
                 "clips_approved": 21
               }
@@ -7761,7 +7761,7 @@
             "model_approved": true,
             "poses_approved": false,
             "portrait_approved": false,
-            "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V1 (crushing guard-shatter -> +24 vox staggered warhorse stumble & heavy splayed slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+            "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V2 (unblocked crimson-amber chest breach -> passive whiplash & limp lance drop -> +24 vox warhorse stumble & exhausted slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
             "label": "21/22 ✓",
             "clips_approved": 21
           }
@@ -7769,7 +7769,7 @@
       ],
       "progress": {
         "model_approved": true,
-        "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V1 (crushing guard-shatter -> +24 vox staggered warhorse stumble & heavy splayed slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
+        "latest_note": "21/22 ✓ (model V3.3 + stances/movement/offense + dodge_evade..hurt_light approved!). FINAL CLIP 21. hurt_heavy_break V2 (unblocked crimson-amber chest breach -> passive whiplash & limp lance drop -> +24 vox warhorse stumble & exhausted slump into EXACT IDLE_BROKEN, 33f, hitstop=4/115ms, audit=OK 0.0000 seam/slide/z_err) ready for review!",
         "approved_clips": 21,
         "clips_approved": 21,
         "total_clips": 22,
