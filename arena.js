@@ -1,0 +1,136 @@
+// Unity VAR2, with inverse bind already applied to every joint sample.
+import * as T from 'three';
+
+export async function decodeArenaRig(raw) {
+  const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const buffer = await new Response(stream).arrayBuffer();
+  const data = new DataView(buffer);
+  let p = 0;
+  const byte = () => data.getUint8(p++);
+  const short = () => { const v = data.getUint16(p, true); p += 2; return v; };
+  const uint = () => { const v = data.getUint32(p, true); p += 4; return v; };
+  const float = () => { const v = data.getFloat32(p, true); p += 4; return v; };
+  const str = len => {
+    const bytes = new Uint8Array(buffer, p, len);
+    p += len;
+    return new TextDecoder().decode(bytes);
+  };
+  const floats = count => {
+    const result = new Float32Array(count);
+    for (let i = 0; i < count; i++) result[i] = float();
+    return result;
+  };
+  if (str(4) !== 'VAR2') throw new Error('Expected a VAR2 arena rig');
+  const count = uint(), joints = uint(), nv = uint(), ni = uint();
+  if (!count || count > 256 || !joints || joints > 255 || nv > 1e6 || ni > nv * 12)
+    throw new Error('Invalid rig dimensions');
+
+  const pos = new Float32Array(3 * nv), normal = new Int8Array(3 * nv);
+  const color = new Uint16Array(3 * nv), surface = new Uint8Array(2 * nv);
+  const bones = new Uint8Array(4 * nv), weights = new Float32Array(4 * nv);
+  for (let i = 0; i < nv; i++) {
+    for (let j = 0; j < 3; j++) pos[i * 3 + j] = float();
+    for (let j = 0; j < 3; j++) normal[i * 3 + j] = data.getInt8(p++);
+    surface[2 * i] = byte();
+    surface[2 * i + 1] = byte();
+    for (let j = 0; j < 3; j++) color[i * 3 + j] = short();
+    bones[4 * i] = byte();
+    bones[4 * i + 1] = byte();
+    weights[4 * i] = float();
+    weights[4 * i + 1] = 1 - weights[4 * i];
+  }
+  const indices = new Uint32Array(ni);
+  for (let i = 0; i < ni; i++) indices[i] = uint();
+  const tracks = new Map();
+  for (let i = 0; i < count; i++) {
+    const name = str(byte()), fps = uint(), nFrames = uint(), isLoop = !!uint();
+    const peak = uint(), hits = uint(), steps = uint();
+    if (!fps || !nFrames || nFrames > 4096 || peak >= nFrames || hits > nFrames || steps > nFrames * 4)
+      throw new Error('Invalid arena clip ' + name);
+    p += 16 * hits;
+    const land = steps ? data.getUint32(p, true) : 0;
+    p += 16 * steps;
+    const travel = floats(2 * (nFrames + 1)), yaw = floats(nFrames + 1);
+    const poses = floats(nFrames * joints * 7);
+    tracks.set(name, { name, fps, nFrames, isLoop, peak, land, travel, yaw, poses });
+  }
+  if (p !== data.byteLength) throw new Error('Unexpected VAR2 payload length');
+
+  const geometry = new T.BufferGeometry();
+  geometry.setAttribute('position', new T.BufferAttribute(pos, 3));
+  geometry.setAttribute('normal', new T.BufferAttribute(normal, 3));
+  geometry.setAttribute('color', new T.BufferAttribute(color, 3, true));
+  geometry.setAttribute('surface', new T.BufferAttribute(surface, 2, true));
+  geometry.setAttribute('skinIndex', new T.BufferAttribute(bones, 4));
+  geometry.setAttribute('skinWeight', new T.BufferAttribute(weights, 4));
+  geometry.setIndex(new T.BufferAttribute(indices, 1));
+  const material = new T.MeshStandardMaterial({ vertexColors: true, color: 0xd4d1cb, envMapIntensity: .38 });
+  material.onBeforeCompile = shader => {
+    shader.vertexShader = 'attribute vec2 surface; varying vec2 pbr;\n' + shader.vertexShader
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\npbr = surface;');
+    shader.fragmentShader = 'varying vec2 pbr;\n' + shader.fragmentShader
+      .replace('#include <metalnessmap_fragment>', 'float metalnessFactor = pbr.x;')
+      .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = max(.23, 1. - pbr.y);');
+  };
+  const skin = new T.SkinnedMesh(geometry, material);
+  skin.castShadow = skin.receiveShadow = true;
+  skin.frustumCulled = false;
+  const links = Array.from({length: joints}, () => new T.Bone());
+  skin.add(...links);
+  skin.bind(new T.Skeleton(links));
+  // The web studio presents +Z as front and -X as anatomical right.
+  const root = new T.Group();
+  root.scale.x = -1;
+  root.add(skin);
+
+  const smooth = t => T.MathUtils.smoothstep(t, 0, 1);
+  function show(track, frame) {
+    const { name, peak, land, poses, travel, yaw, nFrames } = track;
+    let k = frame * joints * 7;
+    for (const bone of links) {
+      bone.position.fromArray(poses, k);
+      bone.quaternion.fromArray(poses, k + 3);
+      k += 7;
+    }
+    let x = travel[frame * 2], z = travel[frame * 2 + 1];
+    let angle = T.MathUtils.degToRad(yaw[frame]);
+    if (name.startsWith('bound_') && land > peak) {
+      // Solo preview uses the standard mounted duel distance at stage scale .88.
+      const endX = travel[nFrames * 2], endZ = travel[nFrames * 2 + 1];
+      const target = Math.atan2(-endX, 2.72 / .88 - endZ);
+      const off = 2 * peak - land;
+      angle = target * smooth((frame - off) / (land - off));
+      const brake = smooth((frame - peak) / (land - peak));
+      const dx = x - endX, dz = z - endZ;
+      x += brake * ((Math.cos(target) - 1) * dx + Math.sin(target) * dz);
+      z += brake * ((Math.cos(target) - 1) * dz - Math.sin(target) * dx);
+    }
+    skin.rotation.y = angle;
+    return new T.Vector3(-x, 0, z);
+  }
+  // Sample the moving silhouette once per clip so high poses fit the camera.
+  function bounds(track) {
+    if (track.bounds) return track.bounds;
+    const box = new T.Box3(), v = new T.Vector3();
+    for (let f = 0; f < track.nFrames; f += 2) {
+      show(track, f);
+      root.updateMatrixWorld(true);
+      for (let j = 0; j < nv; j += 157) {
+        skin.getVertexPosition(j, v);
+        box.expandByPoint(v.applyMatrix4(skin.matrixWorld));
+      }
+    }
+    const size = box.getSize(new T.Vector3());
+    const center = box.getCenter(new T.Vector3());
+    center.x = center.z = 0;
+    const radius = Math.max(1.86, size.y * .71, Math.hypot(size.x, size.z) * .5);
+    return track.bounds = { center, height: size.y, radius };
+  }
+
+  function dispose() {
+    skin.skeleton.dispose();
+    geometry.dispose();
+    material.dispose();
+  }
+  return { tracks, root, show, bounds, dispose };
+}

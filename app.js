@@ -860,6 +860,8 @@ function disposeObjectTree(root) {
 }
 
 function clearAssetCaches() {
+  arenaCache?.rig.dispose();
+  arenaCache = null;
   for (const clip of state.vfaCache.values()) {
     disposeClipGeometries(clip);
   }
@@ -872,6 +874,10 @@ function clearAssetCaches() {
 }
 
 function clearStage() {
+  if (state.vfaClip?.arena && controls) {
+    camera.position.sub(stageRoot.position);
+    controls.target.sub(stageRoot.position);
+  }
   // Detach active VFA meshes FIRST, then cleanly dispose ALL built GPU frames of the outgoing clip
   // (never leaving a stale non-null `fr.built` pointing at disposed BufferGeometries!)
   if (vfaMeshes) {
@@ -1521,7 +1527,7 @@ async function loadCamTrack(url, signal) {
 function updateVfxToggleVisibility() {
   const btnVfx = document.getElementById('btn-vfx');
   if (!btnVfx) return;
-  const hasVfa3d = state.mode === 'character' && state.selectedClip !== null && Boolean(state.vfaClip);
+  const hasVfa3d = !state.classObj?.arena_rig && state.mode === 'character' && state.selectedClip !== null && Boolean(state.vfaClip);
   btnVfx.style.display = hasVfa3d ? '' : 'none';
   updateCineCamUI();
   if (state.scenario && state.mediaTab !== 'portraits') {
@@ -1567,7 +1573,7 @@ function setCameraPreset(preset) {
   const d = Math.max(1.8, radius * 3.15);
   let az = -35, el = 14, dist = d, tgt = center.clone().add(off);
   if (preset === 'front') { az = 0; el = 8; }
-  else if (preset === 'threequarter') { az = -35; el = 14; }
+  else if (preset === 'threequarter') { az = state.classObj?.arena_rig ? -55 : -35; el = 14; }
   else if (preset === 'side_r') { az = -90; el = 8; }
   else if (preset === 'side_l') { az = 90; el = 8; }
   else if (preset === 'back') { az = 180; el = 12; }
@@ -2680,7 +2686,76 @@ function syncVfaFrameEquipment(frameIdx) {
   }
 }
 
+let arenaCache = null;
+
+async function openArenaClip(meta, resetCam, {token, signal}) {
+  const url = state.classObj.arena_rig;
+  setLoading(true, 'Loading arena model…');
+  try {
+    if (arenaCache?.url !== url) {
+      const [{decodeArenaRig}, bytes] = await Promise.all([
+        import('./arena.js'),
+        fetchAssetWithFallback(url, {signal, responseType: 'arrayBuffer', stallTimeoutMs: 15000}),
+      ]);
+      if (token !== loadToken) return;
+      const rig = await decodeArenaRig(bytes);
+      if (token !== loadToken) { rig.dispose(); return; }
+      arenaCache?.rig.dispose();
+      arenaCache = {url, rig};
+    }
+    const {rig} = arenaCache;
+    const clip = rig.tracks.get(meta?.name || 'idle_far');
+    if (!clip) throw new Error('Missing arena clip');
+    clearStage();
+    stageRoot.rotation.y = 0;
+    stageRoot.add(rig.root);
+    state.vfaClip = meta ? {...clip, arena: rig} : null;
+    state.frameIdx = state.frameAccum = 0;
+    state.playing = Boolean(meta);
+    const oldBounds = currentBounds;
+    const bounds = rig.bounds(clip);
+    currentBounds = {...bounds, radius: bounds.radius * Math.max(1, 1.08 / camera.aspect)};
+    rig.show(clip, 0);
+    if (!resetCam) {
+      const dir = camera.position.clone().sub(controls.target);
+      controls.target.y += currentBounds.center.y - oldBounds.center.y;
+      camera.position.copy(controls.target).addScaledVector(dir, currentBounds.radius / oldBounds.radius);
+    }
+    updateStudioRigForBounds();
+    applySilhouetteAndToggles();
+    if (resetCam) setCameraPreset('threequarter');
+    document.getElementById('anim-transport').style.display = meta ? 'flex' : 'none';
+    document.getElementById('media-3d').classList.toggle('no-transport', !meta);
+    document.getElementById('btn-play').textContent = meta ? '⏸' : '▶';
+    const scrubber = document.getElementById('frame-scrubber');
+    scrubber.min = '0';
+    scrubber.max = String(clip.nFrames - 1);
+    if (meta) showVfaFrame(0);
+    document.getElementById('hud-mode-label').textContent = meta
+      ? `Arena · ${clip.name} · ${clip.nFrames}f @ ${clip.fps} fps`
+      : `Arena · ${rig.tracks.size} clips`;
+  } catch (error) {
+    if (token === loadToken && !signal.aborted)
+      document.getElementById('hud-mode-label').textContent = 'Load error: ' + error.message;
+  } finally {
+    if (token === loadToken) setLoading(false);
+  }
+}
+
 function showVfaFrame(idx) {
+  const track = state.vfaClip;
+  if (track?.arena) {
+    const f = ((idx % track.nFrames) + track.nFrames) % track.nFrames;
+    state.frameIdx = f;
+    const pos = track.arena.show(track, f).applyQuaternion(stageRoot.quaternion);
+    const delta = pos.clone().sub(stageRoot.position);
+    camera.position.add(delta);
+    controls.target.add(delta);
+    setStageOffsetXZ(pos.x, pos.z);
+    document.getElementById('frame-scrubber').value = String(f);
+    document.getElementById('frame-readout').textContent = `f${f} / ${track.nFrames - 1}`;
+    return;
+  }
   const clip = state.vfaClip;
   if (!clip || !vfaMeshes || clip.nFrames <= 0) return;
   const f = ((idx % clip.nFrames) + clip.nFrames) % clip.nFrames;
@@ -4030,7 +4105,7 @@ function populateVariantSelects() {
     for (const c of ch.classes) {
       const o = document.createElement('option');
       o.value = c.class_id;
-      o.textContent = c.class_id;
+      o.textContent = c.display_name || c.class_id;
       selCl.appendChild(o);
     }
     selCl.value = cl.class_id;
@@ -4107,7 +4182,7 @@ function renderAnimationList() {
     ? '<span class="approved-pill">✓ Принято</span>'
     : `<span class="anim-score">${cl.model_critique ? Number(cl.model_critique.average_score || 0).toFixed(1) : '3D'}</span>`;
   rigBtn.innerHTML = `
-    <span class="anim-name"><span class="dot ${rigApproved ? 'dot-green' : 'dot-amber'}"></span>Static 3D Rig (Weapon Swap)</span>
+    <span class="anim-name"><span class="dot ${rigApproved ? 'dot-green' : 'dot-amber'}"></span>${cl.arena_rig ? 'Arena · 3D model' : 'Static 3D Rig (Weapon Swap)'}</span>
     ${rigRight}
   `;
   rigBtn.onclick = () => selectCharacterClip(null);
@@ -4136,7 +4211,7 @@ function renderAnimationList() {
       const isApp = Boolean(cr?.approved);
       btn.className = `anim-item ${isApp ? 'approved' : ''} ${isAct ? 'active' : ''}`;
       const dotCls = isApp ? 'dot-green' : (cr ? 'dot-amber' : 'dot-gray');
-      const tag3d = clip.vfanim ? '' : ' (GIF)';
+      const tag3d = cl.arena_rig || clip.vfanim ? '' : ' (GIF)';
       const camIcon = clip.cam_json ? ' 🎬' : '';
       const scoreHtml = cr?.user_approved
         ? '<span class="approved-pill">✓ Принято</span>'
@@ -4156,6 +4231,8 @@ function updateMediaViews() {
   const ch = state.charObj;
   const w = state.weaponObj;
 
+  const arena = state.mode === 'character' && cl?.arena_rig;
+  if (arena && !['3d', 'portraits'].includes(state.mediaTab)) state.mediaTab = '3d';
   ['3d', 'gif', 'sheet', 'turnaround', 'portraits'].forEach((m) => {
     const el = document.getElementById(`media-${m}`);
     if (el) el.style.display = state.mediaTab === m ? (m === '3d' ? 'block' : 'flex') : 'none';
@@ -4166,7 +4243,7 @@ function updateMediaViews() {
     if (state.mode === 'weapon') {
       btn.style.display = (m === '3d' || m === 'turnaround') ? '' : 'none';
     } else {
-      btn.style.display = '';
+      btn.style.display = arena && !['3d', 'portraits'].includes(m) ? 'none' : '';
     }
   });
 
@@ -4257,6 +4334,8 @@ function syncRouteHash() {
     if (state.mode === 'character' && state.charObj) {
       const p = new URLSearchParams();
       p.set('char', state.charObj.id);
+      if (state.charObj.classes.length > 1 && state.classObj !== state.charObj.classes[0])
+        p.set('class', state.classObj.class_id);
       if (state.selectedClip && typeof state.selectedClip === 'object' && state.selectedClip.name) {
         p.set('clip', state.selectedClip.name);
       }
@@ -4284,7 +4363,9 @@ async function selectCharacterClip(clipChoice, resetCam = false) {
   updateMediaViews();
   renderActiveCriticDrawer();
 
-  if (clipChoice === null) {
+  if (state.classObj.arena_rig) {
+    await openArenaClip(clipChoice, resetCam, loadCtx);
+  } else if (clipChoice === null) {
     await loadCharacterStaticRig(resetCam, loadCtx);
   } else {
     if (clipChoice.vfanim) {
@@ -4315,7 +4396,9 @@ async function openCharacterStudio(charId, initialClipName = null, initialClassI
   showSection('studio');
   document.getElementById('studio-title').textContent = ch.name;
   document.getElementById('studio-subtitle').textContent = `${ch.archetype || ''} · ${cl.rig_summary?.total_voxels ? cl.rig_summary.total_voxels.toLocaleString() + ' voxels' : 'HD Voxel 3D'}`;
-  document.getElementById('equipment-card').style.display = 'block';
+  document.getElementById('equipment-card').style.display = cl.arena_rig ? 'none' : 'block';
+  document.getElementById('anim-mode-tabs').style.display = cl.arena_rig ? 'none' : '';
+  if (cl.arena_rig) document.getElementById('studio-subtitle').textContent = `Arena · ${cl.clips.length} clips`;
   document.getElementById('animations-card').style.display = 'block';
   document.getElementById('weapon-meta-card').style.display = 'none';
 

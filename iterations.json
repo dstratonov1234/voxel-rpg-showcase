@@ -1,5 +1,16 @@
 [
   {
+    "id": "iter-245",
+    "timestamp": "2026-12-12T10:40:12Z",
+    "changed": [
+      "assets/characters/04_valaris_cavalry/valaris_cavalry/arena.rig"
+    ],
+    "stage": "arena",
+    "character": "04_valaris_cavalry",
+    "clip": "turn_left",
+    "note": "iter 245 · Кавалерист Валариса · Arena · 35 анимаций, боковые прыжки и повороты с опорой на копыта"
+  },
+  {
     "id": "iter-1796613680",
     "timestamp": "2026-12-07T03:21:20Z",
     "character": "02_valaris_swordsman",
