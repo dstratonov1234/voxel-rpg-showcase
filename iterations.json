@@ -1,5 +1,16 @@
 [
   {
+    "id": "iter-246",
+    "timestamp": "2026-12-12T17:21:48Z",
+    "changed": [
+      "assets/characters/04_valaris_cavalry/valaris_cavalry/arena.rig"
+    ],
+    "stage": "arena",
+    "character": "04_valaris_cavalry",
+    "clip": "approach_run",
+    "note": "Кавалерист Валариса · Новая посадка без щита на спине, физика попоны и стремян во всех 35 анимациях"
+  },
+  {
     "id": "iter-245",
     "timestamp": "2026-12-12T10:40:12Z",
     "changed": [

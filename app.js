@@ -2722,7 +2722,7 @@ async function loadArenaRig(token, signal) {
   const url = state.classObj.arena_rig;
   if (arenaCache?.url === url) return arenaCache.rig;
   const [{decodeArenaRig}, bytes] = await Promise.all([
-    import('./arena.js?v=voxel-fx-2'),
+    import('./arena.js?v=cloth-1'),
     fetchAssetWithFallback(url, {signal, responseType: 'arrayBuffer', stallTimeoutMs: 15000}),
   ]);
   if (token !== loadToken) return null;

@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-12T13:23:36Z",
-  "latest_note": "Кавалерист Валариса · Arena · 35 анимаций и 22 воксельных эффекта",
+  "updated_at": "2026-12-12T17:21:48Z",
+  "latest_note": "Кавалерист Валариса · Новая посадка без щита на спине, физика попоны и стремян во всех 35 анимациях",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -5157,10 +5157,10 @@
           "class_id": "valaris_cavalry_arena",
           "display_name": "Arena · Unity",
           "arena_rig": "assets/characters/04_valaris_cavalry/valaris_cavalry/arena.rig",
-          "sha256": "bc96b556bced74303f225fdfdc62e585ba9d7ca76aacba43bbf15ddea323f5ca",
+          "sha256": "22d30000c5cba3570f4afeab427b05b8755142a16c690778b5856b5381050461",
           "rig_summary": {
-            "vertices": 540597,
-            "triangles": 291784
+            "vertices": 585642,
+            "triangles": 315162
           },
           "clips": [
             {
@@ -39009,13 +39009,13 @@
       "critique": null
     }
   ],
-  "iteration_count": 146,
-  "generated_at": "2026-12-12T10:40:12Z",
-  "iteration": 245,
+  "iteration_count": 147,
+  "generated_at": "2026-12-12T17:21:48Z",
+  "iteration": 246,
   "last_update": {
     "stage": "arena",
     "character": "04_valaris_cavalry",
-    "clip": "turn_left",
-    "note": "iter 245 · Кавалерист Валариса · Arena · 35 анимаций, боковые прыжки и повороты с опорой на копыта"
+    "clip": "approach_run",
+    "note": "Кавалерист Валариса · Новая посадка без щита на спине, физика попоны и стремян во всех 35 анимациях"
   }
 }

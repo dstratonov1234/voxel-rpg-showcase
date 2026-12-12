@@ -164,16 +164,67 @@ function createRiderPlayback(track,bones,joint,baked) {
   };
 }
 
-// Follow blended skin weights from the contact joint into both cloth bones.
-// The prop and the hand have no shared triangles or mixed weights.
-function partition(geometry, joint, baked) {
+// In VAR3 the control follows the glove even while the exported islands fly
+// away. Remove the baked island motion before interpolating a panel, then
+// compose it with the live subframe pose. This also avoids blending across
+// the jump back to the glove while the prop is invisible.
+function createClothPlayback(track,joint,drivers,panels) {
+  if (!panels.length) return null;
+  const mount = drivers.findIndex((driver,id) => driver===joint && id!==joint);
+  if (mount<0) throw Error('Missing baked pennant mount');
+  const {poses,nFrames} = track;
+  const stride = panels.length*7;
+  const local = new Float32Array(nFrames*stride);
+  const anchor = new T.Vector3(), inverse = new T.Quaternion();
+  const v = new T.Vector3(), q = new T.Quaternion(), center = new T.Vector3();
+  for (let f=0; f<nFrames; f++) {
+    const base = f*drivers.length*7, k = base+mount*7;
+    anchor.fromArray(poses,k);
+    inverse.fromArray(poses,k+3).normalize().invert();
+    let i = f*stride;
+    for (const {id,pivot} of panels) {
+      const j = base+id*7;
+      q.fromArray(poses,j+3).premultiply(inverse).normalize().toArray(local,i+3);
+      // VAR3 includes inverse bind. Interpolate the panel's actual center:
+      // a rotation about the distant rig origin would pull the seams apart.
+      v.fromArray(poses,j).sub(anchor).applyQuaternion(inverse)
+        .add(center.copy(pivot).applyQuaternion(q)).toArray(local,i);
+      i += 7;
+    }
+  }
+  return (pose,time) => {
+    const root = pose[joint], frame = Math.min(Math.floor(time),nFrames-1);
+    const t = frame+1<nFrames ? time-frame : 0;
+    let i = frame*stride;
+    for (const {id,pivot} of panels) {
+      const {position,quaternion} = pose[id];
+      position.fromArray(local,i);
+      quaternion.fromArray(local,i+3);
+      if (t) {
+        position.lerp(v.fromArray(local,i+stride),t);
+        quaternion.slerp(q.fromArray(local,i+stride+3),t);
+      }
+      quaternion.premultiply(root.quaternion).normalize();
+      position.applyQuaternion(root.quaternion).add(root.position)
+        .sub(center.copy(pivot).applyQuaternion(quaternion));
+      i += 7;
+    }
+  };
+}
+
+// VAR2 uses connected skin weights. VAR3 provides explicit panel IDs.
+function partition(geometry, joint, baked, clothJoints) {
   const {skinIndex:ids, skinWeight:weight, position, color} = geometry.attributes;
   const indices = geometry.index.array;
-  const group = new Set(baked ? [joint,joint+1,joint+2] : [joint]);
+  const group = new Set(baked ? [joint,joint+1,joint+2,...clothJoints] : [joint]);
   const edges = new Set();
+  const bounds = new Map(Array.from(clothJoints,id=>[id,new T.Box3()]));
+  const vertex = new T.Vector3();
   for (let i=0; i<ids.count; i++) {
     if (weight.getY(i)>0) edges.add(ids.getX(i)*256+ids.getY(i));
+    bounds.get(ids.getX(i))?.expandByPoint(vertex.fromBufferAttribute(position,i));
   }
+  const panels = Array.from(bounds,([id,box])=>({id,pivot:box.getCenter(new T.Vector3())}));
   let size;
   do {
     size = group.size;
@@ -184,7 +235,7 @@ function partition(geometry, joint, baked) {
   } while (size !== group.size);
 
   const cells = new Map();
-  const center = new T.Vector3(), vertex = new T.Vector3();
+  const center = new T.Vector3();
   const body = new Uint32Array(indices.length);
   let count = 0, back = 0, front = 0;
   for (let i=0; i<indices.length; i+=3) {
@@ -197,7 +248,11 @@ function partition(geometry, joint, baked) {
     }
     center.fromBufferAttribute(position,a).add(vertex.fromBufferAttribute(position,b))
       .add(vertex.fromBufferAttribute(position,c)).multiplyScalar(1/3);
-    const k = [center.x,center.y,center.z].map(x=>Math.floor(x/unit)).join(',');
+    // Neighbouring panels overlap along their seams. Each flake must
+    // follow the same transform as its own faces, even in a shared cell.
+    const id = ids.getX(a);
+    const cellKey = [center.x,center.y,center.z].map(x=>Math.floor(x/unit)).join(',');
+    const k = clothJoints.has(id) ? id+':'+cellKey : cellKey;
     let cell = cells.get(k);
     if (!cell) {
       cell = {faces:[], p:new T.Vector3(), tint:new T.Color(0,0,0), a:ids.getX(a),
@@ -234,7 +289,7 @@ function partition(geometry, joint, baked) {
   }
   indices.set(body);
   geometry.setDrawRange(0,indices.length);
-  return {parts, group, bodyCount};
+  return {parts, group, bodyCount, panels};
 }
 
 // Replace the low cast gesture with a higher arm motion. VAR2 uses independent
@@ -288,13 +343,15 @@ function poseThrow(track, joint, group, count) {
   }
 }
 
-export function createRangedProp(skin, bones, track, joint, baked = false) {
+export function createRangedProp(skin, bones, track, joint, drivers = null, clothJoints = new Set()) {
   if (!track?.contacts.length || joint == null) return null;
-  const split = partition(skin.geometry,joint,baked);
+  const baked = !!drivers;
+  const split = partition(skin.geometry,joint,baked,clothJoints);
   if (!split) return null;
   const {parts, group, bodyCount} = split;
   if (!baked) poseThrow(track,joint,group,bones.length);
   const sampleRider = createRiderPlayback(track,bones,joint,baked);
+  const sampleCloth = createClothPlayback(track,joint,drivers,split.panels);
   const setOpen = !baked && sampleRider ? createGlovePose(skin,joint) : null;
   const release = track.contacts[0].frame;
   const full = skin.geometry.index.count;
@@ -366,11 +423,14 @@ export function createRangedProp(skin, bones, track, joint, baked = false) {
       shift.z += k*(correction.z-.56);
     }
     for (const id of group) {
+      if (clothJoints.has(id)) continue;
       pose[id].quaternion.multiplyQuaternions(rotation,start[id].quaternion);
       pose[id].position.copy(start[id].position).applyQuaternion(rotation).add(shift);
     }
+    // Used both during playback and when caching individual flake origins.
+    sampleCloth?.(pose,release+f);
     if (!sampleRider) return;
-    // A wave goes through two sections of silk with a lag at the loose edge.
+    // Legacy controls for the two-section pennant in VAR2.
     // Start from the exact captured shape on every seek, including subframes.
     const root = pose[joint], mid = pose[joint+1], end = pose[joint+2];
     const swell = 1-Math.exp(-.84*f);
@@ -431,6 +491,7 @@ export function createRangedProp(skin, bones, track, joint, baked = false) {
     const t = Math.min(.99999,elapsed*track.fps);
     sampleRider?.(frame,t);
     const f = frame-release+t;
+    if (f<0 || f>=9) sampleCloth?.(bones,frame+t);
     setOpen?.(smooth(f/1.06)*(1-.2*smooth((f-2)/4))*(1-smooth((f-7)/3.65)));
     lights.length = pieces.count = 0;
     if (f<0 || f>=17) return;

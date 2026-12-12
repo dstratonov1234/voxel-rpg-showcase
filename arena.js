@@ -1,7 +1,7 @@
 // Unity VAR2 and rigid-volume VAR3, with inverse bind already applied to every joint sample.
 import * as T from 'three';
 import { prepareArenaCues, createArenaEffects, loadVoxelEffects } from './arena-fx.js?v=voxel-fx-2';
-import { createRangedProp } from './arena-throw.js?v=5';
+import { createRangedProp } from './arena-throw.js?v=cloth-1';
 
 export async function decodeArenaRig(raw) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -86,12 +86,16 @@ export async function decodeArenaRig(raw) {
   const voxels = await loadVoxelEffects();
   const propJoint = prepareArenaCues(tracks, joints, voxels.atlas);
 
-  // The exported accessory is split for the integer-frame Unity renderer.
-  // Reunite those islands on their three drivers for the existing subframe
-  // dissolve and fragment renderer. No geometry is skinned across drivers.
-  if (drivers && propJoint!=null) for (let i=0;i<nv;i++){
-    const b=drivers[bones[i*4]];
-    if (b>=propJoint && b<=propJoint+2) bones[i*4]=b;
+  // Only the solid islands share a transform. The pennant's driver IDs
+  // identify its panels, each of which has its own baked motion.
+  const clothJoints = new Set();
+  if (drivers && propJoint!=null) {
+    drivers.forEach((driver,id) => {
+      if (id!==driver && (driver===propJoint+1 || driver===propJoint+2)) clothJoints.add(id);
+    });
+    for (let i=0;i<nv;i++) {
+      if (drivers[bones[i*4]]===propJoint) bones[i*4]=propJoint;
+    }
   }
   const geometry = new T.BufferGeometry();
   geometry.setAttribute('position', new T.BufferAttribute(pos, 3));
@@ -142,13 +146,17 @@ export async function decodeArenaRig(raw) {
     return {offset, heading: heading + angle};
   }
 
-  const prop = createRangedProp(skin, links, tracks.get('attack_ranged'), propJoint, !!drivers);
+  const prop = createRangedProp(skin, links, tracks.get('attack_ranged'), propJoint, drivers, clothJoints);
   let active = null, frameIndex = 0;
   function volumes(track, frame, elapsed) {
     if (!track?.visibility) return;
     const sample = Math.min(track.subdivisions-1, Math.floor(Math.max(0,elapsed)*track.fps*track.subdivisions));
     const offset = (frame*track.subdivisions+sample)*joints;
-    for (let i=0;i<joints;i++) links[i].scale.setScalar(track.visibility[offset+i]);
+    // The web dissolve uses drawRange. Applying the Unity island mask as
+    // well would remove whole panels while fragments are still attached.
+    for (let i=0;i<joints;i++) {
+      links[i].scale.setScalar(prop && clothJoints.has(i) ? 1 : track.visibility[offset+i]);
+    }
   }
   skin.userData.drivers=drivers;
   const effects = createArenaEffects(motion, prop, voxels);
