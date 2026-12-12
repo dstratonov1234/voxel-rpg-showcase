@@ -30,6 +30,7 @@ jobs:
             arena.js
             arena-fx.js
             arena-throw.js
+            arena-glove.js
             style.css
             manifest.json
             iterations.json
@@ -38,7 +39,7 @@ jobs:
       - name: Assemble lightweight Pages bundle + multi-CDN commit-pinned asset refs
         run: |
           mkdir -p _site
-          for f in index.html app.js arena.js arena-fx.js arena-throw.js style.css manifest.json iterations.json .nojekyll; do
+          for f in index.html app.js arena.js arena-fx.js arena-throw.js arena-glove.js style.css manifest.json iterations.json .nojekyll; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
           printf '{"ref":"%s","asset_base":"https://raw.githubusercontent.com/%s/%s/","asset_mirrors":["https://raw.githubusercontent.com/%s/%s/","https://cdn.jsdelivr.net/gh/%s@%s/"]}\n' \
