@@ -204,15 +204,15 @@ function motionSampler(tracks, joints) {
       : point.clone().applyQuaternion(q).add(translation);
   }
   const bind = (track, hit, joint) => transform(track,hit.frame,joint,hit.point,true);
-  if (!combo || combo.contacts.length < 2) return () => null;
+  if (!combo || combo.contacts.length < 2) return {joint:null, sample:() => null};
   let joint = 0;
   for (; joint<joints; joint++) {
     const rest = bind(combo,combo.contacts[0],joint);
     if (combo.contacts.every(c => bind(combo,c,joint).distanceTo(rest) < .001)) break;
   }
-  if (joint === joints) return () => null;
+  if (joint === joints) return {joint:null, sample:() => null};
 
-  return (track, hit) => {
+  function sample(track, hit) {
     const f = hit.frame;
     if (!f) return null;
     const before = transform(track,f-1,joint,bind(track,hit,joint),false);
@@ -222,7 +222,8 @@ function motionSampler(tracks, joints) {
     const now = T.MathUtils.degToRad(track.yaw[f]);
     before.applyAxisAngle(up,T.MathUtils.degToRad(track.yaw[f-1])-now);
     return hit.point.clone().sub(before).add(step.applyAxisAngle(up,-now));
-  };
+  }
+  return {joint, sample};
 }
 
 // Each row corresponds to one marker in animation order. The lifetime includes
@@ -235,7 +236,7 @@ const profiles = {
   attack_heavy_smash:[['smash',.52,1.32]],
   skill:             [['solar',.62,1.12]],
   crit:              [['thunder',.65,1.5]],
-  attack_ranged:     [['cast',.58,1]],
+  attack_ranged:     [['cast',17/24,1]],
   dodge_to_counter:  [['counter',.32,.96]],
   guard_clang:       [['guard',.41,.9]],
   parry_deflect:     [['deflect',.28,.78]],
@@ -247,7 +248,7 @@ const profiles = {
 const reactions = new Set(['guard','deflect','clash','hurt','break']);
 
 export function prepareArenaCues(tracks, joints) {
-  const sample = motionSampler(tracks,joints);
+  const {joint, sample} = motionSampler(tracks,joints);
   for (const track of tracks.values()) {
     const {name, feet, peak, contacts, fps} = track;
     const cues = track.cues = [];
@@ -272,6 +273,7 @@ export function prepareArenaCues(tracks, joints) {
       cues.push({...hit, type, duration, power, direction, variant:i});
     });
   }
+  return joint;
 }
 
 function drawDust(mark, point, cue, t, size, heading) {
@@ -352,34 +354,23 @@ function thunder(batch,p,forward,side,t) {
   branch(main[10],.29,.5,.034,35,5);
 }
 
-// The golden vortex opens outwards from contact. The launch uses one moving
-// point, with no burst at the destination in a preview without a target.
-function magic(batch,p,forward,side,t,cast) {
+function magic(batch,p,forward,side,t) {
   const alpha = fade(t*t,1);
-  const turns = cast ? 1 : 3;
-  for (let arm=0; arm<turns; arm++) {
+  for (let arm=0; arm<3; arm++) {
     const path = [];
     for (let i=0; i<=32; i++) {
       const u = Math.max(0,t-(1-i/32)*.38);
       const point = p.clone();
-      if (cast) {
-        point.addScaledVector(forward,u*2.08);
-        point.y += .065*Math.sin(u*5.2)+.092*u;
-        point.addScaledVector(side,.37*u);
-      } else {
-        const a = u*8.1+arm*2*Math.PI/3;
-        const r = .74*Math.sin(u*2.39);
-        point.addScaledVector(forward,r*Math.cos(a)).addScaledVector(side,r*Math.sin(a));
-        point.y += u*1.16+.19*Math.sin(a)*Math.min(u*8,1);
-      }
+      const a = u*8.1+arm*2*Math.PI/3;
+      const r = .74*Math.sin(u*2.39);
+      point.addScaledVector(forward,r*Math.cos(a)).addScaledVector(side,r*Math.sin(a));
+      point.y += u*1.16+.19*Math.sin(a)*Math.min(u*8,1);
       path.push(point);
     }
     const head = path.at(-1);
-    if (t > 0) batch.thread(path,cast ? .118 : .073,alpha,t,gold);
-    const r = cast ? .24 : .11;
-    batch.mark(head,GLOW,gold,alpha,t,r,r);
-    if (cast) batch.stroke(along(head,forward,-.22),along(head,forward,.23),.046,ivory,alpha);
-    else batch.mark(head,FLASH,ivory,alpha,t,.16,.16);
+    if (t > 0) batch.thread(path,.073,alpha,t,gold);
+    batch.mark(head,GLOW,gold,alpha,t,.11,.11);
+    batch.mark(head,FLASH,ivory,alpha,t,.16,.16);
   }
 }
 
@@ -475,11 +466,10 @@ function drawContact(batch,p,cue,t,size,heading) {
       light(gold,.65,flash);
       mark(p,FLASH,gold,flash,t,.57,.57);
       sparks(up,16,gold,.73,1.55);
-      magic(batch,p,forward,side,t,false);
+      magic(batch,p,forward,side,t);
       break;
     case 'cast':
       light(gold,.28,flash);
-      magic(batch,p,forward,side,t,true);
       break;
     case 'guard': {
       light(ice,.54,flash);
@@ -511,7 +501,7 @@ function drawContact(batch,p,cue,t,size,heading) {
   }
 }
 
-export function createArenaEffects(motion) {
+export function createArenaEffects(motion, prop) {
   const batch = buildBatch();
   const {mesh, mark} = batch;
   let active = null, lastTime = -1;
@@ -537,7 +527,14 @@ export function createArenaEffects(motion) {
       const point = cue.point.clone().applyAxisAngle(up,heading).add(offset);
       const size = Math.sqrt(T.MathUtils.clamp(cue.power,.12,1.6))/.88;
       if (cue.type === 'hoof' || cue.type === 'land') drawDust(mark,point,cue,t,size,heading);
-      else if (cue.type === 'miss') drawMiss(mark,point,t);
+      else if (cue.type === 'cast' && prop) {
+        for (const light of prop.lights) {
+          const p = light.point.clone().applyAxisAngle(up,heading).add(offset);
+          const r = light.radius;
+          mark(p,GLOW,gold,light.strength,t,r,r);
+          mark(p,FLASH,ivory,light.strength*.7,t,r*.72,r*.72);
+        }
+      } else if (cue.type === 'miss') drawMiss(mark,point,t);
       else drawContact(batch,point,cue,t,size,heading);
     }
   }

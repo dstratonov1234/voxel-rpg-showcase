@@ -1,6 +1,7 @@
 // Unity VAR2, with inverse bind already applied to every joint sample.
 import * as T from 'three';
-import { prepareArenaCues, createArenaEffects } from './arena-fx.js?v=contacts-2';
+import { prepareArenaCues, createArenaEffects } from './arena-fx.js?v=throw-1';
+import { createRangedProp } from './arena-throw.js?v=1';
 
 export async function decodeArenaRig(raw) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -62,7 +63,7 @@ export async function decodeArenaRig(raw) {
   }
   if (p !== data.byteLength) throw new Error('Unexpected VAR2 payload length');
 
-  prepareArenaCues(tracks, joints);
+  const propJoint = prepareArenaCues(tracks, joints);
 
   const geometry = new T.BufferGeometry();
   geometry.setAttribute('position', new T.BufferAttribute(pos, 3));
@@ -113,7 +114,8 @@ export async function decodeArenaRig(raw) {
     return {offset, heading: heading + angle};
   }
 
-  const effects = createArenaEffects(motion);
+  const prop = createRangedProp(skin, links, tracks.get('attack_ranged'), propJoint);
+  const effects = createArenaEffects(motion, prop);
   root.add(effects.mesh);
 
   function pose(track, frame, origin) {
@@ -131,8 +133,14 @@ export async function decodeArenaRig(raw) {
 
   function show(track, frame, origin = null) {
     const position = pose(track, frame, origin);
+    prop?.setFrame(track, frame);
     effects.setFrame(track, frame, origin, position);
     return position;
+  }
+
+  function updateEffects(elapsed) {
+    prop?.update(elapsed);
+    effects.update(elapsed);
   }
 
   // Each repetition has a persistent origin so random seeks and normal playback match.
@@ -173,8 +181,9 @@ export async function decodeArenaRig(raw) {
     const last = steps[steps.length - 1].clip;
     totalSec += Math.max(0, .36 - 1 / last.fps);
     const reach = steps.some(step => step.clip.hasStrike);
+    const ranged = steps.some(step => step.clip.name === 'attack_ranged');
     return {steps, totalFrames, totalSec, floorScale,
-      bounds: {center: new T.Vector3(0, height * .33, reach ? .42 : 0), height, radius}};
+      bounds: {center: new T.Vector3(0, height * .33, ranged ? 1.5 : reach ? .42 : 0), height, radius}};
   }
   // Sample the moving silhouette once per clip so high poses fit the camera.
   function bounds(track) {
@@ -196,17 +205,18 @@ export async function decodeArenaRig(raw) {
     // reframes the preview. Keep low impacts above the playback controls.
     if (track.hasStrike) {
       const ranged = track.name === 'attack_ranged';
-      center.set(-.2, size.y * .35, ranged ? 1.32 : .78);
-      radius = Math.max(radius, ranged ? 3.55 : 3.2);
+      center.set(-.2, size.y * .35, ranged ? 1.83 : .78);
+      radius = Math.max(radius, ranged ? 3.92 : 3.2);
     }
     return track.bounds = { center, height: size.y, radius };
   }
 
   function dispose() {
+    prop?.dispose();
     effects.dispose();
     skin.skeleton.dispose();
     geometry.dispose();
     material.dispose();
   }
-  return { tracks, root, show, bounds, timeline, updateEffects:effects.update, dispose };
+  return { tracks, root, show, bounds, timeline, updateEffects, dispose };
 }
