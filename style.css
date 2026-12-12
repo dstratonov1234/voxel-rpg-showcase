@@ -552,3 +552,14 @@ code {
   .viewport-wrap { height: 62vh; min-height: 400px; }
   .anim-list { max-height: 240px; }
 }
+
+#arena-films { margin-top: 10px; flex-wrap: wrap; }
+#arena-films a { flex: 1; text-align: center; text-decoration: none; }
+#arena-cinema {
+  margin: auto; background: var(--bg-card); color: var(--text); border: 1px solid var(--border-bright);
+  border-radius: var(--radius); width: min(94vw, 145vh, 1280px); overflow: hidden;
+}
+#arena-cinema::backdrop { background: rgba(5, 7, 12, .88); }
+#arena-cinema form { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; gap: 12px; }
+#arena-cinema h2 { font-size: 14px; }
+#arena-cinema video { display: block; width: 100%; max-height: 78vh; }

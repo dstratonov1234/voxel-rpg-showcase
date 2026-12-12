@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Voxel RPG Forge — Live 3D Showcase</title>
-  <link rel="stylesheet" href="style.css?v=vfa2-fastcdn-2" />
+  <link rel="stylesheet" href="style.css?v=arena-archer-1" />
   <script type="importmap">
   {
     "imports": {
@@ -99,6 +99,10 @@
             <div class="field-group" id="class-select-group" style="display:none">
               <label for="sel-char-class">Character Class</label>
               <select id="sel-char-class" class="select-input"></select>
+            </div>
+            <div class="builder-controls" id="arena-films" style="display:none">
+              <a class="btn-mini btn-gold" data-film="duel" title="Valaris · Archer vs. cavalry">▶ Watch duel</a>
+              <a class="btn-mini" data-film="releases" title="Valaris · Seven releases at quarter speed">7 releases · ¼×</a>
             </div>
             <div class="field-group" id="wstyle-select-group" style="display:none">
               <label for="sel-weapon-style">Animation Style</label>
@@ -242,6 +246,13 @@
     </section>
   </main>
 
-  <script type="module" src="app.js?v=arena-cloth-1"></script>
+  <dialog id="arena-cinema" aria-labelledby="cinema-title">
+    <form method="dialog">
+      <h2 id="cinema-title"></h2>
+      <button class="btn-mini" type="submit">Close ✕</button>
+    </form>
+    <video controls playsinline preload="none"></video>
+  </dialog>
+  <script type="module" src="app.js?v=arena-archer-1"></script>
 </body>
 </html>

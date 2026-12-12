@@ -377,8 +377,39 @@ function arenaPreset(preset) {
   return preset;
 }
 
+const ARCHER_DRILL = {
+  id: 'archer_duel',
+  name: 'Arena · Seven shots',
+  desc: 'Solo sequence from the filmed duel. Watch the full fight with both characters above.',
+  steps: ['approach_run_start', 'approach_run', 'approach_run', 'approach_stop', 'hurt_light',
+    'dodge_to_counter', 'attack_3_combo', 'bound_left', 'turn_right', 'retreat_backstep',
+    'attack_ranged', 'ready_close', 'turn_left', 'skill', 'approach_step', 'guard_clang',
+    'crit', 'victory'].map(clipName => ({clipName})),
+};
+
+function archerPreset(preset) {
+  const titles = {
+    arena_footwork: ['Arena · Footwork', preset.desc],
+    full_combo: ['Closing volley', 'Run in, chain two shots into a three-shot volley and step back.'],
+    charge_smash: ['Running shot', 'Close the distance and follow the opening shot with a heavy shot.'],
+    ultimate_showcase: ['Skill → Crit', 'Chain the skill into a critical finish.'],
+    duel_counters: ['Duel & Counter-Play', 'Evade, counter and recover after a parry.'],
+    guard_break: ['Clash & Guard Break', 'Recoil, stagger and fall into a broken stance.'],
+    ranged_engage: ['Ranged → Engage', 'Open at range, close the gap and disengage.'],
+    full_reel: ['Full Combat Reel', 'Run in, fire a volley, counter and finish with a critical hit.'],
+  };
+  const [name, desc] = titles[preset.id] || [preset.name, preset.desc];
+  return {...preset, name, desc};
+}
+
+const ARCHER_LABELS = {
+  approach_run: 'Run', approach_attack: 'Running shot', attack_1: 'Shot',
+  attack_2_followup: 'Follow-up', attack_3_combo: 'Volley', attack_heavy_smash: 'Heavy shot',
+};
+
 function getClipShortLabel(clipName, loops = 1) {
-  const base = CLIP_SHORT_LABELS[clipName] || clipName.replace(/_/g, ' ');
+  const label = state.classObj?.archer_motion && ARCHER_LABELS[clipName];
+  const base = label || CLIP_SHORT_LABELS[clipName] || clipName.replace(/_/g, ' ');
   return loops > 1 ? `${base} ×${loops}` : base;
 }
 
@@ -1265,6 +1296,11 @@ function buildMirrorUrlList(url) {
     if (sub) {
       const pref = Math.max(0, Math.min(state.preferredMirrorIdx || 0, mirrors.length - 1));
       const ordered = [];
+      // The Pages bundle includes the approved archer kit for same-origin
+      // loading. Keep both commit-pinned mirrors as network fallbacks.
+      if (/^assets\/characters\/03_valaris_archer\/valaris_archer\/(arena\.rig|motion\.json)$/.test(sub)) {
+        ordered.push({url: sub + '?v=' + encodeURIComponent(state.manifest?.updated_at || '1'), mirrorIdx: -1});
+      }
       for (let i = 0; i < mirrors.length; i++) {
         const idx = (pref + i) % mirrors.length;
         ordered.push({ url: mirrors[idx] + sub, mirrorIdx: idx });
@@ -2720,16 +2756,20 @@ let arenaCache = null;
 
 async function loadArenaRig(token, signal) {
   const url = state.classObj.arena_rig;
-  if (arenaCache?.url === url) return arenaCache.rig;
-  const [{decodeArenaRig}, bytes] = await Promise.all([
-    import('./arena.js?v=cloth-1'),
+  const digest = state.classObj.sha256;
+  if (arenaCache?.url === url && arenaCache.digest === digest) return arenaCache.rig;
+  const motion = state.classObj.archer_motion;
+  const [{decodeArenaRig}, bytes, player, data] = await Promise.all([
+    import('./arena.js?v=arena-archer-1'),
     fetchAssetWithFallback(url, {signal, responseType: 'arrayBuffer', stallTimeoutMs: 15000}),
+    motion ? import('./arena-archer.js?v=1') : null,
+    motion ? fetchAssetWithFallback(motion, {signal, responseType: 'json'}) : null,
   ]);
   if (token !== loadToken) return null;
-  const rig = await decodeArenaRig(bytes);
+  const rig = await decodeArenaRig(bytes, player?.createArcherPlayer.bind(null, data));
   if (token !== loadToken) { rig.dispose(); return null; }
   arenaCache?.rig.dispose();
-  arenaCache = {url, rig};
+  arenaCache = {url, rig, digest};
   return rig;
 }
 
@@ -2750,6 +2790,7 @@ async function openArenaClip(meta, resetCam, {token, signal}) {
     const bounds = rig.bounds(clip);
     currentBounds = {...bounds, radius: bounds.radius * Math.max(1, 1.08 / camera.aspect)};
     rig.show(clip, 0);
+    if (!meta && state.classObj.archer_motion) rig.updateEffects(0, false);
     if (!resetCam) {
       const dir = camera.position.clone().sub(controls.target);
       controls.target.add(currentBounds.center).sub(oldBounds.center);
@@ -2814,14 +2855,14 @@ function showVfaFrame(idx) {
 }
 
 function isViewportVisible() {
-  if (document.hidden) return false;
+  if (document.hidden || filmDialog.open) return false;
   if (state.mediaTab !== '3d') return false;
   const studio = document.getElementById('view-studio');
   return Boolean(studio && studio.classList.contains('active'));
 }
 
 function renderViewport() {
-  state.vfaClip?.arena?.updateEffects(state.playing ? state.frameAccum : 0);
+  state.vfaClip?.arena?.updateEffects(state.playing ? state.frameAccum : 0, state.showVfx && !state.silhouette);
   if (state.silhouette || !composer) {
     const prevTM = renderer.toneMapping;
     if (state.silhouette) renderer.toneMapping = THREE.NoToneMapping;
@@ -3298,8 +3339,9 @@ function getStyle3dClipMap() {
 function getAvailableScenariosForStyle() {
   const clipMap = getStyle3dClipMap();
   const out = [];
-  const catalog = state.classObj?.arena_rig
+  let catalog = state.classObj?.arena_rig
     ? [ARENA_FOOTWORK, ...COMBAT_SCENARIOS.map(arenaPreset)] : COMBAT_SCENARIOS;
+  if (state.classObj?.archer_motion) catalog = [ARCHER_DRILL, ...catalog.map(archerPreset)];
   for (const preset of catalog) {
     const validSteps = [];
     for (const st of preset.steps) {
@@ -4199,7 +4241,16 @@ function populateVariantSelects() {
   const styles = Array.isArray(cl.weapon_styles) ? cl.weapon_styles : [];
   const hasMultiStyle = styles.length > 1;
 
-  card.style.display = (hasMultiClass || hasMultiStyle) ? 'block' : 'none';
+  const films = document.getElementById('arena-films');
+  for (const link of films.querySelectorAll('[data-film]')) {
+    const path = cl.films?.[link.dataset.film];
+    link.hidden = !path;
+    if (path) link.href = path + '?v=' + encodeURIComponent(cl.sha256);
+    else link.removeAttribute('href');
+  }
+  const hasFilms = Boolean(films.querySelector('a[href]'));
+  films.style.display = hasFilms ? 'flex' : 'none';
+  card.style.display = (hasMultiClass || hasMultiStyle || hasFilms) ? 'block' : 'none';
   clGroup.style.display = hasMultiClass ? 'block' : 'none';
   wsGroup.style.display = hasMultiStyle ? 'block' : 'none';
 
@@ -4414,6 +4465,34 @@ function updateMediaViews() {
   }
 }
 
+// Use native media controls for seeking, audio and fullscreen. The links
+// still open the original MP4 on a modified click or without dialog support.
+const filmDialog = document.getElementById('arena-cinema');
+const filmPlayer = filmDialog.querySelector('video');
+let resumeStudio = false;
+function openArenaFilm(link) {
+  resumeStudio = state.playing;
+  state.playing = false;
+  filmDialog.dataset.film = link.dataset.film;
+  filmDialog.querySelector('h2').textContent = link.title;
+  filmPlayer.src = link.href;
+  filmDialog.showModal();
+  filmPlayer.play().catch(() => {}); // Deep links may need a user gesture.
+  syncRouteHash();
+}
+document.querySelectorAll('#arena-films a').forEach(link => link.addEventListener('click', event => {
+  if (!filmDialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  openArenaFilm(link);
+}));
+filmDialog.addEventListener('close', () => {
+  filmPlayer.pause();
+  filmPlayer.removeAttribute('src');
+  filmPlayer.load();
+  state.playing = resumeStudio;
+  syncRouteHash();
+});
+
 function parseRouteHash() {
   const raw = (window.location.hash || '').replace(/^#/, '');
   if (!raw) return null;
@@ -4425,6 +4504,7 @@ function parseRouteHash() {
     char: charId || null,
     clip: params.get('clip') || null,
     scenario: params.get('scenario') || null,
+    film: params.get('film') || null,
     cls: params.get('class') || null,
     style: params.get('style') || null,
     media: params.get('media') || null,
@@ -4438,6 +4518,7 @@ function syncRouteHash() {
     if (state.mode === 'character' && state.charObj) {
       const p = new URLSearchParams();
       p.set('char', state.charObj.id);
+      if (filmDialog.open) p.set('film', filmDialog.dataset.film);
       if (state.charObj.classes.length > 1 && state.classObj !== state.charObj.classes[0])
         p.set('class', state.classObj.class_id);
       if (state.scenario && state.scenario.id !== 'custom') {
@@ -4686,6 +4767,11 @@ async function fetchPipelineData(silent = false, forceReloadScene = false) {
     if (initialRoute.scenario && state.charObj?.id === initialRoute.char) {
       const preset = getAvailableScenariosForStyle().find(p => p.id === initialRoute.scenario);
       if (preset) await startScenario(preset, true);
+    }
+    if (initialRoute.film && filmDialog.showModal) {
+      const link = [...document.querySelectorAll('#arena-films a[href]')]
+        .find(a => a.dataset.film === initialRoute.film);
+      if (link) openArenaFilm(link);
     }
     if (initialRoute.media && ['3d', 'gif', 'sheet', 'turnaround', 'portraits'].includes(initialRoute.media)) {
       state.mediaTab = initialRoute.media;

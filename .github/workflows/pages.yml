@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout web shell only (sparse, <2 MB)
+      - name: Checkout web shell and archer previews
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -28,6 +28,13 @@ jobs:
             index.html
             app.js
             arena.js
+            arena-archer.js
+            arena-flight.js
+            arena-archer-vfx.js
+            /assets/characters/03_valaris_archer/valaris_archer/arena.rig
+            /assets/characters/03_valaris_archer/valaris_archer/motion.json
+            /assets/characters/03_valaris_archer/valaris_archer/Valaris-Duel-Preview.mp4
+            /assets/characters/03_valaris_archer/valaris_archer/Valaris-Releases.mp4
             arena-fx.js
             arena-voxels.js
             arena-throw.js
@@ -40,8 +47,13 @@ jobs:
       - name: Assemble lightweight Pages bundle + multi-CDN commit-pinned asset refs
         run: |
           mkdir -p _site
-          for f in index.html app.js arena.js arena-fx.js arena-voxels.js arena-throw.js arena-glove.js style.css manifest.json iterations.json .nojekyll; do
+          for f in index.html app.js arena.js arena-archer.js arena-flight.js arena-archer-vfx.js arena-fx.js arena-voxels.js arena-throw.js arena-glove.js style.css manifest.json iterations.json .nojekyll; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          archer=assets/characters/03_valaris_archer/valaris_archer
+          mkdir -p "_site/$archer"
+          for f in arena.rig motion.json Valaris-Duel-Preview.mp4 Valaris-Releases.mp4; do
+            if [ -f "$archer/$f" ]; then cp "$archer/$f" "_site/$archer/"; fi
           done
           printf '{"ref":"%s","asset_base":"https://raw.githubusercontent.com/%s/%s/","asset_mirrors":["https://raw.githubusercontent.com/%s/%s/","https://cdn.jsdelivr.net/gh/%s@%s/"]}\n' \
             "${{ github.sha }}" \

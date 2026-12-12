@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-12T17:21:48Z",
-  "latest_note": "Кавалерист Валариса · Новая посадка без щита на спине, физика попоны и стремян во всех 35 анимациях",
+  "updated_at": "2026-12-12T20:19:34Z",
+  "latest_note": "Лучник Валариса · 35 анимаций, дуэль с кавалеристом и семь выстрелов в замедлении.",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -2394,6 +2394,524 @@
         "critique": null
       },
       "classes": [
+        {
+          "class_id": "valaris_archer_arena",
+          "display_name": "Arena · Unity",
+          "arena_rig": "assets/characters/03_valaris_archer/valaris_archer/arena.rig",
+          "sha256": "5332deb97f349893a40c328461e6191ada451dade93bbb3bd9e05916be4c89f7",
+          "rig_summary": {
+            "vertices": 687264,
+            "triangles": 343632
+          },
+          "clips": [
+            {
+              "name": "idle_far",
+              "group": "Stance",
+              "loop": true,
+              "frames": 105,
+              "fps": 30,
+              "start_pose": "F",
+              "end_pose": "F",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "105 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "ready_close",
+              "group": "Stance",
+              "loop": false,
+              "frames": 29,
+              "fps": 30,
+              "start_pose": "F",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "29 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "idle_close",
+              "group": "Stance",
+              "loop": true,
+              "frames": 72,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "72 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "idle_broken",
+              "group": "Stance",
+              "loop": true,
+              "frames": 80,
+              "fps": 30,
+              "start_pose": "B",
+              "end_pose": "B",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "80 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "approach_run_start",
+              "group": "Movement",
+              "loop": false,
+              "frames": 24,
+              "fps": 30,
+              "start_pose": "F",
+              "end_pose": "G",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "24 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "approach_run",
+              "group": "Movement",
+              "loop": true,
+              "frames": 20,
+              "fps": 30,
+              "start_pose": "G",
+              "end_pose": "G",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "20 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "approach_stop",
+              "group": "Movement",
+              "loop": false,
+              "frames": 23,
+              "fps": 30,
+              "start_pose": "G",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "23 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "approach_step",
+              "group": "Movement",
+              "loop": false,
+              "frames": 25,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "25 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "reposition_step",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 28,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "28 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "retreat_backstep",
+              "group": "Movement",
+              "loop": false,
+              "frames": 32,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "F",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "32 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "turn_left_small",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 19,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "19 кадров · 30 кадр/с · поворот на 15° влево"
+              }
+            },
+            {
+              "name": "turn_left",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 26,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "26 кадров · 30 кадр/с · поворот на 30° влево"
+              }
+            },
+            {
+              "name": "bound_left",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 37,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "37 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "turn_right_small",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 19,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "19 кадров · 30 кадр/с · поворот на 15° вправо"
+              }
+            },
+            {
+              "name": "turn_right",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 26,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "26 кадров · 30 кадр/с · поворот на 30° вправо"
+              }
+            },
+            {
+              "name": "bound_right",
+              "group": "Footwork",
+              "loop": false,
+              "frames": 37,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "37 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "approach_attack",
+              "group": "Attack",
+              "loop": false,
+              "frames": 54,
+              "fps": 30,
+              "start_pose": "F",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "54 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "attack_1",
+              "group": "Attack",
+              "loop": false,
+              "frames": 40,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "40 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "attack_2_followup",
+              "group": "Attack",
+              "loop": false,
+              "frames": 43,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "43 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "attack_3_combo",
+              "group": "Attack",
+              "loop": false,
+              "frames": 78,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "78 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "attack_heavy_smash",
+              "group": "Attack",
+              "loop": false,
+              "frames": 64,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "64 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "attack_ranged",
+              "group": "Attack",
+              "loop": false,
+              "frames": 62,
+              "fps": 30,
+              "start_pose": "F",
+              "end_pose": "F",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "62 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "skill",
+              "group": "Attack",
+              "loop": false,
+              "frames": 69,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "69 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "crit",
+              "group": "Attack",
+              "loop": false,
+              "frames": 83,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "83 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "dodge_evade",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 28,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "28 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "dodge_to_counter",
+              "group": "Attack",
+              "loop": false,
+              "frames": 56,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "56 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "guard_clang",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 26,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "26 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "parry_deflect",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 30,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "30 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "parry_counter",
+              "group": "Attack",
+              "loop": false,
+              "frames": 55,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "55 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "clash_recoil",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 32,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "32 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "hurt_light",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 24,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "24 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "hurt_heavy_break",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 44,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "B",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "44 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "recover_break",
+              "group": "Reaction",
+              "loop": false,
+              "frames": 38,
+              "fps": 30,
+              "start_pose": "B",
+              "end_pose": "C",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "38 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "training_defeat",
+              "group": "Outcome",
+              "loop": false,
+              "frames": 62,
+              "fps": 30,
+              "start_pose": "B",
+              "end_pose": "B",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "62 кадров · 30 кадр/с"
+              }
+            },
+            {
+              "name": "victory",
+              "group": "Outcome",
+              "loop": false,
+              "frames": 73,
+              "fps": 30,
+              "start_pose": "C",
+              "end_pose": "F",
+              "critique": {
+                "approved": true,
+                "user_approved": true,
+                "summary": "73 кадров · 30 кадр/с"
+              }
+            }
+          ],
+          "progress": {
+            "approved_clips": 35,
+            "total_clips": 35,
+            "model_approved": true,
+            "latest_note": "Лучник Валариса · Arena · 35 анимаций. Модель и движения из Unity."
+          },
+          "model_critique": {
+            "approved": true,
+            "user_approved": true,
+            "summary": "Лучник Валариса · Arena · 35 анимаций. Модель и движения из Unity."
+          },
+          "archer_motion": "assets/characters/03_valaris_archer/valaris_archer/motion.json",
+          "films": {
+            "duel": "./assets/characters/03_valaris_archer/valaris_archer/Valaris-Duel-Preview.mp4",
+            "releases": "./assets/characters/03_valaris_archer/valaris_archer/Valaris-Releases.mp4"
+          }
+        },
         {
           "class_id": "valaris_archer",
           "body_glb": "assets/characters/03_valaris_archer/valaris_archer/battle_body.glb",
@@ -5085,9 +5603,16 @@
             "latest_note": "Лучник Валариса — 3D-модель V13.1 ОДОБРЕНА ✓ + все 22/22 ✓ клипа и approach_run_start ПЕРЕПЕЧЕНЫ на V13.1 (has_equip_slots=True) и синхронизированы с Unity 6.",
             "label": "22/22 ✓",
             "clips_approved": 22
-          }
+          },
+          "display_name": "V3.3 · VFA2"
         }
-      ]
+      ],
+      "progress": {
+        "approved_clips": 35,
+        "total_clips": 35,
+        "model_approved": true,
+        "latest_note": "Лучник Валариса · Arena · 35 анимаций. Модель и движения из Unity."
+      }
     },
     {
       "id": "04_valaris_cavalry",
@@ -39009,13 +39534,13 @@
       "critique": null
     }
   ],
-  "iteration_count": 147,
-  "generated_at": "2026-12-12T17:21:48Z",
-  "iteration": 246,
+  "iteration_count": 148,
+  "generated_at": "2026-12-12T20:19:34Z",
+  "iteration": 247,
   "last_update": {
     "stage": "arena",
-    "character": "04_valaris_cavalry",
-    "clip": "approach_run",
-    "note": "Кавалерист Валариса · Новая посадка без щита на спине, физика попоны и стремян во всех 35 анимациях"
+    "character": "03_valaris_archer",
+    "clip": "attack_ranged",
+    "note": "Лучник Валариса · 35 анимаций, дуэль с кавалеристом и семь выстрелов в замедлении."
   }
 }

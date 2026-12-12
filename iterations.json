@@ -1,5 +1,21 @@
 [
   {
+    "id": "iter-247",
+    "timestamp": "2026-12-12T20:19:34Z",
+    "changed": [
+      "assets/characters/03_valaris_archer/valaris_archer/arena.rig",
+      "assets/characters/03_valaris_archer/valaris_archer/motion.json",
+      "assets/characters/03_valaris_archer/valaris_archer/Valaris-Duel-Preview.mp4",
+      "assets/characters/03_valaris_archer/valaris_archer/Valaris-Releases.mp4"
+    ],
+    "character": "03_valaris_archer",
+    "stage": "arena",
+    "clip": "attack_ranged",
+    "note": "Лучник Валариса · 35 анимаций, дуэль с кавалеристом и семь выстрелов в замедлении.",
+    "approved_clips": 139,
+    "total_clips": 576
+  },
+  {
     "id": "iter-246",
     "timestamp": "2026-12-12T17:21:48Z",
     "changed": [

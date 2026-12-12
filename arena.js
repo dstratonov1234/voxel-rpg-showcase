@@ -3,7 +3,7 @@ import * as T from 'three';
 import { prepareArenaCues, createArenaEffects, loadVoxelEffects } from './arena-fx.js?v=voxel-fx-2';
 import { createRangedProp } from './arena-throw.js?v=cloth-1';
 
-export async function decodeArenaRig(raw) {
+export async function decodeArenaRig(raw, setupArcher = null) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
   const buffer = await new Response(stream).arrayBuffer();
   const data = new DataView(buffer);
@@ -83,8 +83,8 @@ export async function decodeArenaRig(raw) {
   }
   if (p !== data.byteLength) throw new Error('Unexpected VAR2 payload length');
 
-  const voxels = await loadVoxelEffects();
-  const propJoint = prepareArenaCues(tracks, joints, voxels.atlas);
+  const voxels = setupArcher ? null : await loadVoxelEffects();
+  const propJoint = setupArcher ? null : prepareArenaCues(tracks, joints, voxels.atlas);
 
   // Only the solid islands share a transform. The pennant's driver IDs
   // identify its panels, each of which has its own baked motion.
@@ -121,7 +121,8 @@ export async function decodeArenaRig(raw) {
   skin.bind(new T.Skeleton(links));
   // The web studio presents +Z as front and -X as anatomical right.
   const root = new T.Group();
-  root.scale.x = -1;
+  // The archer is already authored in this space, like the duel.
+  root.scale.x = setupArcher ? 1 : -1;
   root.add(skin);
 
   const smooth = t => T.MathUtils.smoothstep(t, 0, 1);
@@ -130,7 +131,7 @@ export async function decodeArenaRig(raw) {
     const { name, peak, land, travel, yaw, nFrames } = track;
     let x = travel[frame * 2], z = travel[frame * 2 + 1];
     let angle = T.MathUtils.degToRad(yaw[frame]);
-    if (name.startsWith('bound_') && land > peak) {
+    if (!setupArcher && name.startsWith('bound_') && land > peak) {
       // Solo preview uses the standard mounted duel distance at stage scale .88.
       const endX = travel[nFrames * 2], endZ = travel[nFrames * 2 + 1];
       const target = Math.atan2(-endX, 2.72 / .88 - endZ);
@@ -141,13 +142,14 @@ export async function decodeArenaRig(raw) {
       x += brake * ((Math.cos(target) - 1) * dx + Math.sin(target) * dz);
       z += brake * ((Math.cos(target) - 1) * dz - Math.sin(target) * dx);
     }
-    // Mirror the local offset once. The web heading is the inverse of Unity yaw.
-    const offset = new T.Vector3(-x, 0, z).applyAxisAngle(up, -heading);
+    // Carry the same handedness through each root offset and accumulated yaw.
+    const sign = root.scale.x;
+    const offset = new T.Vector3(sign * x, 0, z).applyAxisAngle(up, sign * heading);
     return {offset, heading: heading + angle};
   }
 
   const prop = createRangedProp(skin, links, tracks.get('attack_ranged'), propJoint, drivers, clothJoints);
-  let active = null, frameIndex = 0;
+  let active = null, frameIndex = 0, activeOrigin = null;
   function volumes(track, frame, elapsed) {
     if (!track?.visibility) return;
     const sample = Math.min(track.subdivisions-1, Math.floor(Math.max(0,elapsed)*track.fps*track.subdivisions));
@@ -159,32 +161,57 @@ export async function decodeArenaRig(raw) {
     }
   }
   skin.userData.drivers=drivers;
-  const effects = createArenaEffects(motion, prop, voxels);
-  root.add(effects.mesh);
+  const archer = setupArcher ? await setupArcher(tracks, links, skin) : null;
+  const effects = archer ? null : createArenaEffects(motion, prop, voxels);
+  if (effects) root.add(effects.mesh);
 
-  function pose(track, frame, origin) {
+  const tmp = new T.Vector3(), q = new T.Quaternion();
+  function pose(track, frame, origin, fraction = 0) {
     const {poses} = track;
     let k = frame * joints * 7;
     for (const bone of links) {
       bone.position.fromArray(poses, k);
       bone.quaternion.fromArray(poses, k + 3);
+      if (fraction && frame + 1 < track.nFrames) {
+        const next = k + joints * 7;
+        bone.position.lerp(tmp.fromArray(poses, next), fraction);
+        bone.quaternion.slerp(q.fromArray(poses, next + 3), fraction);
+      }
       k += 7;
     }
-    volumes(track,frame,0);
+    volumes(track, frame, fraction / track.fps);
     const sample = motion(track, frame, origin?.heading || 0);
     skin.rotation.y = sample.heading;
+    if (archer) {
+      // The stage owns the whole-frame root. Add only the remaining
+      // subframe displacement in the local coordinates of the root.
+      if (fraction) {
+        const next = motion(track, frame + 1, origin?.heading || 0);
+        skin.rotation.y = T.MathUtils.lerp(sample.heading, next.heading, fraction);
+        skin.position.copy(next.offset).sub(sample.offset).multiplyScalar(fraction);
+        skin.position.x *= root.scale.x;
+      } else skin.position.set(0, 0, 0);
+      archer.pose(track, frame + fraction);
+    }
     return origin ? sample.offset.add(origin.position) : sample.offset;
   }
 
   function show(track, frame, origin = null) {
-    active=track; frameIndex=frame;
+    active=track; frameIndex=frame; activeOrigin=origin;
     const position = pose(track, frame, origin);
     prop?.setFrame(track, frame);
-    effects.setFrame(track, frame, origin, position);
+    effects?.setFrame(track, frame, origin, position);
     return position;
   }
 
-  function updateEffects(elapsed) {
+  function updateEffects(elapsed, enabled = true) {
+    if (archer) {
+      if (!active) return;
+      const fraction = T.MathUtils.clamp(elapsed * active.fps, 0, .999999);
+      pose(active, frameIndex, activeOrigin, fraction);
+      archer.effects(active, frameIndex + fraction, enabled);
+      return;
+    }
     prop?.update(elapsed);
     if (active?.subdivisions>1) volumes(active,frameIndex,elapsed);
     effects.update(elapsed);
@@ -228,6 +255,8 @@ export async function decodeArenaRig(raw) {
     const last = steps[steps.length - 1].clip;
     totalSec += Math.max(0, .36 - 1 / last.fps);
     const reach = steps.some(step => step.clip.hasStrike);
+    if (archer) return {steps, totalFrames, totalSec, floorScale,
+      bounds: {center: new T.Vector3(0, .97, reach ? 1.09 : 0), height, radius}};
     const ranged = steps.some(step => step.clip.name === 'attack_ranged');
     return {steps, totalFrames, totalSec, floorScale,
       bounds: {center: new T.Vector3(0, height * .33, ranged ? 1.5 : reach ? .42 : 0), height, radius}};
@@ -235,6 +264,11 @@ export async function decodeArenaRig(raw) {
   // Sample the moving silhouette once per clip so high poses fit the camera.
   function bounds(track) {
     if (track.bounds) return track.bounds;
+    if (archer) {
+      const high = track.name === 'skill' || track.name === 'victory' || track.name.startsWith('bound_');
+      const center = new T.Vector3(0, high ? 1.02 : .90, track.hasStrike ? (track.name === 'attack_ranged' ? 1.15 : .97) : .04);
+      return track.bounds = {center, height: 1.87, radius: track.hasStrike ? 1.67 : high ? 1.46 : 1.27};
+    }
     const box = new T.Box3(), v = new T.Vector3();
     for (let f = 0; f < track.nFrames; f += 2) {
       pose(track, f);
@@ -260,7 +294,8 @@ export async function decodeArenaRig(raw) {
 
   function dispose() {
     prop?.dispose();
-    effects.dispose();
+    effects?.dispose();
+    archer?.dispose();
     skin.skeleton.dispose();
     geometry.dispose();
     material.dispose();
