@@ -206,6 +206,11 @@ function resolveMaterialIdFromName(name) {
 // COMBAT SCENARIOS CATALOG & ROOT-MOTION CONTINUITY SPECS
 // ============================================================================
 const CLIP_SHORT_LABELS = {
+  bound_left: 'Bound L', bound_right: 'Bound R',
+  turn_left: 'Turn L', turn_right: 'Turn R',
+  turn_left_small: 'Turn L 15°', turn_right_small: 'Turn R 15°',
+  approach_step: 'Advance', approach_stop: 'Brake', ready_close: 'Ready',
+  recover_break: 'Recover', training_defeat: 'Yield', victory: 'Victory',
   idle_far: 'Idle',
   idle_close: 'Guard',
   idle_broken: 'Broken',
@@ -347,6 +352,30 @@ const COMBAT_SCENARIOS = [
     ],
   },
 ];
+
+const ARENA_FOOTWORK = {
+  id: 'arena_footwork',
+  name: 'Arena · Mounted Footwork',
+  desc: 'Sidestep, counter, recover the line and break away on the opposite side.',
+  steps: ['ready_close', 'bound_right', 'approach_step', 'dodge_to_counter', 'reposition_step',
+    'turn_right_small', 'guard_clang', 'bound_left', 'attack_1', 'victory'].map(clipName => ({clipName})),
+};
+
+// approach_attack includes its own launch. Longer runs use the authored
+// gallop start and stop to reach the first close-stance attack.
+function arenaPreset(preset) {
+  if (preset.id === 'charge_smash' || preset.id === 'ranged_engage') {
+    return {...preset, steps: preset.steps.filter(s => s.clipName !== 'approach_run')};
+  }
+  if (preset.id === 'full_combo' || preset.id === 'full_reel') {
+    const steps = preset.steps.map(s => s.clipName === 'approach_attack' ? {clipName: 'approach_stop'} : s);
+    const desc = preset.id === 'full_combo'
+      ? 'Gallop into close range, chain three attacks and disengage.'
+      : 'Charge, strike, counter and finish with a critical hit.';
+    return {...preset, steps, desc};
+  }
+  return preset;
+}
 
 function getClipShortLabel(clipName, loops = 1) {
   const base = CLIP_SHORT_LABELS[clipName] || clipName.replace(/_/g, ' ');
@@ -875,6 +904,7 @@ function clearAssetCaches() {
 
 function clearStage() {
   if (state.vfaClip?.arena && controls) {
+    floorGroup.scale.setScalar(1);
     camera.position.sub(stageRoot.position);
     controls.target.sub(stageRoot.position);
   }
@@ -2688,22 +2718,26 @@ function syncVfaFrameEquipment(frameIdx) {
 
 let arenaCache = null;
 
-async function openArenaClip(meta, resetCam, {token, signal}) {
+async function loadArenaRig(token, signal) {
   const url = state.classObj.arena_rig;
+  if (arenaCache?.url === url) return arenaCache.rig;
+  const [{decodeArenaRig}, bytes] = await Promise.all([
+    import('./arena.js?v=scenarios-1'),
+    fetchAssetWithFallback(url, {signal, responseType: 'arrayBuffer', stallTimeoutMs: 15000}),
+  ]);
+  if (token !== loadToken) return null;
+  const rig = await decodeArenaRig(bytes);
+  if (token !== loadToken) { rig.dispose(); return null; }
+  arenaCache?.rig.dispose();
+  arenaCache = {url, rig};
+  return rig;
+}
+
+async function openArenaClip(meta, resetCam, {token, signal}) {
   setLoading(true, 'Loading arena model…');
   try {
-    if (arenaCache?.url !== url) {
-      const [{decodeArenaRig}, bytes] = await Promise.all([
-        import('./arena.js'),
-        fetchAssetWithFallback(url, {signal, responseType: 'arrayBuffer', stallTimeoutMs: 15000}),
-      ]);
-      if (token !== loadToken) return;
-      const rig = await decodeArenaRig(bytes);
-      if (token !== loadToken) { rig.dispose(); return; }
-      arenaCache?.rig.dispose();
-      arenaCache = {url, rig};
-    }
-    const {rig} = arenaCache;
+    const rig = await loadArenaRig(token, signal);
+    if (!rig || token !== loadToken) return;
     const clip = rig.tracks.get(meta?.name || 'idle_far');
     if (!clip) throw new Error('Missing arena clip');
     clearStage();
@@ -2897,7 +2931,7 @@ function updateScenarioHudAndDirector(stepChanged = false) {
 
 function showScenarioGlobalFrame(gIdx, opts = {}) {
   const scen = state.scenario;
-  if (!scen || !vfaMeshes || scen.totalFrames <= 0) return;
+  if (!scen || (!scen.arena && !vfaMeshes) || scen.totalFrames <= 0) return;
   const { fromUser = false, blendCam = true, trackManualOrbit = true } = opts;
 
   const total = scen.totalFrames;
@@ -2923,7 +2957,7 @@ function showScenarioGlobalFrame(gIdx, opts = {}) {
       snapshotCameraForBlend(0.36);
     }
     const prevClip = state.vfaClip;
-    if (prevClip && prevClip !== step.clip) {
+    if (!scen.arena && prevClip && prevClip !== step.clip) {
       for (let b = 0; b < NUM_BUCKETS; b++) {
         vfaMeshes[b].geometry = sharedEmptyGeo;
       }
@@ -2939,24 +2973,31 @@ function showScenarioGlobalFrame(gIdx, opts = {}) {
   scen.localFrame = localFrame;
   state.frameIdx = clipFrame;
 
-  const glideFrac = step.glideZ !== 0 ? (localFrame / Math.max(1, step.frameCount)) : 0;
-  setStageOffsetXZ(step.baseX || 0, step.baseZ + step.glideZ * glideFrac);
-  const wPos = getStepCharWorldXZ(step, localFrame, 0);
-  syncManualOrbitToWorldXZ(wPos.x, wPos.z, trackManualOrbit);
+  if (scen.arena) {
+    const origin = step.origins[Math.floor(localFrame / step.cycleLen)];
+    const pos = scen.arena.show(step.clip, clipFrame, origin).applyQuaternion(stageRoot.quaternion);
+    setStageOffsetXZ(pos.x, pos.z);
+    syncManualOrbitToWorldXZ(pos.x, pos.z, trackManualOrbit);
+  } else {
+    const glideFrac = step.glideZ !== 0 ? (localFrame / Math.max(1, step.frameCount)) : 0;
+    setStageOffsetXZ(step.baseX || 0, step.baseZ + step.glideZ * glideFrac);
+    const wPos = getStepCharWorldXZ(step, localFrame, 0);
+    syncManualOrbitToWorldXZ(wPos.x, wPos.z, trackManualOrbit);
 
-  const built = buildVfaFrameBuckets(step.clip, clipFrame);
-  for (let b = 0; b < NUM_BUCKETS; b++) {
-    const gBuf = built.geos[b] || sharedEmptyGeo;
-    const mesh = vfaMeshes[b];
-    mesh.geometry = gBuf;
-    const isVfx = b >= BUCKET_VFX_OFF && b < BUCKET_WEAPON_R_OFF;
-    const hasGeo = gBuf !== sharedEmptyGeo;
-    mesh.visible = hasGeo && (!isVfx || (state.showVfx && !state.silhouette));
+    const built = buildVfaFrameBuckets(step.clip, clipFrame);
+    for (let b = 0; b < NUM_BUCKETS; b++) {
+      const gBuf = built.geos[b] || sharedEmptyGeo;
+      const mesh = vfaMeshes[b];
+      mesh.geometry = gBuf;
+      const isVfx = b >= BUCKET_VFX_OFF && b < BUCKET_WEAPON_R_OFF;
+      const hasGeo = gBuf !== sharedEmptyGeo;
+      mesh.visible = hasGeo && (!isVfx || (state.showVfx && !state.silhouette));
+    }
+    if (stepChanged) {
+      void syncVfaLiveEquipmentMeshes();
+    }
+    syncVfaFrameEquipment(clipFrame);
   }
-  if (stepChanged) {
-    void syncVfaLiveEquipmentMeshes();
-  }
-  syncVfaFrameEquipment(clipFrame);
 
   const scrubber = document.getElementById('frame-scrubber');
   scrubber.value = String(g);
@@ -2990,7 +3031,8 @@ function animateLoop(now) {
     if (state.playing && scen.totalFrames > 1) {
       state.frameAccum += dt * state.speed;
       let steps = 0;
-      while (steps < 4) {
+      const maxSteps = scen.arena ? 16 : 4;
+      while (steps < maxSteps) {
         const curStep = scen.steps[scen.stepIdx];
         const fDur = getScenarioFrameDurationSec(scen, curStep, scen.localFrame, state.frameIdx);
         if (state.frameAccum < fDur) break;
@@ -3011,7 +3053,7 @@ function animateLoop(now) {
         }
         steps++;
       }
-      if (steps >= 4) state.frameAccum = 0;
+      if (steps >= maxSteps) state.frameAccum = 0;
     }
 
     const curStep = scen.steps[scen.stepIdx];
@@ -3019,7 +3061,7 @@ function animateLoop(now) {
     const subFrac = (state.playing && fDur > 1e-4) ? Math.max(0, Math.min(1, state.frameAccum / fDur)) : 0;
 
     // 60 FPS sub-frame root-motion glide & continuous 2D (X, Z) manual-orbit tracking (ZERO 1-frame seam teleports!)
-    if (curStep && state.playing) {
+    if (!scen.arena && curStep && state.playing) {
       if (curStep.glideZ !== 0) {
         const glideFrac = Math.min(1, (scen.localFrame + subFrac) / Math.max(1, curStep.frameCount));
         setStageOffsetXZ(curStep.baseX || 0, curStep.baseZ + curStep.glideZ * glideFrac);
@@ -3245,7 +3287,7 @@ function getStyle3dClipMap() {
   const clips = activeStyle?.clips || state.classObj?.clips || [];
   const map = new Map();
   for (const c of clips) {
-    if (c && c.vfanim && !map.has(c.name)) {
+    if (c && (c.vfanim || state.classObj?.arena_rig) && !map.has(c.name)) {
       map.set(c.name, c);
     }
   }
@@ -3255,7 +3297,9 @@ function getStyle3dClipMap() {
 function getAvailableScenariosForStyle() {
   const clipMap = getStyle3dClipMap();
   const out = [];
-  for (const preset of COMBAT_SCENARIOS) {
+  const catalog = state.classObj?.arena_rig
+    ? [ARENA_FOOTWORK, ...COMBAT_SCENARIOS.map(arenaPreset)] : COMBAT_SCENARIOS;
+  for (const preset of catalog) {
     const validSteps = [];
     for (const st of preset.steps) {
       const meta = clipMap.get(st.clipName);
@@ -3269,7 +3313,7 @@ function getAvailableScenariosForStyle() {
         id: preset.id,
         name: preset.name,
         desc: preset.desc,
-        steps: validSteps,
+        steps: state.classObj?.arena_rig ? arenaSteps(validSteps, clipMap) : validSteps,
         hasCam,
       });
     }
@@ -3691,8 +3735,34 @@ function computeScenarioTimeline(stepDefs) {
   };
 }
 
-async function startScenario(presetOrCustom, resetCam = false) {
-  const clipMap = getStyle3dClipMap();
+// Only use transitions recorded on the horse. Arbitrary custom sequences
+// never insert an extra attack or invent a hit to reach a broken pose.
+function arenaSteps(requested, clipMap) {
+  const bridges = {
+    FC: ['ready_close'], FG: ['approach_run_start'], GC: ['approach_stop'],
+    CF: ['retreat_backstep'], BC: ['recover_break'],
+    GF: ['approach_stop', 'retreat_backstep'], BF: ['recover_break', 'retreat_backstep'],
+    CG: ['retreat_backstep', 'approach_run_start'],
+    BG: ['recover_break', 'retreat_backstep', 'approach_run_start'],
+  };
+  const steps = [];
+  function append(clipName, loops = 1) {
+    const clipMeta = clipMap.get(clipName);
+    if (clipMeta) steps.push({clipName, clipMeta, loops, shortLabel: getClipShortLabel(clipName, loops)});
+  }
+  for (const step of requested) {
+    const meta = clipMap.get(step.clipName);
+    if (!meta) continue;
+    const last = steps.at(-1)?.clipMeta;
+    if (last) {
+      for (const bridge of bridges[last.end_pose + meta.start_pose] || []) append(bridge);
+    }
+    append(step.clipName, Math.max(1, step.loops || 1));
+  }
+  return steps;
+}
+
+function vfaSteps(presetOrCustom, clipMap) {
   const activeStyle = getActiveWeaponStyleObj();
   const runStartMeta = activeStyle?.transitions?.approach_run_start || state.classObj?.transitions?.approach_run_start || null;
   const rawSteps = [];
@@ -3713,14 +3783,10 @@ async function startScenario(presetOrCustom, resetCam = false) {
       rawSteps.push({ clipName: st.clipName, loops: Math.max(1, st.loops || 1), clipMeta: meta });
     }
   }
-  if (rawSteps.length === 0) return;
+  return rawSteps;
+}
 
-  const { token, signal } = beginAsyncLoad();
-  if (state.mediaTab !== '3d') {
-    state.mediaTab = '3d';
-    updateMediaViews();
-  }
-
+async function loadVfaTimeline(presetOrCustom, rawSteps, token, signal) {
   // Deduplicate unique clips to preload in parallel (zero stutter during scenario playback!)
   const uniqueMetaMap = new Map();
   for (const s of rawSteps) {
@@ -3732,47 +3798,73 @@ async function startScenario(presetOrCustom, resetCam = false) {
   let loadedCount = 0;
   setLoading(true, `Preloading ${presetOrCustom.name} (0/${uniqueMetas.length} clips)…`);
 
-  try {
-    const loadedClips = new Map();
-    const loadedCams = new Map();
+  const loadedClips = new Map();
+  const loadedCams = new Map();
 
-    // Bounded concurrency (3 workers) so remote networks don't stall under 12 parallel binary streams
-    const queue = uniqueMetas.slice();
-    const workers = Array.from({ length: Math.min(3, queue.length) }, async () => {
-      while (queue.length > 0) {
-        if (signal.aborted || token !== loadToken) return;
-        const meta = queue.shift();
-        const [clip, camTrack] = await Promise.all([
-          loadVfaAnim(meta.vfanim, signal),
-          meta.cam_json ? loadCamTrack(meta.cam_json, signal).catch(() => null) : Promise.resolve(null),
-        ]);
-        loadedClips.set(meta.vfanim, clip);
-        loadedCams.set(meta.vfanim, camTrack);
-        loadedCount++;
-        if (token === loadToken) {
-          setLoading(true, `Preloading ${presetOrCustom.name} (${loadedCount}/${uniqueMetas.length} clips)…`);
-        }
+  // Bounded concurrency (3 workers) so remote networks don't stall under 12 parallel binary streams
+  const queue = uniqueMetas.slice();
+  const workers = Array.from({ length: Math.min(3, queue.length) }, async () => {
+    while (queue.length > 0) {
+      if (signal.aborted || token !== loadToken) return;
+      const meta = queue.shift();
+      const [clip, camTrack] = await Promise.all([
+        loadVfaAnim(meta.vfanim, signal),
+        meta.cam_json ? loadCamTrack(meta.cam_json, signal).catch(() => null) : Promise.resolve(null),
+      ]);
+      loadedClips.set(meta.vfanim, clip);
+      loadedCams.set(meta.vfanim, camTrack);
+      loadedCount++;
+      if (token === loadToken) {
+        setLoading(true, `Preloading ${presetOrCustom.name} (${loadedCount}/${uniqueMetas.length} clips)…`);
       }
-    });
-    await Promise.all(workers);
+    }
+  });
+  await Promise.all(workers);
 
-    if (token !== loadToken) return;
+  if (token !== loadToken) return;
 
-    const resolvedDefs = rawSteps.map((s) => ({
-      clipName: s.clipName,
-      loops: s.loops,
-      clipMeta: s.clipMeta,
-      clip: loadedClips.get(s.clipMeta.vfanim),
-      camTrack: loadedCams.get(s.clipMeta.vfanim) || null,
-    }));
+  const resolvedDefs = rawSteps.map((s) => ({
+    clipName: s.clipName,
+    loops: s.loops,
+    clipMeta: s.clipMeta,
+    clip: loadedClips.get(s.clipMeta.vfanim),
+    camTrack: loadedCams.get(s.clipMeta.vfanim) || null,
+  }));
 
-    const timeline = computeScenarioTimeline(resolvedDefs);
+  return computeScenarioTimeline(resolvedDefs);
+}
+
+async function startScenario(presetOrCustom, resetCam = false) {
+  const clipMap = getStyle3dClipMap();
+  const isArena = Boolean(state.classObj?.arena_rig);
+  const rawSteps = isArena ? arenaSteps(presetOrCustom.steps, clipMap) : vfaSteps(presetOrCustom, clipMap);
+  if (rawSteps.length === 0) return;
+
+  const { token, signal } = beginAsyncLoad();
+  if (state.mediaTab !== '3d') {
+    state.mediaTab = '3d';
+    updateMediaViews();
+  }
+
+  try {
+    let arena = null, timeline;
+    if (isArena) {
+      setLoading(true, 'Loading arena sequence…');
+      arena = await loadArenaRig(token, signal);
+      if (!arena || token !== loadToken) return;
+      timeline = arena.timeline(rawSteps);
+      for (const step of timeline.steps) step.clip = {...step.clip, arena};
+    } else {
+      timeline = await loadVfaTimeline(presetOrCustom, rawSteps, token, signal);
+      if (!timeline || token !== loadToken) return;
+    }
     const hasAnyCamTrack = timeline.steps.some((s) => Boolean(s.camTrack));
 
     clearStage();
     stageRoot.rotation.y = 0;
 
     state.scenario = {
+      arena,
       id: presetOrCustom.id || 'custom',
       name: presetOrCustom.name || '🎬 Combat Scenario',
       desc: presetOrCustom.desc || 'Multi-clip combat sequence.',
@@ -3799,9 +3891,14 @@ async function startScenario(presetOrCustom, resetCam = false) {
     state.frameAccum = 0;
     state.playing = true;
 
-    createVfaStageMeshes();
-    await syncVfaLiveEquipmentMeshes(token);
-    if (token !== loadToken) return;
+    if (arena) {
+      stageRoot.add(arena.root);
+      floorGroup.scale.setScalar(timeline.floorScale);
+    } else {
+      createVfaStageMeshes();
+      await syncVfaLiveEquipmentMeshes(token);
+      if (token !== loadToken) return;
+    }
 
     const scrubber = document.getElementById('frame-scrubber');
     scrubber.min = '0';
@@ -3811,12 +3908,16 @@ async function startScenario(presetOrCustom, resetCam = false) {
     document.getElementById('media-3d').classList.remove('no-transport');
     document.getElementById('btn-play').textContent = '⏸';
 
+    syncRouteHash();
+    setAnimModeTab('scenarios');
     renderScenarioBar();
     renderAnimationList();
     renderScenariosPanel();
 
     showScenarioGlobalFrame(0, { fromUser: false, blendCam: false, trackManualOrbit: false });
-    const b0 = timeline.steps[0].clip.frames[0]?.bounds;
+    const b0 = arena
+      ? {...timeline.bounds, radius: timeline.bounds.radius * Math.max(1, 1.08 / camera.aspect)}
+      : timeline.steps[0].clip.frames[0]?.bounds;
     if (b0) {
       currentBounds = b0;
       updateStudioRigForBounds();
@@ -3824,7 +3925,7 @@ async function startScenario(presetOrCustom, resetCam = false) {
     applySilhouetteAndToggles();
     if (isCineCamActive()) {
       applyCineCamFrame(0, 0);
-    } else if (resetCam) {
+    } else if (resetCam || arena) {
       setCameraPreset('threequarter');
     }
     updateCineCamUI();
@@ -3840,6 +3941,7 @@ async function exitScenarioMode() {
   if (!state.scenario) return;
   const activeStepMeta = state.scenario.steps?.[state.scenario.stepIdx]?.clipMeta || null;
   state.scenario = null;
+  setAnimModeTab('clips');
   renderScenarioBar();
   renderScenariosPanel();
   await selectCharacterClip(activeStepMeta || null, false);
@@ -4321,6 +4423,7 @@ function parseRouteHash() {
   return {
     char: charId || null,
     clip: params.get('clip') || null,
+    scenario: params.get('scenario') || null,
     cls: params.get('class') || null,
     style: params.get('style') || null,
     media: params.get('media') || null,
@@ -4336,7 +4439,9 @@ function syncRouteHash() {
       p.set('char', state.charObj.id);
       if (state.charObj.classes.length > 1 && state.classObj !== state.charObj.classes[0])
         p.set('class', state.classObj.class_id);
-      if (state.selectedClip && typeof state.selectedClip === 'object' && state.selectedClip.name) {
+      if (state.scenario && state.scenario.id !== 'custom') {
+        p.set('scenario', state.scenario.id);
+      } else if (!state.scenario && state.selectedClip?.name) {
         p.set('clip', state.selectedClip.name);
       }
       if (state.mediaTab && state.mediaTab !== '3d') {
@@ -4397,7 +4502,6 @@ async function openCharacterStudio(charId, initialClipName = null, initialClassI
   document.getElementById('studio-title').textContent = ch.name;
   document.getElementById('studio-subtitle').textContent = `${ch.archetype || ''} · ${cl.rig_summary?.total_voxels ? cl.rig_summary.total_voxels.toLocaleString() + ' voxels' : 'HD Voxel 3D'}`;
   document.getElementById('equipment-card').style.display = cl.arena_rig ? 'none' : 'block';
-  document.getElementById('anim-mode-tabs').style.display = cl.arena_rig ? 'none' : '';
   if (cl.arena_rig) document.getElementById('studio-subtitle').textContent = `Arena · ${cl.clips.length} clips`;
   document.getElementById('animations-card').style.display = 'block';
   document.getElementById('weapon-meta-card').style.display = 'none';
@@ -4578,6 +4682,10 @@ async function fetchPipelineData(silent = false, forceReloadScene = false) {
 
   if (initialRoute?.char) {
     await openCharacterStudio(initialRoute.char, initialRoute.clip, initialRoute.cls, initialRoute.style);
+    if (initialRoute.scenario && state.charObj?.id === initialRoute.char) {
+      const preset = getAvailableScenariosForStyle().find(p => p.id === initialRoute.scenario);
+      if (preset) await startScenario(preset, true);
+    }
     if (initialRoute.media && ['3d', 'gif', 'sheet', 'turnaround', 'portraits'].includes(initialRoute.media)) {
       state.mediaTab = initialRoute.media;
       updateMediaViews();

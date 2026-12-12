@@ -84,14 +84,9 @@ export async function decodeArenaRig(raw) {
   root.add(skin);
 
   const smooth = t => T.MathUtils.smoothstep(t, 0, 1);
-  function show(track, frame) {
-    const { name, peak, land, poses, travel, yaw, nFrames } = track;
-    let k = frame * joints * 7;
-    for (const bone of links) {
-      bone.position.fromArray(poses, k);
-      bone.quaternion.fromArray(poses, k + 3);
-      k += 7;
-    }
+  const up = new T.Vector3(0, 1, 0);
+  function motion(track, frame, heading) {
+    const { name, peak, land, travel, yaw, nFrames } = track;
     let x = travel[frame * 2], z = travel[frame * 2 + 1];
     let angle = T.MathUtils.degToRad(yaw[frame]);
     if (name.startsWith('bound_') && land > peak) {
@@ -105,8 +100,61 @@ export async function decodeArenaRig(raw) {
       x += brake * ((Math.cos(target) - 1) * dx + Math.sin(target) * dz);
       z += brake * ((Math.cos(target) - 1) * dz - Math.sin(target) * dx);
     }
-    skin.rotation.y = angle;
-    return new T.Vector3(-x, 0, z);
+    // Mirror the local offset once. The web heading is the inverse of Unity yaw.
+    const offset = new T.Vector3(-x, 0, z).applyAxisAngle(up, -heading);
+    return {offset, heading: heading + angle};
+  }
+
+  function show(track, frame, origin = null) {
+    const {poses} = track;
+    let k = frame * joints * 7;
+    for (const bone of links) {
+      bone.position.fromArray(poses, k);
+      bone.quaternion.fromArray(poses, k + 3);
+      k += 7;
+    }
+    const sample = motion(track, frame, origin?.heading || 0);
+    skin.rotation.y = sample.heading;
+    return origin ? sample.offset.add(origin.position) : sample.offset;
+  }
+
+  // Each repetition has a persistent origin so random seeks and normal playback match.
+  function timeline(defs) {
+    const extents = new T.Box3();
+    let position = new T.Vector3(), heading = 0, totalSec = 0, totalFrames = 0;
+    let height = 0, radius = 0;
+    const steps = defs.map((def, index) => {
+      const clip = tracks.get(def.clipName);
+      if (!clip) throw new Error('Missing arena clip ' + def.clipName);
+      const size = bounds(clip);
+      height = Math.max(height, size.height);
+      radius = Math.max(radius, size.radius);
+      const origins = [];
+      for (let r = 0; r < def.loops; r++) {
+        origins.push({position, heading});
+        for (let i = 0; i < clip.nFrames; i++) {
+          extents.expandByPoint(motion(clip, i, heading).offset.add(position));
+        }
+        const end = motion(clip, clip.nFrames, heading);
+        position = end.offset.add(position);
+        heading = end.heading;
+        extents.expandByPoint(position);
+      }
+      const startFrame = totalFrames;
+      const frameCount = def.loops * clip.nFrames;
+      totalFrames += frameCount;
+      totalSec += frameCount / clip.fps;
+      return {...def, index, clip, origins, startFrame, frameCount, cycleLen: clip.nFrames};
+    });
+    const mid = extents.getCenter(new T.Vector3());
+    for (const step of steps) for (const origin of step.origins) origin.position.sub(mid);
+    const floorScale = Math.max(1, (mid.distanceTo(extents.max) + 2.8) / 7.2);
+    // Leave space for the step bar and the orbit controls below the hooves.
+    radius = Math.max(radius, height * .76);
+    const last = steps[steps.length - 1].clip;
+    totalSec += Math.max(0, .36 - 1 / last.fps);
+    return {steps, totalFrames, totalSec, floorScale,
+      bounds: {center: new T.Vector3(0, height * .36, 0), height, radius}};
   }
   // Sample the moving silhouette once per clip so high poses fit the camera.
   function bounds(track) {
@@ -132,5 +180,5 @@ export async function decodeArenaRig(raw) {
     geometry.dispose();
     material.dispose();
   }
-  return { tracks, root, show, bounds, dispose };
+  return { tracks, root, show, bounds, timeline, dispose };
 }
