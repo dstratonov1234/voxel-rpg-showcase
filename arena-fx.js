@@ -6,8 +6,9 @@ const up = new T.Vector3(0, 1, 0);
 const zero = new T.Vector3();
 const smooth = x => T.MathUtils.smoothstep(x, 0, 1);
 const copper = [1, .19, .009], ice = [.015, .57, 1], ivory = [1, .86, .58];
+const gold = [1,.49,.028], ember = [1,.068,.005], steel = [.46,.86,1];
 const earth = [.53, .36, .19], air = [.58, .8, 1];
-const GLOW = 0, FLASH = 1, RING = 2, CLOUD = 3, SPARK = 4, RIBBON = 5, THREAD = 6;
+const GLOW = 0, FLASH = 1, RING = 2, CLOUD = 3, SPARK = 4, STROKE = 5, THREAD = 6;
 
 // A single dynamic batch. Billboard offsets are in view space, so orbiting
 // the paused scene doesn't turn the arcs or particles edge-on.
@@ -19,7 +20,7 @@ const vertexShader = `
   varying vec4 vInk;
   void main() {
     vec4 center = modelViewMatrix * vec4(position, 1.);
-    if (stamp.z > 5.5) {
+    if (stamp.z > 4.5) {
       vec2 axis = (modelViewMatrix * vec4(shift.xyz,0.)).xy;
       center.xy += vec2(-axis.y,axis.x) * (shift.w * inversesqrt(max(dot(axis,axis),1e-8)));
     } else {
@@ -80,22 +81,18 @@ const fragmentShader = `
       tint = mix(tint,vec3(2.2,1.8,1.3),1.-smoothstep(.04,.67,d));
       a = 1.-smoothstep(.42,1.,d);
     } else if (kind < 5.5) {
-      float width = max(0., 1.-p.x*p.x);
-      float y = (p.y - (.59-.21*t)*(1.-width) + .16) / (.11+.89*width);
-      float edge = 1.-smoothstep(.015,.055,abs(y-.21));
-      float core = 1.-smoothstep(.02,.18,abs(y));
-      float n = noise2D(vec2(p.x*8.-6.*t,y*14.));
-      float tail = 1.-smoothstep(.02,.86,abs(y+.27)+.59*n);
-      tint = mix(vec3(.93,.068,.007),tint*1.72,tail);
-      tint = mix(tint,vec3(3.9,2.3,.57),max(edge,core));
-      a = min(1.,core+edge+tail*.82) * smoothstep(0.,.16,width);
+      // World-space shards with a sharp core, asymmetric taper and soft edge.
+      float u = p.x, width = max(.001,min(u*1.55,(1.-u)*2.82));
+      float v = abs(p.y)/width;
+      a = (1.-smoothstep(.48,1.,v))*smoothstep(0.,.065,width);
+      tint = mix(tint*1.35,vec3(3.65,3.15,2.45),.87*(1.-smoothstep(.03,.42,v)));
     } else {
       float n = noise2D(vec2(15.*p.x - 8.*t, 4.*p.y + 2.*t));
       float d = abs(p.y - .12*sin(21.*p.x + 4.*t));
       float thread = 1.-smoothstep(.012,.07,abs(p.y + .33 - .22*n));
       float core = 1.-smoothstep(.015,.19,d);
       float glow = exp2(-6.*d*d) * (.3 + .6*n);
-      tint = mix(tint*vec3(2.,1.2,.8),vec3(4.,2.3,.7),max(core,thread));
+      tint = mix(tint*1.7,vec3(3.9,3.15,2.1),max(core,thread));
       a = (1.-smoothstep(.62,1.,abs(p.y))) * min(1.,glow+core+thread*.66);
     }
     gl_FragColor = vec4(tint, clamp(a * vInk.a, 0., 1.));
@@ -147,9 +144,22 @@ function buildBatch() {
     }
   }
 
+  function stroke(a, b, width, color, alpha) {
+    if (alpha < .008 || count >= capacity*4) return;
+    for (const p of [a,b]) {
+      for (const side of [-1,1]) {
+        position.setXYZ(count,p.x,p.y,p.z);
+        shift.setXYZW(count,b.x-a.x,b.y-a.y,b.z-a.z,side*width);
+        stamp.setXYZW(count,p === a ? 0 : 1,side,STROKE,0);
+        ink.setXYZW(count,...color,alpha);
+        count++;
+      }
+    }
+  }
+
   // Neighboring segments share tangents at both ends. The shader expands
   // each pair perpendicular to the projected path, including on a paused orbit.
-  function thread(points, width, alpha, age) {
+  function thread(points, width, alpha, age, color) {
     const tangent = new T.Vector3();
     const n = points.length-1;
     for (let i=0; i<n && count<capacity*4; i++) {
@@ -160,7 +170,7 @@ function buildBatch() {
           position.setXYZ(count,p.x,p.y,p.z);
           shift.setXYZW(count,tangent.x,tangent.y,tangent.z,side*width*(.12+.88*u));
           stamp.setXYZW(count,u,side,THREAD,age);
-          ink.setXYZW(count,...copper,alpha*smooth(2.5*u));
+          ink.setXYZW(count,...color,alpha*smooth(2.5*u));
           count++;
         }
       }
@@ -177,76 +187,90 @@ function buildBatch() {
     count = 0;
   }
 
-  return {mesh, mark, orient, thread, flush, dispose() { geometry.dispose(); material.dispose(); }};
+  return {mesh, mark, orient, thread, stroke, flush, dispose() { geometry.dispose(); material.dispose(); }};
 }
 
-// Frames are relative to the sampled pose. A lead time starts the swing
-// before contact without moving its anchor with the next pose.
-export function arenaCues(track, hits, feet) {
-  const {name, peak} = track;
-  const cues = [];
-  function add(point, type, duration, power=1, lead=0, variant=0) {
-    cues.push({...point, type, duration, power, lead, variant});
+// VAR2 stores skin matrices without joint names. The three combo contacts
+// describe one rigid point in three different poses. Inverse-transform the
+// markers to identify its joint on this rig, independent of joint ordering.
+function motionSampler(tracks, joints) {
+  const combo = tracks.get('attack_3_combo');
+  const q = new T.Quaternion(), translation = new T.Vector3();
+  function transform(track, frame, joint, point, inverse) {
+    const i = (frame*joints + joint)*7;
+    translation.fromArray(track.poses,i);
+    q.fromArray(track.poses,i+3);
+    return inverse ? point.clone().sub(translation).applyQuaternion(q.invert())
+      : point.clone().applyQuaternion(q).add(translation);
   }
-  if (name.startsWith('bound_')) {
-    const touch = feet.find(step => step.frame > peak);
-    if (touch) add({frame:touch.frame, point:zero}, 'land', .61);
-  } else {
-    feet.forEach((foot,i) => add(foot,'hoof',.31,foot.power,0,i));
+  const bind = (track, hit, joint) => transform(track,hit.frame,joint,hit.point,true);
+  if (!combo || combo.contacts.length < 2) return () => null;
+  let joint = 0;
+  for (; joint<joints; joint++) {
+    const rest = bind(combo,combo.contacts[0],joint);
+    if (combo.contacts.every(c => bind(combo,c,joint).distanceTo(rest) < .001)) break;
   }
-  if (name === 'dodge_evade') {
-    add({frame:peak, point:new T.Vector3(.35,1.83,.78)},'miss',.19);
-  }
-  hits.forEach((hit,i) => {
-    const guard = name === 'guard_clang' || name === 'parry_deflect' ||
-      name === 'clash_recoil' || (name === 'parry_counter' && i === 0);
-    const crit = name === 'crit';
-    const strength = name === 'attack_3_combo' ? [.59,.72,1.02][i] :
-      ({attack_heavy_smash:1.32, hurt_light:.48, hurt_heavy_break:1.19, skill:1.12})[name];
-    if (name === 'skill') add(hit,'solar',30/track.fps,1,24/track.fps);
-    if (name === 'attack_ranged') add(hit,'cast',14/track.fps);
-    if (!guard && !name.startsWith('hurt_')) {
-      const down = crit || name === 'attack_heavy_smash' || name === 'skill';
-      add(hit,'swing',.225,crit ? 1.25 : .85,.125,down ? 1 : i);
+  if (joint === joints) return () => null;
+
+  return (track, hit) => {
+    const f = hit.frame;
+    if (!f) return null;
+    const before = transform(track,f-1,joint,bind(track,hit,joint),false);
+    // Express the incoming displacement in the actor's contact-frame axes.
+    const step = new T.Vector3(track.travel[2*f]-track.travel[2*f-2],0,
+      track.travel[2*f+1]-track.travel[2*f-1]);
+    const now = T.MathUtils.degToRad(track.yaw[f]);
+    before.applyAxisAngle(up,T.MathUtils.degToRad(track.yaw[f-1])-now);
+    return hit.point.clone().sub(before).add(step.applyAxisAngle(up,-now));
+  };
+}
+
+// Each row corresponds to one marker in animation order. The lifetime includes
+// the afterglow. In a chain, leave at least one clean pose before the next hit.
+const profiles = {
+  approach_attack:   [['charge',.38,1.05]],
+  attack_1:          [['thrust',.26,.8]],
+  attack_2_followup: [['lift',.34,.92]],
+  attack_3_combo:    [['jab',.21,.64], ['reverse',.27,.82], ['finish',.43,1.13]],
+  attack_heavy_smash:[['smash',.52,1.32]],
+  skill:             [['solar',.62,1.12]],
+  crit:              [['thunder',.65,1.5]],
+  attack_ranged:     [['cast',.58,1]],
+  dodge_to_counter:  [['counter',.32,.96]],
+  guard_clang:       [['guard',.41,.9]],
+  parry_deflect:     [['deflect',.28,.78]],
+  parry_counter:     [['deflect',.24,.72], ['riposte',.35,1.04]],
+  clash_recoil:      [['clash',.36,1]],
+  hurt_light:        [['hurt',.23,.48]],
+  hurt_heavy_break:  [['break',.46,1.18]]
+};
+const reactions = new Set(['guard','deflect','clash','hurt','break']);
+
+export function prepareArenaCues(tracks, joints) {
+  const sample = motionSampler(tracks,joints);
+  for (const track of tracks.values()) {
+    const {name, feet, peak, contacts, fps} = track;
+    const cues = track.cues = [];
+    track.hasStrike = false;
+    if (name.startsWith('bound_')) {
+      const touch = feet.find(step => step.frame > peak);
+      if (touch) cues.push({frame:touch.frame, point:zero, type:'land', duration:.61, power:1, variant:0});
+    } else {
+      feet.forEach((foot,i) => cues.push({...foot, type:'hoof', duration:.31, variant:i}));
     }
-    add(hit,guard ? 'guard' : crit ? 'crit' : 'hit',crit ? .67 : .41,strength,0,i+1);
-  });
-  return cues;
-}
-
-function drawImpact(mark, point, cue, t, size) {
-  const critical = cue.type === 'crit', guard = cue.type === 'guard';
-  const tint = guard ? ice : copper;
-  size *= critical ? 1.34 : .94;
-  const fade = 1-t*(critical ? 3.8 : 3.2);
-  const r = size*(.47+.23*fade);
-  mark(point,GLOW,tint,fade,t,r,r);
-  mark(point,FLASH,tint,fade,t,r,r*.72);
-  if (critical || guard) {
-    const rim = size*(.16+.58*(1-(1-t)**4));
-    mark(point,RING,tint,1-t,t,guard ? .48*rim : rim,rim);
-  }
-  for (let i=0; i<(critical ? 28 : 15); i++) {
-    const a = i*2.39996+.71*cue.variant, speed = .64+.29*Math.sin(3.8*i);
-    const x = Math.cos(a)+.23, y = Math.sin(a)+.36;
-    const travel = size*speed*(.035+t*(2-t));
-    const angle = Math.atan2(y*speed*(1-t)-.87*t,x*speed*(1-t));
-    const length = size*(1-t)*(.055+.085*speed);
-    mark(point,SPARK,i%3 ? tint : ivory,1-t,t,length,size*(i%4 ? .012 : .026),
-      angle,x*travel,y*travel-size*.87*t*t);
-  }
-}
-
-function drawSweep(mark, point, cue, t, size) {
-  const miss = cue.type === 'miss';
-  const angle = Math.atan(miss ? .15 : cue.variant%2 ? -.78 : .85);
-  const r = size*(miss ? .55 : .82);
-  const x = Math.cos(angle)*r*(t-.56), y = Math.sin(angle)*r*(t-.56);
-  if (miss) {
-    mark(point,SPARK,air,.43*(1-t),t,r,.044,angle,x,y);
-    mark(point,SPARK,air,.68*(1-t),t,.72*r,.017,angle,x,y+.095);
-  } else {
-    mark(point,RIBBON,copper,Math.sin(Math.PI*t),t,r,.38*r,angle,x,y);
+    if (name === 'dodge_evade') {
+      cues.push({frame:peak, point:new T.Vector3(.35,1.83,.78), type:'miss', duration:.19, power:1});
+    }
+    contacts.forEach((hit,i) => {
+      const [type,life,power] = profiles[name]?.[i] ?? ['thrust',.3,1];
+      const next = contacts[i+1];
+      const duration = next ? Math.min(life,(next.frame-hit.frame-1)/fps) : life;
+      const strike = !reactions.has(type);
+      if (strike) track.hasStrike = true;
+      const delta = strike ? sample(track,hit) : null;
+      const direction = delta?.lengthSq() > 1e-8 ? delta.normalize() : new T.Vector3(0,0,1);
+      cues.push({...hit, type, duration, power, direction, variant:i});
+    });
   }
 }
 
@@ -267,35 +291,224 @@ function drawDust(mark, point, cue, t, size, heading) {
   }
 }
 
-// Authored charge path in rig coordinates. The spiral joins a cubic that
-// ends at the actual contact, so the same path works after a turn.
-function solarPath(q, end) {
-  const a = Math.min(.64,q)*10.65-3.74;
-  const r = (93-25*Math.min(.64,q))*.014;
-  const start = new T.Vector3(-Math.sin(a)*.69*r,(21+178*Math.min(q,.64))*.014,Math.cos(a)*r);
-  if (q <= .64) return start;
-  const u = (q-.64)/.36, v = 1-u;
-  return start.multiplyScalar(v*v*v)
-    .addScaledVector(new T.Vector3(77,195,-82),.014*3*u*v*v)
-    .addScaledVector(new T.Vector3(91,325,108),.014*3*u*u*v)
-    .addScaledVector(end,u*u*u);
+function drawMiss(mark, p, t) {
+  const x = .68*(t-.56);
+  mark(p,SPARK,air,.43*(1-t),t,.64,.044,.15,x,0);
+  mark(p,SPARK,air,.68*(1-t),t,.47,.017,.15,x,.095);
 }
 
-function drawLight(batch, cue, dt, heading, origin) {
-  const cast = cue.type === 'cast';
-  const alpha = cast ? smooth(dt/2)*smooth((14-dt)/6) : smooth((dt+24)/6)*smooth((6-dt)/7);
-  const q = (dt+24)/24, span = cast ? Math.min(6,dt)*smooth((14-dt)/4) : Math.min(.54,q)*smooth((6-dt)/6);
-  const points = [];
-  for (let i=64; i>=0; i--) {
-    const tail = i/64, g = (cast ? dt : Math.min(q,1))-tail*span;
-    const p = cast ? new T.Vector3(g*1.9,4*Math.sin(.37*g)+.47*g,g*10.6).multiplyScalar(.014).add(cue.point)
-      : solarPath(g,cue.point);
-    points.push(p.applyAxisAngle(up,heading).add(origin));
+const along = (p,v,d) => p.clone().addScaledVector(v,d);
+const fade = (t,life) => 1-smooth(t/life);
+function hash(i) {
+  const n = Math.sin(78.233*i+12.9898)*43758.5453;
+  return n-Math.floor(n);
+}
+
+// Travel is in the rig's 3D space. Only the thickness of a shard faces
+// the camera. Its two endpoints stay on the same line during an orbit.
+function scatter(batch,p,axis,side,t,seed,n,color,reach,spread,lift) {
+  const normal = new T.Vector3().crossVectors(side,axis).normalize();
+  for (let i=0; i<n; i++) {
+    const k = seed*113+i*7;
+    const delay = i%2 === 0 ? 0 : hash(k)*.1;
+    const age = (t-delay)/(.58+hash(k+1)*(.42-delay));
+    if (age < 0 || age >= 1) continue;
+    const a = 2.4*i+hash(k+2)*.6;
+    const v = along(axis,normal,spread*Math.sin(a)).addScaledVector(side,spread*Math.cos(a));
+    v.y += lift;
+    v.normalize().multiplyScalar(reach*(.38+.69*hash(k+3)));
+    const length = (.17+.23*hash(k+4))*(1-age);
+    const distance = .06+age*(2-age);
+    const start = along(p,v,distance);
+    const end = along(start,v,length);
+    start.y -= .51*age*age;
+    end.y -= .51*age*age+.47*length*age;
+    if (start.y < .012) continue;
+    end.y = Math.max(.012,end.y);
+    batch.stroke(start,end,(i%4 ? .018 : .036)*(1-.56*age),i%3 ? color : ivory,1-age*age);
   }
-  const head = points.at(-1);
-  batch.thread(points,cast ? .17 : .135,alpha,q);
-  batch.mark(head,GLOW,copper,alpha,q,.23,.23);
-  batch.mark(head,FLASH,ivory,alpha,q,.26,.26);
+}
+
+// The critical is a short, branching discharge. Fixed node positions prevent
+// the forks from skipping around when paused, slowed down or scrubbed.
+function thunder(batch,p,forward,side,t) {
+  const alpha = fade(t,.37);
+  if (!alpha) return;
+  const branch = (root,height,drift,width,seed,n) => {
+    const path = [];
+    for (let i=n; i>=0; i--) {
+      const u = i/n;
+      const v = along(root,up,u*height);
+      v.addScaledVector(forward,drift*u+height*.18*(hash(seed+i)-.5)*Math.min(1,5*u));
+      v.addScaledVector(side,height*.095*(hash(seed-i)-.5)*Math.min(1,6*u));
+      path.push(v);
+    }
+    batch.thread(path,width,alpha,t,gold);
+    return path;
+  };
+  const main = branch(p,1.96,.08,.113,19,13);
+  branch(main[6],.78,.57,.057,57,7);
+  branch(main[9],.61,-.39,.044,94,6);
+  branch(main[10],.29,.5,.034,35,5);
+}
+
+// The golden vortex opens outwards from contact. The launch uses one moving
+// point, with no burst at the destination in a preview without a target.
+function magic(batch,p,forward,side,t,cast) {
+  const alpha = fade(t*t,1);
+  const turns = cast ? 1 : 3;
+  for (let arm=0; arm<turns; arm++) {
+    const path = [];
+    for (let i=0; i<=32; i++) {
+      const u = Math.max(0,t-(1-i/32)*.38);
+      const point = p.clone();
+      if (cast) {
+        point.addScaledVector(forward,u*2.08);
+        point.y += .065*Math.sin(u*5.2)+.092*u;
+        point.addScaledVector(side,.37*u);
+      } else {
+        const a = u*8.1+arm*2*Math.PI/3;
+        const r = .74*Math.sin(u*2.39);
+        point.addScaledVector(forward,r*Math.cos(a)).addScaledVector(side,r*Math.sin(a));
+        point.y += u*1.16+.19*Math.sin(a)*Math.min(u*8,1);
+      }
+      path.push(point);
+    }
+    const head = path.at(-1);
+    if (t > 0) batch.thread(path,cast ? .118 : .073,alpha,t,gold);
+    const r = cast ? .24 : .11;
+    batch.mark(head,GLOW,gold,alpha,t,r,r);
+    if (cast) batch.stroke(along(head,forward,-.22),along(head,forward,.23),.046,ivory,alpha);
+    else batch.mark(head,FLASH,ivory,alpha,t,.16,.16);
+  }
+}
+
+function drawContact(batch,p,cue,t,size,heading) {
+  const {type,frame} = cue;
+  const {mark,stroke} = batch;
+  const forward = new T.Vector3(Math.sin(heading),0,Math.cos(heading));
+  const side = new T.Vector3(forward.z,0,-forward.x);
+  const axis = cue.direction.clone().applyAxisAngle(up,heading);
+  const normal = new T.Vector3().crossVectors(axis,side).normalize();
+  const light = (color,r,alpha) => mark(p,GLOW,color,alpha,t,r*size,r*size);
+  const line = (base,dir,from,to,w,color,alpha) =>
+    stroke(along(base,dir,from*size),along(base,dir,to*size),w*size,color,alpha);
+  const sparks = (dir,n,color,d,spread,lift=0) =>
+    scatter(batch,p,dir,side,t,frame,n,color,d*size,spread,lift);
+  const flash = fade(t,.29);
+  const cut = fade(t,.43);
+
+  switch (type) {
+    case 'thrust':
+    case 'jab': {
+      light(copper,.42,flash);
+      const jab = type === 'jab';
+      line(p,axis,jab ? -.23 : -.52,.38+t*.62,.044,gold,cut);
+      line(p,normal,-.17,.15,.016,ivory,flash);
+      sparks(axis,jab ? 6 : 10,copper,jab ? .49 : .72,1.05,.36);
+      break;
+    }
+    case 'charge':
+    case 'counter':
+    case 'riposte': {
+      const color = type === 'counter' ? ice : type === 'charge' ? copper : gold;
+      light(color,.53,flash);
+      const tail = type === 'charge' ? 1.17 : .74;
+      line(p,axis,-tail,.58+.65*t,.046,color,cut);
+      for (const k of [-1,1]) {
+        const base = along(p,normal,k*(.073+.17*t));
+        line(base,axis,-tail*(k>0 ? .75 : .55),.18,.017,color,cut);
+      }
+      if (type === 'riposte') line(p,normal,-.31,.32,.028,steel,flash);
+      sparks(axis,13,color,.9,.7,.16);
+      break;
+    }
+    case 'lift':
+    case 'reverse': {
+      const reverse = type === 'reverse';
+      const color = reverse ? ice : gold;
+      light(color,.46,flash);
+      const top = .64+.74*t;
+      line(p,axis,-.47,top,.066,color,cut);
+      const other = along(axis,normal,reverse ? -.44 : .26).normalize();
+      line(along(p,normal,-.065),other,-.26,top*.82,.024,ivory,cut);
+      sparks(axis,12,color,.8,1.3);
+      break;
+    }
+    case 'finish':
+    case 'smash': {
+      const heavy = type === 'smash';
+      light(ember,heavy ? .67 : .51,flash);
+      line(p,axis,-.86,Math.min(.42,p.y/size),.082,copper,cut);
+      if (!heavy) line(p,normal,-.47,.54,.046,ember,flash);
+      sparks(up,heavy ? 22 : 16,copper,.81,1.72);
+      if (heavy) {
+        const ground = p.clone();
+        ground.y = .025;
+        const land = Math.min(1,t*1.2);
+        // A fan travels along the ground below the marker. Its first
+        // fragments lift off behind the downward flash, then fall back.
+        const spread = 1-(1-land)**3;
+        for (let i=0; i<9; i++) {
+          const a = i*2.4;
+          const radial = forward.clone().multiplyScalar(Math.cos(a)).addScaledVector(side,Math.sin(a));
+          const offset = (.65+.45*hash(19+i))*spread;
+          const end = along(ground,radial,.31+offset);
+          const start = along(ground,radial,offset*.84);
+          batch.stroke(start,end,.036,copper,fade(land,.7));
+          end.y += (.17+.41*hash(28+i))*4*land*(1-land);
+          batch.stroke(along(end,radial,-.14),end,.044,earth,fade(land,1));
+        }
+        drawDust(mark,ground,{type:'land',variant:2},land,1.55,heading);
+      }
+      break;
+    }
+    case 'thunder':
+      light(copper,.81,flash);
+      thunder(batch,p,forward,side,t);
+      line(p,axis,-.65,.43,.077,gold,flash);
+      line(p,normal,-.72,.71,.036,gold,cut);
+      mark(p,FLASH,ivory,flash,t,.81,.81);
+      sparks(up,28,gold,1,2.1);
+      break;
+    case 'solar':
+      light(gold,.65,flash);
+      mark(p,FLASH,gold,flash,t,.57,.57);
+      sparks(up,16,gold,.73,1.55);
+      magic(batch,p,forward,side,t,false);
+      break;
+    case 'cast':
+      light(gold,.28,flash);
+      magic(batch,p,forward,side,t,true);
+      break;
+    case 'guard': {
+      light(ice,.54,flash);
+      const r = .21+.54*(1-(1-t)**4);
+      mark(p,RING,ice,1-t,t,r*.56,r);
+      sparks(forward,14,steel,.59,1.7,.25);
+      break;
+    }
+    case 'deflect':
+    case 'clash': {
+      const clash = type === 'clash';
+      light(ice,.45,flash);
+      const rising = along(up,forward,.74).normalize();
+      const falling = along(forward,up,-.85).normalize();
+      line(p,rising,-.29,.62,.039,ice,cut);
+      line(p,falling,-.5,.36,.031,clash ? copper : steel,flash);
+      sparks(rising,10,steel,.66,.78);
+      if (clash) sparks(rising.negate(),10,copper,.66,.78);
+      break;
+    }
+    case 'hurt':
+    case 'break': {
+      const heavy = type === 'break';
+      light(ember,heavy ? .43 : .28,flash);
+      sparks(along(forward,up,.44).negate(),heavy ? 16 : 6,ember,heavy ? .61 : .43,1.32);
+      if (heavy) line(p,up,-.45,.36,.048,ember,cut);
+      break;
+    }
+  }
 }
 
 export function createArenaEffects(motion) {
@@ -309,10 +522,11 @@ export function createArenaEffects(motion) {
     batch.flush();
   }
 
-  function draw(track, origin, seconds) {
+  function draw(track, origin, seconds, frame) {
     for (const cue of track.cues) {
-      const dt = seconds-cue.frame/track.fps;
-      const t = (dt+cue.lead)/cue.duration;
+      // Never advance into the future pose, including on a slow animation tick.
+      if (cue.frame > frame) continue;
+      const t = (seconds-cue.frame/track.fps)/cue.duration;
       if (t < 0 || t >= 1) continue;
       const {offset, heading} = motion(track,cue.frame,origin?.heading || 0);
       // Offsets in the viewer are already mirrored. Convert their difference
@@ -320,15 +534,11 @@ export function createArenaEffects(motion) {
       offset.add(origin?.position || zero).sub(active.position);
       offset.x *= -1;
       batch.orient(heading);
-      if (cue.type === 'solar' || cue.type === 'cast') {
-        drawLight(batch,cue,dt*track.fps,heading,offset);
-        continue;
-      }
       const point = cue.point.clone().applyAxisAngle(up,heading).add(offset);
       const size = Math.sqrt(T.MathUtils.clamp(cue.power,.12,1.6))/.88;
       if (cue.type === 'hoof' || cue.type === 'land') drawDust(mark,point,cue,t,size,heading);
-      else if (cue.type === 'swing' || cue.type === 'miss') drawSweep(mark,point,cue,t,size);
-      else drawImpact(mark,point,cue,t,size);
+      else if (cue.type === 'miss') drawMiss(mark,point,t);
+      else drawContact(batch,point,cue,t,size,heading);
     }
   }
 
@@ -338,8 +548,8 @@ export function createArenaEffects(motion) {
     const {track, frame, origin} = active;
     const seconds = frame/track.fps + elapsed;
     const prev = origin?.previous;
-    if (prev && seconds < .67) draw(prev.track,prev.origin,seconds+prev.track.nFrames/prev.track.fps);
-    draw(track,origin,seconds);
+    if (prev && seconds < .67) draw(prev.track,prev.origin,seconds+prev.track.nFrames/prev.track.fps,prev.track.nFrames);
+    draw(track,origin,seconds,frame);
     batch.flush();
   }
   return {mesh, setFrame, update, dispose:batch.dispose};

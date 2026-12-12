@@ -1,6 +1,6 @@
 // Unity VAR2, with inverse bind already applied to every joint sample.
 import * as T from 'three';
-import { arenaCues, createArenaEffects } from './arena-fx.js?v=1';
+import { prepareArenaCues, createArenaEffects } from './arena-fx.js?v=contacts-2';
 
 export async function decodeArenaRig(raw) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -58,11 +58,11 @@ export async function decodeArenaRig(raw) {
     const land = stepFrames[0] || 0;
     const travel = floats(2 * (nFrames + 1)), yaw = floats(nFrames + 1);
     const poses = floats(nFrames * joints * 7);
-    const track = { name, fps, nFrames, isLoop, peak, land, travel, yaw, poses };
-    track.cues = arenaCues(track, contacts, feet);
-    tracks.set(name, track);
+    tracks.set(name, { name, fps, nFrames, isLoop, peak, land, travel, yaw, poses, contacts, feet });
   }
   if (p !== data.byteLength) throw new Error('Unexpected VAR2 payload length');
+
+  prepareArenaCues(tracks, joints);
 
   const geometry = new T.BufferGeometry();
   geometry.setAttribute('position', new T.BufferAttribute(pos, 3));
@@ -172,7 +172,7 @@ export async function decodeArenaRig(raw) {
     radius = Math.max(radius, height * .76);
     const last = steps[steps.length - 1].clip;
     totalSec += Math.max(0, .36 - 1 / last.fps);
-    const reach = steps.some(step => step.clip.cues.some(cue => cue.type === 'swing'));
+    const reach = steps.some(step => step.clip.hasStrike);
     return {steps, totalFrames, totalSec, floorScale,
       bounds: {center: new T.Vector3(0, height * .33, reach ? .42 : 0), height, radius}};
   }
@@ -194,8 +194,7 @@ export async function decodeArenaRig(raw) {
     let radius = Math.max(1.86, size.y * .71, Math.hypot(size.x, size.z) * .5);
     // Include the contact area even with effects off, so the toggle never
     // reframes the preview. Keep low impacts above the playback controls.
-    const strike = track.cues.find(cue => cue.type === 'swing');
-    if (strike) {
+    if (track.hasStrike) {
       const ranged = track.name === 'attack_ranged';
       center.set(-.2, size.y * .35, ranged ? 1.32 : .78);
       radius = Math.max(radius, ranged ? 3.55 : 3.2);
