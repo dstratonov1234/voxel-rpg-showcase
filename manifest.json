@@ -1,7 +1,7 @@
 {
   "schema": "voxel_rpg_showcase_v2",
-  "updated_at": "2026-12-12T10:40:12Z",
-  "latest_note": "iter 245 · Кавалерист Валариса · Arena · 35 анимаций, боковые прыжки и повороты с опорой на копыта",
+  "updated_at": "2026-12-12T13:23:36Z",
+  "latest_note": "Кавалерист Валариса · Arena · 35 анимаций и 22 воксельных эффекта",
   "characters": [
     {
       "id": "02_valaris_swordsman",
@@ -5157,10 +5157,10 @@
           "class_id": "valaris_cavalry_arena",
           "display_name": "Arena · Unity",
           "arena_rig": "assets/characters/04_valaris_cavalry/valaris_cavalry/arena.rig",
-          "sha256": "e0b863ec22d2ddd11b8cbe3051ff980ca8d5479258e6803193a9f8252f3bf5b5",
+          "sha256": "bc96b556bced74303f225fdfdc62e585ba9d7ca76aacba43bbf15ddea323f5ca",
           "rig_summary": {
-            "vertices": 381406,
-            "triangles": 227748
+            "vertices": 540597,
+            "triangles": 291784
           },
           "clips": [
             {

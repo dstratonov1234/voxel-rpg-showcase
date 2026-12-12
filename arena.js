@@ -1,7 +1,7 @@
-// Unity VAR2, with inverse bind already applied to every joint sample.
+// Unity VAR2 and rigid-volume VAR3, with inverse bind already applied to every joint sample.
 import * as T from 'three';
-import { prepareArenaCues, createArenaEffects } from './arena-fx.js?v=throw-1';
-import { createRangedProp } from './arena-throw.js?v=3';
+import { prepareArenaCues, createArenaEffects, loadVoxelEffects } from './arena-fx.js?v=voxel-fx-2';
+import { createRangedProp } from './arena-throw.js?v=5';
 
 export async function decodeArenaRig(raw) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -22,11 +22,14 @@ export async function decodeArenaRig(raw) {
     for (let i = 0; i < count; i++) result[i] = float();
     return result;
   };
-  if (str(4) !== 'VAR2') throw new Error('Expected a VAR2 arena rig');
+  const format = str(4);
+  if (format !== 'VAR2' && format !== 'VAR3') throw new Error('Expected an arena rig');
   const count = uint(), joints = uint(), nv = uint(), ni = uint();
   if (!count || count > 256 || !joints || joints > 255 || nv > 1e6 || ni > nv * 12)
     throw new Error('Invalid rig dimensions');
 
+  const drivers = format === 'VAR3' ? Array.from({length:joints},byte) : null;
+  if (drivers?.some(i => i >= joints)) throw new Error('Invalid volume driver');
   const pos = new Float32Array(3 * nv), normal = new Int8Array(3 * nv);
   const color = new Uint16Array(3 * nv), surface = new Uint8Array(2 * nv);
   const bones = new Uint8Array(4 * nv), weights = new Float32Array(4 * nv);
@@ -40,9 +43,18 @@ export async function decodeArenaRig(raw) {
     bones[4 * i + 1] = byte();
     weights[4 * i] = float();
     weights[4 * i + 1] = 1 - weights[4 * i];
+    if (drivers && (weights[4*i] !== 1 || bones[4*i] >= joints || bones[4*i+1] !== 0))
+      throw new Error('Invalid rigid volume');
   }
   const indices = new Uint32Array(ni);
   for (let i = 0; i < ni; i++) indices[i] = uint();
+  if (drivers) {
+    for (let i=0; i<ni; i+=3) {
+      const id=bones[4*indices[i]];
+      if (id===undefined || id!==bones[4*indices[i+1]] || id!==bones[4*indices[i+2]])
+        throw new Error('Mixed joints on a voxel face');
+    }
+  }
   const tracks = new Map();
   for (let i = 0; i < count; i++) {
     const name = str(byte()), fps = uint(), nFrames = uint(), isLoop = !!uint();
@@ -59,12 +71,28 @@ export async function decodeArenaRig(raw) {
     const land = stepFrames[0] || 0;
     const travel = floats(2 * (nFrames + 1)), yaw = floats(nFrames + 1);
     const poses = floats(nFrames * joints * 7);
-    tracks.set(name, { name, fps, nFrames, isLoop, peak, land, travel, yaw, poses, contacts, feet });
+    let visibility = null, subdivisions = 1;
+    if (drivers) {
+      subdivisions=byte();
+      if (subdivisions!==1 && subdivisions!==8) throw new Error('Invalid voxel sampling rate');
+      visibility=new Uint8Array(buffer,p,nFrames*joints*subdivisions);
+      p+=visibility.length;
+      if (visibility.some(x=>x>1)) throw new Error('Invalid volume mask');
+    }
+    tracks.set(name, { name, visibility, subdivisions, fps, nFrames, isLoop, peak, land, travel, yaw, poses, contacts, feet });
   }
   if (p !== data.byteLength) throw new Error('Unexpected VAR2 payload length');
 
-  const propJoint = prepareArenaCues(tracks, joints);
+  const voxels = await loadVoxelEffects();
+  const propJoint = prepareArenaCues(tracks, joints, voxels.atlas);
 
+  // The exported accessory is split for the integer-frame Unity renderer.
+  // Reunite those islands on their three drivers for the existing subframe
+  // dissolve and fragment renderer. No geometry is skinned across drivers.
+  if (drivers && propJoint!=null) for (let i=0;i<nv;i++){
+    const b=drivers[bones[i*4]];
+    if (b>=propJoint && b<=propJoint+2) bones[i*4]=b;
+  }
   const geometry = new T.BufferGeometry();
   geometry.setAttribute('position', new T.BufferAttribute(pos, 3));
   geometry.setAttribute('normal', new T.BufferAttribute(normal, 3));
@@ -114,8 +142,16 @@ export async function decodeArenaRig(raw) {
     return {offset, heading: heading + angle};
   }
 
-  const prop = createRangedProp(skin, links, tracks.get('attack_ranged'), propJoint);
-  const effects = createArenaEffects(motion, prop);
+  const prop = createRangedProp(skin, links, tracks.get('attack_ranged'), propJoint, !!drivers);
+  let active = null, frameIndex = 0;
+  function volumes(track, frame, elapsed) {
+    if (!track?.visibility) return;
+    const sample = Math.min(track.subdivisions-1, Math.floor(Math.max(0,elapsed)*track.fps*track.subdivisions));
+    const offset = (frame*track.subdivisions+sample)*joints;
+    for (let i=0;i<joints;i++) links[i].scale.setScalar(track.visibility[offset+i]);
+  }
+  skin.userData.drivers=drivers;
+  const effects = createArenaEffects(motion, prop, voxels);
   root.add(effects.mesh);
 
   function pose(track, frame, origin) {
@@ -126,12 +162,14 @@ export async function decodeArenaRig(raw) {
       bone.quaternion.fromArray(poses, k + 3);
       k += 7;
     }
+    volumes(track,frame,0);
     const sample = motion(track, frame, origin?.heading || 0);
     skin.rotation.y = sample.heading;
     return origin ? sample.offset.add(origin.position) : sample.offset;
   }
 
   function show(track, frame, origin = null) {
+    active=track; frameIndex=frame;
     const position = pose(track, frame, origin);
     prop?.setFrame(track, frame);
     effects.setFrame(track, frame, origin, position);
@@ -140,6 +178,7 @@ export async function decodeArenaRig(raw) {
 
   function updateEffects(elapsed) {
     prop?.update(elapsed);
+    if (active?.subdivisions>1) volumes(active,frameIndex,elapsed);
     effects.update(elapsed);
   }
 
