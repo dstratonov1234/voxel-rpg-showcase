@@ -1,5 +1,6 @@
 // Unity VAR2, with inverse bind already applied to every joint sample.
 import * as T from 'three';
+import { arenaCues, createArenaEffects } from './arena-fx.js?v=1';
 
 export async function decodeArenaRig(raw) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -47,12 +48,19 @@ export async function decodeArenaRig(raw) {
     const peak = uint(), hits = uint(), steps = uint();
     if (!fps || !nFrames || nFrames > 4096 || peak >= nFrames || hits > nFrames || steps > nFrames * 4)
       throw new Error('Invalid arena clip ' + name);
-    p += 16 * hits;
-    const land = steps ? data.getUint32(p, true) : 0;
-    p += 16 * steps;
+    // VAR2 stores both frame arrays before either marker payload.
+    const hitFrames = Array.from({length:hits}, uint);
+    const stepFrames = Array.from({length:steps}, uint);
+    if ([...hitFrames,...stepFrames].some(f => f >= nFrames))
+      throw new Error('Invalid cue frame in ' + name);
+    const contacts = hitFrames.map(frame => ({frame, point:new T.Vector3(float(),float(),float())}));
+    const feet = stepFrames.map(frame => ({frame, point:new T.Vector3(float(),0,float()), power:float()}));
+    const land = stepFrames[0] || 0;
     const travel = floats(2 * (nFrames + 1)), yaw = floats(nFrames + 1);
     const poses = floats(nFrames * joints * 7);
-    tracks.set(name, { name, fps, nFrames, isLoop, peak, land, travel, yaw, poses });
+    const track = { name, fps, nFrames, isLoop, peak, land, travel, yaw, poses };
+    track.cues = arenaCues(track, contacts, feet);
+    tracks.set(name, track);
   }
   if (p !== data.byteLength) throw new Error('Unexpected VAR2 payload length');
 
@@ -105,7 +113,10 @@ export async function decodeArenaRig(raw) {
     return {offset, heading: heading + angle};
   }
 
-  function show(track, frame, origin = null) {
+  const effects = createArenaEffects(motion);
+  root.add(effects.mesh);
+
+  function pose(track, frame, origin) {
     const {poses} = track;
     let k = frame * joints * 7;
     for (const bone of links) {
@@ -118,11 +129,17 @@ export async function decodeArenaRig(raw) {
     return origin ? sample.offset.add(origin.position) : sample.offset;
   }
 
+  function show(track, frame, origin = null) {
+    const position = pose(track, frame, origin);
+    effects.setFrame(track, frame, origin, position);
+    return position;
+  }
+
   // Each repetition has a persistent origin so random seeks and normal playback match.
   function timeline(defs) {
     const extents = new T.Box3();
     let position = new T.Vector3(), heading = 0, totalSec = 0, totalFrames = 0;
-    let height = 0, radius = 0;
+    let height = 0, radius = 0, previous = null;
     const steps = defs.map((def, index) => {
       const clip = tracks.get(def.clipName);
       if (!clip) throw new Error('Missing arena clip ' + def.clipName);
@@ -131,7 +148,9 @@ export async function decodeArenaRig(raw) {
       radius = Math.max(radius, size.radius);
       const origins = [];
       for (let r = 0; r < def.loops; r++) {
-        origins.push({position, heading});
+        const origin = {position, heading, previous};
+        origins.push(origin);
+        previous = {track:clip, origin};
         for (let i = 0; i < clip.nFrames; i++) {
           extents.expandByPoint(motion(clip, i, heading).offset.add(position));
         }
@@ -153,15 +172,16 @@ export async function decodeArenaRig(raw) {
     radius = Math.max(radius, height * .76);
     const last = steps[steps.length - 1].clip;
     totalSec += Math.max(0, .36 - 1 / last.fps);
+    const reach = steps.some(step => step.clip.cues.some(cue => cue.type === 'swing'));
     return {steps, totalFrames, totalSec, floorScale,
-      bounds: {center: new T.Vector3(0, height * .36, 0), height, radius}};
+      bounds: {center: new T.Vector3(0, height * .33, reach ? .42 : 0), height, radius}};
   }
   // Sample the moving silhouette once per clip so high poses fit the camera.
   function bounds(track) {
     if (track.bounds) return track.bounds;
     const box = new T.Box3(), v = new T.Vector3();
     for (let f = 0; f < track.nFrames; f += 2) {
-      show(track, f);
+      pose(track, f);
       root.updateMatrixWorld(true);
       for (let j = 0; j < nv; j += 157) {
         skin.getVertexPosition(j, v);
@@ -171,14 +191,23 @@ export async function decodeArenaRig(raw) {
     const size = box.getSize(new T.Vector3());
     const center = box.getCenter(new T.Vector3());
     center.x = center.z = 0;
-    const radius = Math.max(1.86, size.y * .71, Math.hypot(size.x, size.z) * .5);
+    let radius = Math.max(1.86, size.y * .71, Math.hypot(size.x, size.z) * .5);
+    // Include the contact area even with effects off, so the toggle never
+    // reframes the preview. Keep low impacts above the playback controls.
+    const strike = track.cues.find(cue => cue.type === 'swing');
+    if (strike) {
+      const ranged = track.name === 'attack_ranged';
+      center.set(-.2, size.y * .35, ranged ? 1.32 : .78);
+      radius = Math.max(radius, ranged ? 3.55 : 3.2);
+    }
     return track.bounds = { center, height: size.y, radius };
   }
 
   function dispose() {
+    effects.dispose();
     skin.skeleton.dispose();
     geometry.dispose();
     material.dispose();
   }
-  return { tracks, root, show, bounds, timeline, dispose };
+  return { tracks, root, show, bounds, timeline, updateEffects:effects.update, dispose };
 }

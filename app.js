@@ -1557,7 +1557,7 @@ async function loadCamTrack(url, signal) {
 function updateVfxToggleVisibility() {
   const btnVfx = document.getElementById('btn-vfx');
   if (!btnVfx) return;
-  const hasVfa3d = !state.classObj?.arena_rig && state.mode === 'character' && state.selectedClip !== null && Boolean(state.vfaClip);
+  const hasVfa3d = state.mode === 'character' && state.selectedClip !== null && Boolean(state.vfaClip);
   btnVfx.style.display = hasVfa3d ? '' : 'none';
   updateCineCamUI();
   if (state.scenario && state.mediaTab !== 'portraits') {
@@ -2722,7 +2722,7 @@ async function loadArenaRig(token, signal) {
   const url = state.classObj.arena_rig;
   if (arenaCache?.url === url) return arenaCache.rig;
   const [{decodeArenaRig}, bytes] = await Promise.all([
-    import('./arena.js?v=scenarios-1'),
+    import('./arena.js?v=effects-1'),
     fetchAssetWithFallback(url, {signal, responseType: 'arrayBuffer', stallTimeoutMs: 15000}),
   ]);
   if (token !== loadToken) return null;
@@ -2752,7 +2752,7 @@ async function openArenaClip(meta, resetCam, {token, signal}) {
     rig.show(clip, 0);
     if (!resetCam) {
       const dir = camera.position.clone().sub(controls.target);
-      controls.target.y += currentBounds.center.y - oldBounds.center.y;
+      controls.target.add(currentBounds.center).sub(oldBounds.center);
       camera.position.copy(controls.target).addScaledVector(dir, currentBounds.radius / oldBounds.radius);
     }
     updateStudioRigForBounds();
@@ -2821,6 +2821,7 @@ function isViewportVisible() {
 }
 
 function renderViewport() {
+  state.vfaClip?.arena?.updateEffects(state.playing ? state.frameAccum : 0);
   if (state.silhouette || !composer) {
     const prevTM = renderer.toneMapping;
     if (state.silhouette) renderer.toneMapping = THREE.NoToneMapping;
