@@ -1,7 +1,7 @@
 // Unity VAR2, with inverse bind already applied to every joint sample.
 import * as T from 'three';
 import { prepareArenaCues, createArenaEffects } from './arena-fx.js?v=throw-1';
-import { createRangedProp } from './arena-throw.js?v=2';
+import { createRangedProp } from './arena-throw.js?v=3';
 
 export async function decodeArenaRig(raw) {
   const stream = new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'));

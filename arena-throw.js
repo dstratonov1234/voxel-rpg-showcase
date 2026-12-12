@@ -94,6 +94,36 @@ function createRiderPlayback(track,bones,joint) {
       }
     }
   }
+  // Keep the event clock, hoof tracks and all timeline endpoints in place.
+  // Retime the existing upper-body action locally across its old hold.
+  const keyposes = poses.slice();
+  const sampled = new T.Quaternion();
+  const poseAt = (out,id,time) => {
+    const t = Math.floor(time), i = t*stride+id*7+3;
+    return out.fromArray(keyposes,i).slerp(sampled.fromArray(keyposes,i+stride),time-t);
+  };
+  for(let f=release-6;f<=release+7;f++){
+    load(keyposes,f);
+    const dt = f-release;
+    const envelope = smooth((dt+6)/5)*(1-smooth((dt-1)/6));
+    for(const {id} of joints){
+      const delay = id>=50 && id<=52 ? .79 : .44;
+      const ramp = id>=50 && id<=52 ? 1.04 * smooth((dt+6)/4.2)*(1-smooth((dt+1.8)/2.4)) : 0;
+      poseAt(bones[id].quaternion,id,f-delay*envelope-ramp);
+      if(id>=50 && id<=52){
+        const arc = smooth((dt+1.5)/1.8)*(1-smooth((dt-.3)/3.5));
+        const drag = smooth((dt+4)/2.4)*(1-smooth((dt+1.6)/1.6));
+        r.setFromEuler(new T.Euler(-.15*arc,.04*arc,-.31*drag+.28*arc));
+        bones[id].quaternion.premultiply(r);
+      }
+    }
+    connect();
+    for(let id=20;id<bones.length;id++){
+      const i=f*stride+id*7;
+      bones[id].position.toArray(poses,i);
+      bones[id].quaternion.toArray(poses,i+3);
+    }
+  }
   contacts[0].point.add(v.fromArray(poses,base).sub(before));
   // Ease the wrist out of the closed pose, then blend back to the authored grip.
   for (let f=release+1; f<Math.min(release+11,nFrames); f++) {
@@ -296,15 +326,43 @@ export function createRangedProp(skin, bones, track, joint) {
     return out;
   }
   const origin = posed(new T.Vector3(),grip,start[joint]);
+  // Match the tangent of the incoming animation at the cut. The correction
+  // fades back to the original stylised animation before the dissolve.
+  const correction = new T.Vector3();
+  const spinBlend = new T.Quaternion(), turnDelta = new T.Quaternion();
+  if(sampleRider){
+    const h=1/128;
+    sampleRider(release-1,1-h);
+    posed(v,grip,bones[joint]);
+    turnDelta.copy(bones[joint].quaternion).invert().premultiply(start[joint].quaternion).normalize();
+    correction.copy(origin).sub(v).multiplyScalar(1/h);
+    sampleRider(release,0);
+  }
   const rotation = new T.Quaternion(), shift = new T.Vector3();
   const wave = new T.Quaternion(), angles = new T.Euler();
   const released = start.map(() => ({position:new T.Vector3(),quaternion:new T.Quaternion()}));
   function flight(f,pose) {
     rotation.setFromAxisAngle(X,.045*f);
+    if (sampleRider && f<2.5){
+      const k=f*(1-f/2.5)**3;
+      const size=Math.hypot(turnDelta.x,turnDelta.y,turnDelta.z);
+      rotation.setFromAxisAngle(X,.045*(f-k));
+      if(size>1e-7){
+        v.set(turnDelta.x,turnDelta.y,turnDelta.z).normalize();
+        spinBlend.setFromAxisAngle(v,256*k*Math.atan2(size,turnDelta.w));
+        rotation.premultiply(spinBlend);
+      }
+    }
     shift.copy(origin).sub(v.copy(origin).applyQuaternion(rotation));
     shift.x += .042*f;
     shift.y += f*(.146-.018*f);
     shift.z += f*(.56-.016*f);
+    if(sampleRider && f<2.5) {
+      const k = f*(1-f/2.5)**3;
+      shift.x += k*(correction.x-.042);
+      shift.y += k*(correction.y-.146);
+      shift.z += k*(correction.z-.56);
+    }
     for (const id of group) {
       pose[id].quaternion.multiplyQuaternions(rotation,start[id].quaternion);
       pose[id].position.copy(start[id].position).applyQuaternion(rotation).add(shift);
@@ -371,7 +429,7 @@ export function createRangedProp(skin, bones, track, joint) {
     const t = Math.min(.99999,elapsed*track.fps);
     sampleRider?.(frame,t);
     const f = frame-release+t;
-    setOpen?.(smooth(f/1.65)*(1-.2*smooth((f-2)/4))*(1-smooth((f-7)/3.65)));
+    setOpen?.(smooth(f/1.06)*(1-.2*smooth((f-2)/4))*(1-smooth((f-7)/3.65)));
     lights.length = pieces.count = 0;
     if (f<0 || f>=17) return;
     if (f<9) {
